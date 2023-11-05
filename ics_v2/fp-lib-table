@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "KK_TMP")(type "KiCad")(uri "/home/sanjo/workspace/Electronics/KK_TMP.pretty")(options "")(descr ""))
+)
