@@ -34,9 +34,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.762,
-          "height": 1.524,
-          "width": 1.524
+          "drill": 0.0,
+          "height": 1.905,
+          "width": 4.191
         },
         "silk_line_width": 0.15,
         "silk_text_italic": false,
@@ -428,7 +428,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "pwm_5V.kicad_pro",
+    "filename": "pwm_5v.kicad_pro",
     "version": 1
   },
   "net_settings": {
@@ -462,7 +462,7 @@
     "last_paths": {
       "gencad": "",
       "idf": "",
-      "netlist": "",
+      "netlist": "../../../",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
