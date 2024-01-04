@@ -13,3 +13,8 @@ KICADデータをまとめたリポジトリです。
 - SPI通信版CAN・ジャイロ(HAT_CAN_GYRO)
 ## 過去基板
 - MCP2515版CANハット(HAT_V1)
+
+# 更新履歴
+## 1/4
+- EPB・MNT_GYRO・HAT_ADC・HAT_CAN_GYRO完成
+- HAT_V1を過去基板に分類
