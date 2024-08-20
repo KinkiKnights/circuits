@@ -2081,10 +2081,10 @@
       (effects (font (size 1.27 1.27)) (justify right) hide)
     )
   )
-  (global_label "IN22" (shape input) (at 91.44 77.47 0) (fields_autoplaced)
+  (global_label "IN22" (shape input) (at 91.44 64.77 0) (fields_autoplaced)
     (effects (font (size 1.27 1.27)) (justify left))
     (uuid 3039881c-0350-425c-9aca-08859166d5f4)
-    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 98.7001 77.47 0)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 98.7001 64.77 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
   )
@@ -2242,10 +2242,10 @@
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
   )
-  (global_label "IN11" (shape input) (at 91.44 64.77 0) (fields_autoplaced)
+  (global_label "IN11" (shape input) (at 91.44 77.47 0) (fields_autoplaced)
     (effects (font (size 1.27 1.27)) (justify left))
     (uuid 6c7fa362-41fc-4448-927f-102e4426889d)
-    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 98.7001 64.77 0)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 98.7001 77.47 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
   )
@@ -2270,10 +2270,10 @@
       (effects (font (size 1.27 1.27)) (justify right) hide)
     )
   )
-  (global_label "IN12" (shape input) (at 91.44 67.31 0) (fields_autoplaced)
+  (global_label "IN12" (shape input) (at 91.44 74.93 0) (fields_autoplaced)
     (effects (font (size 1.27 1.27)) (justify left))
     (uuid 7334328e-a26b-41fe-96cb-2e1107030349)
-    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 98.7001 67.31 0)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 98.7001 74.93 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
   )
@@ -2417,17 +2417,17 @@
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
   )
-  (global_label "IN21" (shape input) (at 91.44 74.93 0) (fields_autoplaced)
+  (global_label "IN21" (shape input) (at 91.44 67.31 0) (fields_autoplaced)
     (effects (font (size 1.27 1.27)) (justify left))
     (uuid a8e4bd2a-076c-4ac0-a6cb-52117e6d5105)
-    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 98.7001 74.93 0)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 98.7001 67.31 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
   )
-  (global_label "PWM2" (shape input) (at 91.44 72.39 0) (fields_autoplaced)
+  (global_label "PWM2" (shape input) (at 91.44 69.85 0) (fields_autoplaced)
     (effects (font (size 1.27 1.27)) (justify left))
     (uuid ae3b627d-7948-494e-9dc1-688c333e89d5)
-    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 99.7281 72.39 0)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 99.7281 69.85 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
   )
@@ -2459,10 +2459,10 @@
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
   )
-  (global_label "PWM1" (shape input) (at 91.44 69.85 0) (fields_autoplaced)
+  (global_label "PWM1" (shape input) (at 91.44 72.39 0) (fields_autoplaced)
     (effects (font (size 1.27 1.27)) (justify left))
     (uuid c094cf51-56bd-422e-8c55-7e622c1bb11a)
-    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 99.7281 69.85 0)
+    (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 99.7281 72.39 0)
       (effects (font (size 1.27 1.27)) (justify left) hide)
     )
   )
@@ -2588,7 +2588,7 @@
     (property "Value" "Conn_01x02_Pin" (at 43.18 139.065 0)
       (effects (font (size 1.27 1.27)) (justify right))
     )
-    (property "Footprint" "Connector_AMASS:AMASS_XT30U-M_1x02_P5.0mm_Vertical" (at 41.91 138.43 0)
+    (property "Footprint" "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal" (at 41.91 138.43 0)
       (effects (font (size 1.27 1.27)) hide)
     )
     (property "Datasheet" "~" (at 41.91 138.43 0)
@@ -2914,57 +2914,6 @@
     )
   )
 
-  (symbol (lib_id "Device:C") (at 59.69 176.53 90) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid 1c101640-e161-4b65-86b4-bb461fa9382d)
-    (property "Reference" "C2" (at 54.61 176.53 0)
-      (effects (font (size 1.27 1.27)) (justify left))
-    )
-    (property "Value" "0.1u" (at 57.15 176.53 0)
-      (effects (font (size 1.27 1.27)) (justify left))
-    )
-    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (at 63.5 175.5648 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "~" (at 59.69 176.53 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid 47ea540b-6acb-43f9-bb59-a2c4a4fcf5e1))
-    (pin "2" (uuid 8db92b53-6f4d-4c71-bb30-27f300e800db))
-    (instances
-      (project "KK_Template"
-        (path "/2b37f931-2ab8-4bb5-9f67-65191696670d"
-          (reference "C2") (unit 1)
-        )
-      )
-      (project "KK_ICS_RP2040"
-        (path "/2cda1955-c43b-4ef2-a93b-f880a0d52237"
-          (reference "C5") (unit 1)
-        )
-      )
-      (project "KK_MDriver_V0_0"
-        (path "/4d8d2484-939d-465c-aa8a-96f12558d048"
-          (reference "C1") (unit 1)
-        )
-      )
-      (project "MD_Mini2"
-        (path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-          (reference "C7") (unit 1)
-        )
-      )
-      (project "KK_ICS_STM_v1"
-        (path "/b30f4afb-e2c6-4718-b98d-54cd8f349bec"
-          (reference "C4") (unit 1)
-        )
-      )
-      (project "KK_HAT"
-        (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-          (reference "C2") (unit 1)
-        )
-      )
-    )
-  )
-
   (symbol (lib_id "Device:C") (at 102.87 27.94 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid 24f0661c-9ee3-4b7d-af9c-8153e6493863)
@@ -3011,51 +2960,6 @@
       (project "KK_HAT"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C2") (unit 1)
-        )
-      )
-    )
-  )
-
-  (symbol (lib_name "GND_7") (lib_id "power:GND") (at 55.88 176.53 270) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
-    (uuid 255de02c-9556-4707-9552-6ff41e086b33)
-    (property "Reference" "#PWR01" (at 49.53 176.53 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Value" "GND" (at 52.07 177.165 90)
-      (effects (font (size 1.27 1.27)) (justify right))
-    )
-    (property "Footprint" "" (at 55.88 176.53 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "" (at 55.88 176.53 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid be32a86c-aa3e-4ab0-bfae-a112317daf9b))
-    (instances
-      (project "KK_Template"
-        (path "/2b37f931-2ab8-4bb5-9f67-65191696670d"
-          (reference "#PWR01") (unit 1)
-        )
-      )
-      (project "KK_ICS_RP2040"
-        (path "/2cda1955-c43b-4ef2-a93b-f880a0d52237"
-          (reference "#PWR05") (unit 1)
-        )
-      )
-      (project "MD_Mini2"
-        (path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-          (reference "#PWR026") (unit 1)
-        )
-      )
-      (project "KK_ICS_STM_v1"
-        (path "/b30f4afb-e2c6-4718-b98d-54cd8f349bec"
-          (reference "#PWR02") (unit 1)
-        )
-      )
-      (project "KK_HAT"
-        (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-          (reference "#PWR01") (unit 1)
         )
       )
     )
@@ -3172,57 +3076,6 @@
       (project "MD_Mini2"
         (path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
           (reference "J3") (unit 1)
-        )
-      )
-    )
-  )
-
-  (symbol (lib_id "Device:C") (at 125.73 176.53 90) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no)
-    (uuid 2b3dd6ef-da28-4597-b55f-5a54daaf19ee)
-    (property "Reference" "C2" (at 120.65 176.53 0)
-      (effects (font (size 1.27 1.27)) (justify left))
-    )
-    (property "Value" "0.1u" (at 123.19 176.53 0)
-      (effects (font (size 1.27 1.27)) (justify left))
-    )
-    (property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (at 129.54 175.5648 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "~" (at 125.73 176.53 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid 44ef5ee7-da99-4cd8-bdd8-37c89456d1a8))
-    (pin "2" (uuid 66478bd6-3646-42e0-9e43-aaf936b24b0e))
-    (instances
-      (project "KK_Template"
-        (path "/2b37f931-2ab8-4bb5-9f67-65191696670d"
-          (reference "C2") (unit 1)
-        )
-      )
-      (project "KK_ICS_RP2040"
-        (path "/2cda1955-c43b-4ef2-a93b-f880a0d52237"
-          (reference "C5") (unit 1)
-        )
-      )
-      (project "KK_MDriver_V0_0"
-        (path "/4d8d2484-939d-465c-aa8a-96f12558d048"
-          (reference "C1") (unit 1)
-        )
-      )
-      (project "MD_Mini2"
-        (path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-          (reference "C10") (unit 1)
-        )
-      )
-      (project "KK_ICS_STM_v1"
-        (path "/b30f4afb-e2c6-4718-b98d-54cd8f349bec"
-          (reference "C4") (unit 1)
-        )
-      )
-      (project "KK_HAT"
-        (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-          (reference "C2") (unit 1)
         )
       )
     )
@@ -4238,51 +4091,6 @@
     )
   )
 
-  (symbol (lib_name "GND_7") (lib_id "power:GND") (at 121.92 176.53 270) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
-    (uuid 6aea5d25-f099-4331-b8da-c28f4583e24f)
-    (property "Reference" "#PWR01" (at 115.57 176.53 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Value" "GND" (at 118.11 177.165 90)
-      (effects (font (size 1.27 1.27)) (justify right))
-    )
-    (property "Footprint" "" (at 121.92 176.53 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "" (at 121.92 176.53 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid aa79ad0d-0813-4d89-be8c-20b56660a03a))
-    (instances
-      (project "KK_Template"
-        (path "/2b37f931-2ab8-4bb5-9f67-65191696670d"
-          (reference "#PWR01") (unit 1)
-        )
-      )
-      (project "KK_ICS_RP2040"
-        (path "/2cda1955-c43b-4ef2-a93b-f880a0d52237"
-          (reference "#PWR05") (unit 1)
-        )
-      )
-      (project "MD_Mini2"
-        (path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-          (reference "#PWR028") (unit 1)
-        )
-      )
-      (project "KK_ICS_STM_v1"
-        (path "/b30f4afb-e2c6-4718-b98d-54cd8f349bec"
-          (reference "#PWR02") (unit 1)
-        )
-      )
-      (project "KK_HAT"
-        (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-          (reference "#PWR01") (unit 1)
-        )
-      )
-    )
-  )
-
   (symbol (lib_id "Device:C") (at 45.72 64.77 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no)
     (uuid 6ff37bca-9f16-4ca3-bed7-484bd615e652)
@@ -4883,6 +4691,31 @@
     )
   )
 
+  (symbol (lib_id "power:GND1") (at 45.72 128.27 270) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
+    (uuid a0ff11df-9c16-4f86-8b4d-df9de0079644)
+    (property "Reference" "#PWR020" (at 39.37 128.27 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND1" (at 41.91 128.27 90)
+      (effects (font (size 1.27 1.27)) (justify right))
+    )
+    (property "Footprint" "" (at 45.72 128.27 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "" (at 45.72 128.27 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (pin "1" (uuid 5bdc320c-a08a-4158-ae29-1e03a2539e48))
+    (instances
+      (project "MD_Mini2"
+        (path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
+          (reference "#PWR020") (unit 1)
+        )
+      )
+    )
+  )
+
   (symbol (lib_id "power:GND1") (at 63.5 212.09 0) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid a3fcf43c-6fe9-4860-ad8d-00246265d1f1)
@@ -4934,32 +4767,6 @@
       (project "MD_Mini2"
         (path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
           (reference "SW2") (unit 1)
-        )
-      )
-    )
-  )
-
-  (symbol (lib_id "Connector:Conn_01x02_Pin") (at 154.94 191.77 180) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
-    (uuid a8ceed7b-3c4b-449d-b4bf-b4f631b924ad)
-    (property "Reference" "J14" (at 156.21 189.865 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-    )
-    (property "Value" "Conn_01x02_Pin" (at 156.21 192.405 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-    )
-    (property "Footprint" "Connector_AMASS:AMASS_XT30U-F_1x02_P5.0mm_Vertical" (at 154.94 191.77 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "~" (at 154.94 191.77 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid 26b5d788-7a73-4b5c-899e-f99d959524ea))
-    (pin "2" (uuid 25f1bbb4-90c0-401c-b766-54a4492e6302))
-    (instances
-      (project "MD_Mini2"
-        (path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-          (reference "J14") (unit 1)
         )
       )
     )
@@ -5249,6 +5056,51 @@
     )
   )
 
+  (symbol (lib_name "GND_7") (lib_id "power:GND") (at 45.72 128.27 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
+    (uuid c73f70e0-5e5e-4ca3-970c-c904fbe62124)
+    (property "Reference" "#PWR01" (at 52.07 128.27 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 49.53 128.905 90)
+      (effects (font (size 1.27 1.27)) (justify right))
+    )
+    (property "Footprint" "" (at 45.72 128.27 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "" (at 45.72 128.27 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (pin "1" (uuid 3466fcf1-6d8b-4432-aa78-7b1c1300aaf3))
+    (instances
+      (project "KK_Template"
+        (path "/2b37f931-2ab8-4bb5-9f67-65191696670d"
+          (reference "#PWR01") (unit 1)
+        )
+      )
+      (project "KK_ICS_RP2040"
+        (path "/2cda1955-c43b-4ef2-a93b-f880a0d52237"
+          (reference "#PWR05") (unit 1)
+        )
+      )
+      (project "MD_Mini2"
+        (path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
+          (reference "#PWR022") (unit 1)
+        )
+      )
+      (project "KK_ICS_STM_v1"
+        (path "/b30f4afb-e2c6-4718-b98d-54cd8f349bec"
+          (reference "#PWR02") (unit 1)
+        )
+      )
+      (project "KK_HAT"
+        (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
+          (reference "#PWR01") (unit 1)
+        )
+      )
+    )
+  )
+
   (symbol (lib_name "GND_7") (lib_id "power:GND") (at 39.37 64.77 270) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid cc8d04ca-5bc5-46eb-a54e-c22432e91406)
@@ -5294,6 +5146,32 @@
     )
   )
 
+  (symbol (lib_id "Connector:Conn_01x02_Pin") (at 88.9 189.23 0) (mirror y) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid d059c030-d5f6-4d08-b854-03261f7b970f)
+    (property "Reference" "J4" (at 90.17 191.135 0)
+      (effects (font (size 1.27 1.27)) (justify right))
+    )
+    (property "Value" "Conn_01x02_Pin" (at 90.17 188.595 0)
+      (effects (font (size 1.27 1.27)) (justify right))
+    )
+    (property "Footprint" "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal" (at 88.9 189.23 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" (at 88.9 189.23 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (pin "1" (uuid 60911f3e-43a3-4a87-aa05-d03ed19f25c4))
+    (pin "2" (uuid 622019b9-9a08-42b0-8cc4-eaa33bce81d1))
+    (instances
+      (project "MD_Mini2"
+        (path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
+          (reference "J4") (unit 1)
+        )
+      )
+    )
+  )
+
   (symbol (lib_name "GND_10") (lib_id "power:GND") (at 36.83 35.56 90) (unit 1)
     (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
     (uuid d1d12f69-a402-48d8-b755-9a1bbe938f3b)
@@ -5334,32 +5212,6 @@
       (project "KK_HAT_CAN"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "#PWR04") (unit 1)
-        )
-      )
-    )
-  )
-
-  (symbol (lib_id "Connector:Conn_01x02_Pin") (at 88.9 191.77 180) (unit 1)
-    (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced)
-    (uuid d4d33d1d-fe47-432e-be07-99ce41da3341)
-    (property "Reference" "J7" (at 90.17 189.865 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-    )
-    (property "Value" "Conn_01x02_Pin" (at 90.17 192.405 0)
-      (effects (font (size 1.27 1.27)) (justify right))
-    )
-    (property "Footprint" "Connector_AMASS:AMASS_XT30U-F_1x02_P5.0mm_Vertical" (at 88.9 191.77 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (property "Datasheet" "~" (at 88.9 191.77 0)
-      (effects (font (size 1.27 1.27)) hide)
-    )
-    (pin "1" (uuid 113950e1-cb54-4a4b-8dff-d2e449eef494))
-    (pin "2" (uuid f3ffd672-ecb8-4dab-8f9f-ce30e6cad044))
-    (instances
-      (project "MD_Mini2"
-        (path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-          (reference "J7") (unit 1)
         )
       )
     )
@@ -5411,6 +5263,32 @@
       (project "KK_HAT"
         (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
           (reference "C2") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "Connector:Conn_01x02_Pin") (at 154.94 189.23 0) (mirror y) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid d8115114-50c2-47dd-90b5-4369579574e7)
+    (property "Reference" "J7" (at 156.21 191.135 0)
+      (effects (font (size 1.27 1.27)) (justify right))
+    )
+    (property "Value" "Conn_01x02_Pin" (at 156.21 188.595 0)
+      (effects (font (size 1.27 1.27)) (justify right))
+    )
+    (property "Footprint" "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal" (at 154.94 189.23 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "~" (at 154.94 189.23 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (pin "1" (uuid 3cfa1bf7-ccdb-4389-8d65-3ef8b80f7c16))
+    (pin "2" (uuid ed9ffe5b-efe7-4a4d-abd3-f7e2907eb361))
+    (instances
+      (project "MD_Mini2"
+        (path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
+          (reference "J7") (unit 1)
         )
       )
     )
