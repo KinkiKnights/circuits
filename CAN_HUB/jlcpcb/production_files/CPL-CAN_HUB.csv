@@ -1,0 +1,7 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+J1,CAN_XH4,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,-42.25,26.95,0.0,top
+J2,CAN_XH4,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,-42.25,18.75,0.0,top
+J3,CAN_XH4,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,-42.25,10.475,0.0,top
+J4,CAN_XH2,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,-55.25,26.95,0.0,top
+J5,CAN_XH2,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,-55.25,18.75,0.0,top
+J6,CAN_XH2,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,-55.25,10.475,0.0,top
