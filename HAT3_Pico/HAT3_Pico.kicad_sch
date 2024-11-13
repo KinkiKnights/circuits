@@ -9258,7 +9258,7 @@
 			)
 		)
 		(property "Value" "120"
-			(at 227.076 67.31 90)
+			(at 227.33 69.85 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9326,7 +9326,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 184.15 49.53 90)
+			(at 182.88 49.53 90)
 			(effects
 				(font
 					(size 1.27 1.27)
