@@ -1788,7 +1788,7 @@
 		(descr "Connector XT30 Horizontal PCB Male, https://www.tme.eu/en/Document/ce4077e36b79046da520ca73227e15de/XT30PW%20SPEC.pdf")
 		(tags "RC Connector XT30")
 		(property "Reference" "J4"
-			(at -2.7 -12.2 360)
+			(at -2.7 -12.2 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "9ee2ecf8-4860-4d97-94c2-9717cde02ab7")
@@ -1800,7 +1800,7 @@
 			)
 		)
 		(property "Value" "Conn_01x02_Pin"
-			(at -2.3 3.6 360)
+			(at -2.3 3.6 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6908ec94-84d2-4ad2-a92a-c74a6f3fadf1")
@@ -2137,7 +2137,7 @@
 			(uuid "567e438d-d1f4-468a-9ea9-39bb3e296159")
 		)
 		(fp_text user "-"
-			(at 3 0 360)
+			(at 3 0 0)
 			(layer "F.SilkS")
 			(uuid "2fbbd509-a0d7-45cb-8038-fdf5acaf6e3a")
 			(effects
@@ -2148,7 +2148,7 @@
 			)
 		)
 		(fp_text user "+"
-			(at -7.62 0 360)
+			(at -7.62 0 0)
 			(layer "F.SilkS")
 			(uuid "e94a4e43-c206-4fc6-833c-18fd1f3d99c2")
 			(effects
@@ -2159,7 +2159,7 @@
 			)
 		)
 		(fp_text user "${REFERENCE}"
-			(at -2.5 -3 360)
+			(at -2.5 -3 0)
 			(layer "F.Fab")
 			(uuid "a9c8d501-2dc1-479d-b924-4b13a822425d")
 			(effects
@@ -3360,7 +3360,7 @@
 			)
 		)
 		(property "Value" "330"
-			(at 0 1.43 270)
+			(at 0 1.43 -90)
 			(layer "F.Fab")
 			(uuid "fb3cd6ff-595c-4aa8-9d16-747836d4c45a")
 			(effects
@@ -3512,7 +3512,7 @@
 			(uuid "a814ccf3-b133-4785-9192-1897a17df29a")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(uuid "791257a3-fa14-41fb-9754-ad186e7e688b")
 			(effects
@@ -3770,7 +3770,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R4"
-			(at 0 -1.43 360)
+			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(uuid "53a4fedb-5ad6-4c6d-9a4d-ae8debeec145")
 			(effects
@@ -3781,7 +3781,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "c8a3e1fe-125f-44b1-a594-d7946ca6a5ea")
 			(effects
@@ -3933,7 +3933,7 @@
 			(uuid "d1785cb2-79d2-43cd-bffe-4b493fcea791")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "cfa21bb0-0e6c-47af-b9c6-3777081aee6e")
 			(effects
@@ -5385,7 +5385,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
 		(property "Reference" "C1"
-			(at 2.8875 -0.35 270)
+			(at 2.8875 -0.35 -90)
 			(layer "F.SilkS")
 			(uuid "73cef643-1a3c-421b-9b5d-31075cb46423")
 			(effects
@@ -5396,7 +5396,7 @@
 			)
 		)
 		(property "Value" "0.1u"
-			(at 0 1.68 270)
+			(at 0 1.68 -90)
 			(layer "F.Fab")
 			(uuid "cdf2dbe9-4285-4e06-bacd-6db08f97ea69")
 			(effects
@@ -5548,7 +5548,7 @@
 			(uuid "7323608f-b33f-42a9-8861-8febf1464a2b")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(uuid "f5e11f8a-172c-4b1e-a8a3-468669f6fe82")
 			(effects
@@ -7369,7 +7369,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 0 1.68 270)
+			(at 0 1.68 -90)
 			(layer "F.Fab")
 			(uuid "f6fc5d8d-10c3-48a8-b618-8515d021d8b5")
 			(effects
@@ -7521,7 +7521,7 @@
 			(uuid "e0e32ad6-4b0a-411b-bbad-7438c2b36c57")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(uuid "44bc5028-ef94-487b-95d8-ca9b80497611")
 			(effects
@@ -7568,7 +7568,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R5"
-			(at 0 -1.43 360)
+			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(uuid "7ae83feb-b459-4778-8934-90b0f991c4b0")
 			(effects
@@ -7579,7 +7579,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "5b54dfcb-9620-474c-a807-cad04f710fcf")
 			(effects
@@ -7731,7 +7731,7 @@
 			(uuid "13b5c946-c1ed-461e-8165-6d54af179c94")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "a47caccb-16dc-4767-bbc7-ffeaa9a530f0")
 			(effects
@@ -8011,7 +8011,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
 		(property "Reference" "C11"
-			(at 0 -1.68 270)
+			(at 0 -1.68 -90)
 			(layer "F.SilkS")
 			(uuid "6cb76ce7-3013-4b2e-86b3-f2d65fe9baf4")
 			(effects
@@ -8022,7 +8022,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 0 1.68 270)
+			(at 0 1.68 -90)
 			(layer "F.Fab")
 			(uuid "4c8532d4-a72f-41ba-88be-d61e424b8db1")
 			(effects
@@ -8174,7 +8174,7 @@
 			(uuid "743e627e-41bc-49b6-80d0-9ef5333bab5f")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0 -90)
 			(layer "F.Fab")
 			(uuid "de3b3aba-d94b-45a3-81ac-29bb0f57dc8f")
 			(effects
@@ -10165,7 +10165,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
 		(property "Reference" "C10"
-			(at -3.375 -0.1 360)
+			(at -3.375 -0.1 0)
 			(layer "F.SilkS")
 			(uuid "02c6fbd5-471e-405c-a373-8a56fba5414a")
 			(effects
@@ -10176,7 +10176,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 0 1.68 360)
+			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "f761f4ba-b98b-412d-b3d9-fb2ea019f4e2")
 			(effects
@@ -10328,7 +10328,7 @@
 			(uuid "bec7342d-2898-4e82-b418-c955680f2ed5")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "0b460851-49ae-4222-af23-b368925cd640")
 			(effects
@@ -12058,7 +12058,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
 		(property "Reference" "C8"
-			(at 3.1 -0.375 360)
+			(at 3.1 -0.375 0)
 			(layer "F.SilkS")
 			(uuid "d92c2f95-267b-4126-a187-9c80dbfeee6b")
 			(effects
@@ -12069,7 +12069,7 @@
 			)
 		)
 		(property "Value" "0.1u"
-			(at 0 1.68 360)
+			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "c4198759-5c9c-46eb-81ab-a7de8ab95c60")
 			(effects
@@ -12221,7 +12221,7 @@
 			(uuid "55010283-25c9-4f89-9ccf-917d45ee72be")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "82ec624e-4533-44c2-a33b-efff8457145f")
 			(effects
@@ -12687,7 +12687,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R6"
-			(at 0 -1.43 360)
+			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(uuid "281c1477-8414-4f53-b737-b4d55e671cc6")
 			(effects
@@ -12698,7 +12698,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "8f372cb4-0754-447c-ade8-94152119ca09")
 			(effects
@@ -12850,7 +12850,7 @@
 			(uuid "2988a3c5-687b-465c-aad4-648adc674e79")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "3c7075b5-09cc-45cb-9a73-306012676a84")
 			(effects
@@ -15475,7 +15475,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R7"
-			(at 0 -1.43 360)
+			(at 0 -1.43 0)
 			(layer "F.SilkS")
 			(uuid "d73d4272-af1a-4de8-a589-74fc9b6b5154")
 			(effects
@@ -15486,7 +15486,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 0 1.43 360)
+			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "09d683a7-8e80-43fb-8e72-24ecb7394f6e")
 			(effects
@@ -15638,7 +15638,7 @@
 			(uuid "029880ea-fc36-4387-b476-054b77a48297")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 360)
+			(at 0 0 0)
 			(layer "F.Fab")
 			(uuid "541f228b-97b0-45ea-9e55-59041d6b2cf7")
 			(effects
@@ -16910,7 +16910,7 @@
 		(descr "TO-252/DPAK SMD package, http://www.infineon.com/cms/en/product/packages/PG-TO252/PG-TO252-3-1/")
 		(tags "DPAK TO-252 DPAK-3 TO-252-3 SOT-428")
 		(property "Reference" "U1"
-			(at 0 4.5 270)
+			(at 0 4.5 -90)
 			(layer "B.SilkS")
 			(uuid "ba9485d0-2341-4f4f-8dd2-252e7af0444d")
 			(effects
@@ -16922,7 +16922,7 @@
 			)
 		)
 		(property "Value" "AZ1084-5.0"
-			(at 0 -4.5 270)
+			(at 0 -4.5 -90)
 			(layer "B.Fab")
 			(uuid "1bd8d695-66ca-4a6c-9036-2101d5d5cb55")
 			(effects
@@ -17210,7 +17210,7 @@
 			(uuid "c0c59132-691f-48be-8c20-11bfb70ec262")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0 -90)
 			(layer "B.Fab")
 			(uuid "694a29fc-d6e8-40d6-a821-ab433161426b")
 			(effects
@@ -19640,6 +19640,18 @@
 				(thickness 0.15)
 			)
 			(justify left bottom mirror)
+		)
+	)
+	(gr_text "Kinki Knights\nMD Ver.4.0 BTN8982TA\nDesigned By Sanjof"
+		(at 167.15 99.8 270)
+		(layer "F.SilkS")
+		(uuid "3c64d388-a113-4a26-9eb3-94b56c626c3b")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.15)
+			)
+			(justify left bottom)
 		)
 	)
 	(segment

@@ -4837,6 +4837,28 @@
 			)
 		)
 	)
+	(global_label "INNA"
+		(shape input)
+		(at 179.07 44.45 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "5b1602df-0abe-4ac5-a1f6-d0b8c0b669d8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 186.4096 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "SWCLK"
 		(shape input)
 		(at 92.71 100.33 0)
@@ -4850,6 +4872,28 @@
 		(uuid "5ded0130-c35c-44c6-a28e-ca85b938a9a0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 101.8448 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "INPA"
+		(shape input)
+		(at 179.07 41.91 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "63ddc965-a9fa-45ee-8836-b8df4d774ae6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 186.3491 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5361,6 +5405,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "5v5"
+		(shape input)
+		(at 179.07 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e172fd2f-e23d-4b06-9780-6aa7acfe569c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 185.4418 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -7501,6 +7567,79 @@
 			(project "KK_HAT"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 173.99 41.91 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "57885a55-57a7-4fe3-97c9-1ef18c5b671e")
+		(property "Reference" "J6"
+			(at 176.53 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "CAN_XH4"
+			(at 177.8 49.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_S4B-XH-A_1x04_P2.50mm_Horizontal"
+			(at 173.99 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 173.99 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 173.99 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e461bae0-c6b1-47fd-8c0c-9ed41d0c5219")
+		)
+		(pin "2"
+			(uuid "829e3330-df84-4c2c-9556-0c92ae48fdf8")
+		)
+		(pin "3"
+			(uuid "24c8c6e7-43d0-4bf8-b5d1-6c232ec6dda6")
+		)
+		(pin "4"
+			(uuid "0d68f76c-58cf-4762-a090-adb747810784")
+		)
+		(instances
+			(project "templateV4"
+				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -10539,6 +10678,74 @@
 			(project "KK_ICS"
 				(path "/dad43865-94b7-48b6-8150-814b9bad78ce"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "GND_10")
+		(lib_id "power:GND")
+		(at 179.07 46.99 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f9539e14-980a-4f2f-a6ee-b9bab01d8998")
+		(property "Reference" "#PWR07"
+			(at 185.42 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 182.88 46.99 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 179.07 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 179.07 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f8d5c648-5067-42db-8655-466aa7b5b828")
+		)
+		(instances
+			(project "templateV4"
+				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
