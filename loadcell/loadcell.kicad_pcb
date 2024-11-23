@@ -16002,14 +16002,6 @@
 		(uuid "d0a484ef-7e17-4ac0-8100-467b3e2519ea")
 	)
 	(segment
-		(start 205.125 54.075)
-		(end 203.543719 54.075)
-		(width 0.6)
-		(layer "F.Cu")
-		(net 35)
-		(uuid "9d27b988-abc9-4e6c-bb66-b030541e4c0a")
-	)
-	(segment
 		(start 196.775 53.275)
 		(end 195.65368 53.275)
 		(width 0.6)
