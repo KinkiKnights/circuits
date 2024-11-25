@@ -2313,6 +2313,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at -184.4625 -46.5 0)
+			(unlocked yes)
+			(layer "F.Cu")
+			(hide yes)
+			(uuid "676b6451-d6bc-4e04-994f-eecde6c51473")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/5511f2b0-abac-45be-ba92-6e62e2b4a513")
 		(sheetname "ルート")
@@ -5084,6 +5096,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C138340"
+			(at -189.4625 -38.5 0)
+			(unlocked yes)
+			(layer "F.Cu")
+			(hide yes)
+			(uuid "c4acc92a-c679-4d2c-b7db-ecbd751a8da8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/f9e4d5c2-48b7-40cb-8ffa-f6b1e3df31ee")
 		(sheetname "ルート")
@@ -5288,6 +5312,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7ce65802-cc4d-43f3-b708-df3c89de3d97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C138340"
+			(at 189.5375 59.5 0)
+			(unlocked yes)
+			(layer "F.Cu")
+			(hide yes)
+			(uuid "f2640e6d-a37f-4ae8-adce-250f5749b2ee")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6295,6 +6331,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cb8c6993-7806-458b-ba4d-b7883b75f569")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at -184.5375 -38.5 0)
+			(unlocked yes)
+			(layer "F.Cu")
+			(hide yes)
+			(uuid "5107a394-8d70-4915-ba6f-26994c91509e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8345,6 +8393,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C22775"
+			(at 198.4125 59 0)
+			(unlocked yes)
+			(layer "F.Cu")
+			(hide yes)
+			(uuid "72b1f362-c652-459a-8068-2e108f85acb9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/b0ac5182-ee0b-4d2c-b2e4-41ab1c0a46e2")
 		(sheetname "ルート")
@@ -8771,6 +8831,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e8aad6cd-8aa1-46dc-a7f6-750243af81b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C84105"
+			(at 184.5625 59.45 0)
+			(unlocked yes)
+			(layer "F.Cu")
+			(hide yes)
+			(uuid "63ba8664-5f39-407b-b252-f36d4d390965")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9279,6 +9351,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "82f86d05-94d4-4458-ab8e-e776a6d9379c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25808"
+			(at -184.4125 -42 0)
+			(unlocked yes)
+			(layer "F.Cu")
+			(hide yes)
+			(uuid "cea1b4af-0b81-44b5-a205-ca8ccc68461b")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9992,6 +10076,18 @@
 				)
 			)
 		)
+		(property "LCSC" "C25981"
+			(at -188.9125 -42 0)
+			(unlocked yes)
+			(layer "F.Cu")
+			(hide yes)
+			(uuid "0d5d0f14-3326-4588-9c43-48c36911460f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/aca7d753-cf23-4a27-8cfe-13b946f5f389")
 		(sheetname "ルート")
@@ -10418,6 +10514,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ce9577e7-d4ca-42fc-8631-2f34013c772e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at -193.4125 -59.5 0)
+			(unlocked yes)
+			(layer "F.Cu")
+			(hide yes)
+			(uuid "b7f9f885-eb0d-478e-b04b-cc0e4cac2faf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11215,6 +11323,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5322ee9e-73c4-44fd-9d8d-f2a685f48e18")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6705483"
+			(at 53.5 -187 0)
+			(unlocked yes)
+			(layer "F.Cu")
+			(hide yes)
+			(uuid "c7ec89d7-9d34-474f-a1bb-10678d8e0518")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12374,8 +12494,8 @@
 		(uuid "9cc2f4d5-5421-451a-9fd3-c8e6fb31adea")
 	)
 	(gr_circle
-		(center 163 29.25)
-		(end 166.5 29.25)
+		(center 180.5 70)
+		(end 184 70)
 		(stroke
 			(width 0.15)
 			(type default)
@@ -12408,7 +12528,7 @@
 	)
 	(gr_line
 		(start 220.5 24.25)
-		(end 163 24.25)
+		(end 181 24.25)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -12428,8 +12548,8 @@
 		(uuid "6f66a07a-4d7b-497f-8a7c-6c6a24464af3")
 	)
 	(gr_line
-		(start 158 29.25)
-		(end 158 72.75)
+		(start 176 29.25)
+		(end 176 72.75)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -12438,9 +12558,9 @@
 		(uuid "773b15db-1919-492c-beef-226699dd4e80")
 	)
 	(gr_arc
-		(start 160 74.75)
-		(mid 158.585786 74.164214)
-		(end 158 72.75)
+		(start 178 74.75)
+		(mid 176.585786 74.164214)
+		(end 176 72.75)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -12449,7 +12569,7 @@
 		(uuid "7e8f10e7-ba39-4608-aa46-705c9a984afd")
 	)
 	(gr_line
-		(start 160 74.75)
+		(start 178 74.75)
 		(end 220.5 74.75)
 		(stroke
 			(width 0.1)
@@ -12459,9 +12579,9 @@
 		(uuid "87b4adf0-abf2-440b-a6ef-120e53ff137d")
 	)
 	(gr_arc
-		(start 158 29.25)
-		(mid 159.464466 25.714466)
-		(end 163 24.25)
+		(start 176 29.25)
+		(mid 177.464466 25.714466)
+		(end 181 24.25)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -12470,8 +12590,8 @@
 		(uuid "a3bae1b2-6216-4aac-8a2b-c56503e264eb")
 	)
 	(gr_circle
-		(center 163 29.25)
-		(end 163 27.75)
+		(center 180.5 69.75)
+		(end 182 69.75)
 		(stroke
 			(width 0.1)
 			(type default)
@@ -12501,8 +12621,8 @@
 		(layer "Edge.Cuts")
 		(uuid "b57ef7e5-a5ea-4624-95fb-d8169a1c05ee")
 	)
-	(gr_text "Kinki Knights\nPWM Servo Ver.3.0 \nDesigned By Sanjof"
-		(at 159 72.25 270)
+	(gr_text "Kinki Knights\nLoadcell Ver.1.0 \nDesigned By Yumeno"
+		(at 177 66.5 270)
 		(layer "B.SilkS")
 		(uuid "2de58489-7709-4499-aea0-048e2bb34553")
 		(effects
@@ -12513,58 +12633,10 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "PWM4(Upper),5"
-		(at 158.25 36.5 0)
-		(layer "F.SilkS")
-		(uuid "0974e0ae-3e6d-4cbe-ab65-82a892aca812")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "PWM0(Upper),1"
-		(at 158.25 34 0)
-		(layer "F.SilkS")
-		(uuid "1f03f361-245e-4700-9abd-d162aafe70ed")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "PWM6(Upper),7"
-		(at 158.25 37.75 0)
-		(layer "F.SilkS")
-		(uuid "1f369d74-993e-4ef8-8ebb-8b6a02a26675")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
 	(gr_text "Free"
 		(at 197 36.25 180)
 		(layer "F.SilkS")
 		(uuid "9b7f29ac-1afb-4945-96ea-b6d8ccdcfb74")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.15)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "PWM2(Upper),3"
-		(at 158.25 35.25 0)
-		(layer "F.SilkS")
-		(uuid "c2282c96-ceb8-4694-9a4c-c159a893e016")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -16040,34 +16112,6 @@
 		(layer "F.Cu")
 		(net 38)
 		(uuid "d748f1ca-d9f8-49e4-bb46-546686f1e6f3")
-	)
-	(zone
-		(net 0)
-		(net_name "")
-		(layers "F&B.Cu" "Edge.Cuts")
-		(uuid "3748a14b-d0f9-4e1f-aa62-0b1de9aeffda")
-		(hatch edge 0.5)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.25)
-		(filled_areas_thickness no)
-		(keepout
-			(tracks not_allowed)
-			(vias not_allowed)
-			(pads not_allowed)
-			(copperpour not_allowed)
-			(footprints allowed)
-		)
-		(fill
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-		)
-		(polygon
-			(pts
-				(xy 160.5 27.5) (xy 160.5 31) (xy 165.5 31) (xy 165.5 27.5)
-			)
-		)
 	)
 	(zone
 		(net 13)
