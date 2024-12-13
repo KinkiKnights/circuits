@@ -3866,12 +3866,6 @@
 		(uuid "38350eca-73d4-472a-8caa-5022403c9448")
 	)
 	(junction
-		(at 265.43 171.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3a54dc8e-7235-49cc-a597-7eed51d46fa2")
-	)
-	(junction
 		(at 77.47 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3882,12 +3876,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4b448e94-2652-421f-bcd7-5b8bafb39c0a")
-	)
-	(junction
-		(at 273.05 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5063a1be-832b-43b2-a2e9-92f68a69edfa")
 	)
 	(junction
 		(at 102.87 24.13)
@@ -3908,18 +3896,6 @@
 		(uuid "64e38575-a2fd-437e-9d15-734ee0645e5b")
 	)
 	(junction
-		(at 257.81 137.16)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "74d8560e-012c-48a0-8c79-1f3bc41f04e7")
-	)
-	(junction
-		(at 273.05 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76470074-cec2-4987-a003-0e61dbfbed58")
-	)
-	(junction
 		(at 78.74 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3936,30 +3912,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a6e38c5b-43ca-40fb-a556-da2b36c80e7e")
-	)
-	(junction
-		(at 265.43 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ae7a49cc-1394-4b7e-9d82-246c618b190f")
-	)
-	(junction
-		(at 273.05 163.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "af8a189c-082c-40a4-8c08-1353b226a3fa")
-	)
-	(junction
-		(at 257.81 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cd7ec3de-b592-4a68-b61a-eae7e5dc8eef")
-	)
-	(junction
-		(at 265.43 115.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d3db291a-3e62-4e45-b82c-2c3ffc3e506d")
 	)
 	(junction
 		(at 78.74 195.58)
@@ -4008,12 +3960,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f7921e21-84f8-4b33-a90a-193ced09219f")
-	)
-	(junction
-		(at 257.81 163.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fe54831a-3d6f-4fb7-9daa-9a74c6c6b375")
 	)
 	(wire
 		(pts
@@ -4124,16 +4070,6 @@
 			(type default)
 		)
 		(uuid "20a3cde6-9d6d-4cbd-afee-f0b4449a2f1e")
-	)
-	(wire
-		(pts
-			(xy 265.43 144.78) (xy 265.43 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23cb5424-9bca-4780-82b5-7bd3cab70133")
 	)
 	(wire
 		(pts
@@ -4307,16 +4243,6 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 137.16) (xy 257.81 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43f7a05c-28e9-46ad-af0d-e8474c905a3a")
-	)
-	(wire
-		(pts
 			(xy 114.3 190.5) (xy 124.46 190.5)
 		)
 		(stroke
@@ -4334,16 +4260,6 @@
 			(type default)
 		)
 		(uuid "470f316b-211a-45f1-9569-e8cc4458f18a")
-	)
-	(wire
-		(pts
-			(xy 254 107.95) (xy 257.81 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47f122c3-3590-4c87-b775-e21d74b86574")
 	)
 	(wire
 		(pts
@@ -4377,36 +4293,6 @@
 	)
 	(wire
 		(pts
-			(xy 278.13 163.83) (xy 273.05 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e01dee9-7bb9-41b9-aa82-46d885f0dbb3")
-	)
-	(wire
-		(pts
-			(xy 265.43 171.45) (xy 273.05 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fe420b2-ac18-4c36-a572-f9815bc3075e")
-	)
-	(wire
-		(pts
-			(xy 265.43 115.57) (xy 273.05 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54c03e04-7ea6-47c3-a338-d42edfa77fdf")
-	)
-	(wire
-		(pts
 			(xy 227.33 59.69) (xy 227.33 62.23)
 		)
 		(stroke
@@ -4424,16 +4310,6 @@
 			(type default)
 		)
 		(uuid "5e9055a9-c359-4dd5-8a63-404d45ba3d68")
-	)
-	(wire
-		(pts
-			(xy 257.81 171.45) (xy 265.43 171.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6211871e-f835-4a0d-b75a-a38ceac1d08b")
 	)
 	(wire
 		(pts
@@ -4504,16 +4380,6 @@
 			(type default)
 		)
 		(uuid "71adadcf-7827-4616-a9b8-f5f9cdf898ed")
-	)
-	(wire
-		(pts
-			(xy 265.43 144.78) (xy 273.05 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "71ae0197-3e22-473f-838f-4d6a727fc1d2")
 	)
 	(wire
 		(pts
@@ -4627,16 +4493,6 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 144.78) (xy 265.43 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93f975b5-8bd6-4d44-acd1-a7064fe2d45d")
-	)
-	(wire
-		(pts
 			(xy 257.81 88.9) (xy 265.43 88.9)
 		)
 		(stroke
@@ -4667,16 +4523,6 @@
 	)
 	(wire
 		(pts
-			(xy 257.81 115.57) (xy 265.43 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9eaf9517-b200-40b9-a268-8b91638397ab")
-	)
-	(wire
-		(pts
 			(xy 50.8 71.12) (xy 50.8 72.39)
 		)
 		(stroke
@@ -4694,16 +4540,6 @@
 			(type default)
 		)
 		(uuid "a398fe90-d06a-4058-9efc-e4ea1c4ce6cc")
-	)
-	(wire
-		(pts
-			(xy 273.05 137.16) (xy 281.94 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a6a0319d-1564-4bd0-9ebc-e5f60243a27e")
 	)
 	(wire
 		(pts
@@ -4764,16 +4600,6 @@
 			(type default)
 		)
 		(uuid "b1863915-fdd3-40f0-9952-bb5140993a42")
-	)
-	(wire
-		(pts
-			(xy 278.13 107.95) (xy 273.05 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4b9bbde-2d59-4bd9-b677-d0d311446198")
 	)
 	(wire
 		(pts
@@ -4854,16 +4680,6 @@
 			(type default)
 		)
 		(uuid "c088a08b-c858-4ee5-b604-31f0b2b17704")
-	)
-	(wire
-		(pts
-			(xy 254 163.83) (xy 257.81 163.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0f7aad6-a599-4381-b4ca-6114f23d1779")
 	)
 	(wire
 		(pts
@@ -5303,28 +5119,6 @@
 			)
 		)
 	)
-	(global_label "5v5"
-		(shape input)
-		(at 254 107.95 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "02f504ff-cf40-4d21-8dae-34581c7bc1ef")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 247.6282 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "FG_stm32_mota1"
 		(shape input)
 		(at 92.71 64.77 0)
@@ -5523,28 +5317,6 @@
 			)
 		)
 	)
-	(global_label "5v5"
-		(shape input)
-		(at 229.87 163.83 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1d221eec-2ce7-4434-bc54-37754714e180")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 236.2418 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "CAN_H"
 		(shape input)
 		(at 21.59 33.02 0)
@@ -5624,28 +5396,6 @@
 		(uuid "2b5bf672-a3f9-42dd-b9b5-d785424bb605")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 234.9114 57.15 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "5vM"
-		(shape input)
-		(at 281.94 137.16 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2de710a4-bb52-4c8a-9b93-0b05e7f14cee")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 288.5537 137.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5809,28 +5559,6 @@
 			)
 		)
 	)
-	(global_label "3vM"
-		(shape input)
-		(at 278.13 107.95 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4173e89c-19a6-46da-8492-9984e5df3d82")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 284.7437 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "CAN_L"
 		(shape input)
 		(at 36.83 30.48 0)
@@ -5875,7 +5603,7 @@
 			)
 		)
 	)
-	(global_label "3vM"
+	(global_label "3v3"
 		(shape input)
 		(at 327.66 83.82 90)
 		(fields_autoplaced yes)
@@ -5887,7 +5615,7 @@
 		)
 		(uuid "4d2110b9-7cfe-42bf-a507-0085c50328d5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 327.66 77.2063 90)
+			(at 327.66 77.4482 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6161,28 +5889,6 @@
 			)
 		)
 	)
-	(global_label "5v5"
-		(shape input)
-		(at 228.6 106.68 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "789abc23-6441-4054-87a6-75cc71ea5aa5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 234.9718 106.68 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "xt_vcc"
 		(shape input)
 		(at 229.87 86.36 0)
@@ -6201,28 +5907,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "5v5"
-		(shape input)
-		(at 254 163.83 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7c5aeec7-fc27-4531-a685-787e0a5e2251")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 247.6282 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 				(hide yes)
 			)
 		)
@@ -6289,28 +5973,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "xt_vcc"
-		(shape input)
-		(at 256.54 137.16 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "81435c08-989f-4b69-b426-672cf25404ec")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 247.6886 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 				(hide yes)
 			)
 		)
@@ -6421,6 +6083,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "5vM"
+		(shape input)
+		(at 229.87 163.83 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "91fd0f3e-42a3-4432-8314-7ad0fa7e3c8b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 236.4837 163.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -6689,6 +6373,28 @@
 			)
 		)
 	)
+	(global_label "5vM"
+		(shape input)
+		(at 228.6 106.68 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ce554d75-36af-439b-a1d1-4f73d7aa00e1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 235.2137 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "5v5"
 		(shape input)
 		(at 77.47 20.32 90)
@@ -6799,7 +6505,7 @@
 			)
 		)
 	)
-	(global_label "3vM"
+	(global_label "3v3"
 		(shape input)
 		(at 327.66 140.97 90)
 		(fields_autoplaced yes)
@@ -6811,7 +6517,7 @@
 		)
 		(uuid "f2e4655a-b07f-4b0d-b91c-4438dd74d787")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 327.66 134.3563 90)
+			(at 327.66 134.5982 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6884,168 +6590,6 @@
 				)
 				(justify right)
 				(hide yes)
-			)
-		)
-	)
-	(global_label "3vM"
-		(shape input)
-		(at 278.13 163.83 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fce6ca02-0065-4957-a9c9-a7edfe47c6d8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 284.7437 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 273.05 140.97 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "04268e10-ca02-4bc3-ac21-95abb1be60fb")
-		(property "Reference" "C16"
-			(at 276.86 140.335 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 276.86 142.875 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 274.0152 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 273.05 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 273.05 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "08ae7dbe-2832-49a2-b123-b35252d48398")
-		)
-		(pin "2"
-			(uuid "d67f368f-2ce6-4463-87b8-b8b09d199d22")
-		)
-		(instances
-			(project "BLD1"
-				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-					(reference "C16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 273.05 111.76 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0440f432-46b3-40be-b0ff-bf7ac373bf63")
-		(property "Reference" "C13"
-			(at 276.86 111.125 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 276.86 113.665 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 274.0152 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 273.05 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 273.05 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "97e8b642-a385-44be-9495-81e8e56cfb95")
-		)
-		(pin "2"
-			(uuid "7d57092c-7c48-442b-b004-244649c2cf13")
-		)
-		(instances
-			(project "BLD1"
-				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-					(reference "C13")
-					(unit 1)
-				)
 			)
 		)
 	)
@@ -7162,7 +6706,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal"
 			(at 222.25 86.36 0)
 			(effects
 				(font
@@ -7290,73 +6834,6 @@
 			(project "KK_HAT"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "GND_7")
-		(lib_id "power:GND")
-		(at 265.43 115.57 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0d4a00ef-002f-4586-a819-dab74fd7004f")
-		(property "Reference" "#PWR029"
-			(at 265.43 121.92 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND1"
-			(at 265.43 120.65 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 265.43 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 265.43 115.57 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "51da8384-371f-40da-ae88-5fa9b8bf94a0")
-		)
-		(instances
-			(project "BLD1"
-				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -8519,7 +7996,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 223.52 163.83 0)
 			(effects
 				(font
@@ -8790,78 +8267,6 @@
 			(project "BLD1"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Regulator_Linear:AZ1084-5.0")
-		(at 265.43 137.16 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3e46abb9-e275-4bc8-a342-37f58c962910")
-		(property "Reference" "U10"
-			(at 265.43 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AZ1084-5.0"
-			(at 265.43 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 265.43 130.81 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AZ1084.pdf"
-			(at 265.43 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 265.43 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ae78290b-da7a-407e-ab4b-e17251f16474")
-		)
-		(pin "2"
-			(uuid "324d292c-33fb-489e-a7a4-d3b6104ed338")
-		)
-		(pin "3"
-			(uuid "05fc36f2-36eb-4ac9-8394-de9b824c8573")
-		)
-		(instances
-			(project "BLD1"
-				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -9140,72 +8545,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND1")
-		(at 265.43 147.32 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "52e5ef51-b2fb-45dd-9a1d-6679127939bb")
-		(property "Reference" "#PWR032"
-			(at 265.43 153.67 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND1"
-			(at 265.43 152.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 265.43 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND1\" , ground"
-			(at 265.43 147.32 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "30ea550e-a0a0-4ad9-bbc1-295724e81f15")
-		)
-		(instances
-			(project "BLD1"
-				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-					(reference "#PWR032")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 53.34 27.94 0)
 		(mirror x)
@@ -9300,73 +8639,6 @@
 			(project "KK_HAT"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "C1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "GND_7")
-		(lib_id "power:GND")
-		(at 265.43 171.45 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "56349f76-550e-4630-b0b8-68b88d08b77e")
-		(property "Reference" "#PWR033"
-			(at 265.43 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND1"
-			(at 265.43 176.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 265.43 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 265.43 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c2fa45e9-1251-4b28-a220-c8ba8f064743")
-		)
-		(instances
-			(project "BLD1"
-				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -9757,77 +9029,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 257.81 167.64 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6bceca93-7dbc-4d60-91a2-009b9226c4c0")
-		(property "Reference" "C15"
-			(at 254 167.005 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10uF"
-			(at 254 169.545 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 258.7752 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 257.81 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 257.81 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "678ca215-7bd4-4f04-9c23-f8b16d43c9a1")
-		)
-		(pin "2"
-			(uuid "312bae44-4126-4bdb-a1b8-bf4589ac665e")
-		)
-		(instances
-			(project "BLD1"
-				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-					(reference "C15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
 		(at 220.98 57.15 0)
 		(unit 1)
@@ -9853,7 +9054,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-M_1x02_P2.50mm_Horizontal"
 			(at 220.98 57.15 0)
 			(effects
 				(font
@@ -10249,78 +9450,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:AZ1084-3.3")
-		(at 265.43 163.83 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "82896f4f-342c-43b3-bb16-29401a57a129")
-		(property "Reference" "U11"
-			(at 265.43 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AZ1084-3.3"
-			(at 265.43 160.02 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 265.43 157.48 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AZ1084.pdf"
-			(at 265.43 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 265.43 163.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "e0c82f3f-b9b1-4bdf-8cc7-ae3a93cd49b1")
-		)
-		(pin "2"
-			(uuid "d4937d57-53e5-4298-a85f-8d2415454c39")
-		)
-		(pin "3"
-			(uuid "57f18ed0-c138-4eea-ad28-e1dea80a3b06")
-		)
-		(instances
-			(project "BLD1"
-				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-					(reference "U11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "GND_10")
 		(lib_id "power:GND")
 		(at 21.59 35.56 90)
@@ -10440,7 +9569,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 306.832 102.87 90)
 			(effects
 				(font
@@ -10668,147 +9797,6 @@
 			(project "KK_HAT"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 273.05 167.64 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9237afc6-cbda-459b-a8cd-f7f61e908f92")
-		(property "Reference" "C17"
-			(at 276.86 167.005 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 276.86 169.545 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 274.0152 171.45 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 273.05 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 273.05 167.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4d1450e6-f88c-40cc-bbcc-c71bbe372aee")
-		)
-		(pin "2"
-			(uuid "48d4edb3-a52f-4719-b525-edbada7dc808")
-		)
-		(instances
-			(project "BLD1"
-				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-					(reference "C17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 257.81 111.76 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "934651a2-2caf-426b-abd3-a8981565e18b")
-		(property "Reference" "C12"
-			(at 254 111.125 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10uF"
-			(at 254 113.665 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 258.7752 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 257.81 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 257.81 111.76 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "36946d68-06b2-48b4-9667-d48318ce17be")
-		)
-		(pin "2"
-			(uuid "e5306acf-23ed-480a-8ab8-27b245a2e83c")
-		)
-		(instances
-			(project "BLD1"
-				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -11550,78 +10538,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:AZ1084-3.3")
-		(at 265.43 107.95 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b0c16ad2-1d06-4eb0-8191-aeb85ba68d68")
-		(property "Reference" "U8"
-			(at 265.43 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AZ1084-3.3"
-			(at 265.43 104.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 265.43 101.6 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AZ1084.pdf"
-			(at 265.43 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 265.43 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "d1e3918f-53ba-4daf-a247-78e20ac12736")
-		)
-		(pin "2"
-			(uuid "b58316d6-ed67-4537-a722-02ad39069bd5")
-		)
-		(pin "3"
-			(uuid "739ea21d-12c2-499c-b2d3-17ff9df78d3a")
-		)
-		(instances
-			(project "BLD1"
-				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-					(reference "U8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND1")
 		(at 265.43 91.44 0)
 		(unit 1)
@@ -11892,7 +10808,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
 			(at 222.25 106.68 0)
 			(effects
 				(font
@@ -12345,7 +11261,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal"
 			(at 222.25 142.24 0)
 			(effects
 				(font
@@ -12578,76 +11494,6 @@
 			(project "KK_HAT_CAN"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 257.81 140.97 0)
-		(mirror x)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "d894b87d-f12b-4618-a990-3a31101f21f7")
-		(property "Reference" "C14"
-			(at 254 140.335 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10uF"
-			(at 256.54 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 258.7752 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 257.81 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 257.81 140.97 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "87c8f21c-0561-469d-b7d6-67650e4ea2d0")
-		)
-		(pin "2"
-			(uuid "251809ab-fe6e-4ebb-9cee-e8230f101e58")
-		)
-		(instances
-			(project "BLD1"
-				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -13406,7 +12252,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0201_0603Metric"
 			(at 306.832 160.02 90)
 			(effects
 				(font
