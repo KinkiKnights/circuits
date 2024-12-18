@@ -1,0 +1,6 @@
+情報: 表面(上面)の部品配置ファイル: 'C:\Users\kakut\kinki_knigts\circuits\MD_hp\md_drive\Gerber\md_drive-top-pos.csv'.
+情報: コンポーネントの数: 23.
+情報: 裏面(底面)の部品配置ファイル: 'C:\Users\kakut\kinki_knigts\circuits\MD_hp\md_drive\Gerber\md_drive-bottom-pos.csv'.
+情報: コンポーネントの数: 29.
+情報: 全体の部品数: 52.
+情報: ファイルの生成に成功しました。
