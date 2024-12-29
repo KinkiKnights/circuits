@@ -4323,7 +4323,7 @@
 		(uuid "1bbed782-bcbc-4a47-bdaf-3538c50d6f2b")
 	)
 	(junction
-		(at 165.608 38.354)
+		(at 165.735 38.735)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1d66aa19-8a6c-4eb8-b420-8e42b86844cd")
@@ -4347,7 +4347,7 @@
 		(uuid "3d39e5db-4e6e-43af-bf2a-c43cdfec0c67")
 	)
 	(junction
-		(at 148.844 30.734)
+		(at 148.971 31.115)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3db23b2e-59bb-4393-9eb8-4a9596feb13a")
@@ -4395,13 +4395,13 @@
 		(uuid "636347a1-b052-4fc2-b016-4e968db0d2dc")
 	)
 	(junction
-		(at 132.334 38.354)
+		(at 132.461 38.735)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6d37e201-285f-4abf-90f0-1281c0d4bc72")
 	)
 	(junction
-		(at 157.988 30.734)
+		(at 158.115 31.115)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e877853-c64c-4d29-8abd-5765d80c8594")
@@ -4413,7 +4413,7 @@
 		(uuid "74ebfe80-70c9-49eb-87c0-2d0be9a987eb")
 	)
 	(junction
-		(at 124.714 30.734)
+		(at 124.841 31.115)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7a825ea5-688f-496c-9dc7-d1d2c01c9038")
@@ -4497,7 +4497,7 @@
 		(uuid "c194328b-811f-4aea-ac1e-1edb5075e685")
 	)
 	(junction
-		(at 173.228 30.734)
+		(at 173.355 31.115)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c2be598d-9aff-40b3-97d2-44ba066960e2")
@@ -4509,7 +4509,7 @@
 		(uuid "cb9d3ad9-fb0d-465c-bbc5-a746681fa378")
 	)
 	(junction
-		(at 140.208 30.734)
+		(at 140.335 31.115)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cff3bb34-f9ae-4a16-9118-39137179db54")
@@ -4569,71 +4569,103 @@
 		(uuid "ff1a8c3b-c574-4046-a9b5-eb770ab6d2d0")
 	)
 	(no_connect
-		(at 265.43 57.658)
+		(at 265.43 57.15)
 		(uuid "013196e9-60a3-40cd-8bda-f04b0f0dfcf3")
 	)
 	(no_connect
-		(at 265.43 95.758)
+		(at 265.43 95.25)
 		(uuid "105e15b1-ca4a-43b1-bd34-812f4a754dad")
 	)
 	(no_connect
-		(at 229.87 47.498)
+		(at 229.87 46.99)
 		(uuid "19134143-18f1-4148-b7e9-a7b8a2bdc74d")
 	)
 	(no_connect
-		(at 265.43 60.198)
+		(at 265.43 59.69)
 		(uuid "1ab59b31-f8bd-45ac-84f7-b4c1dca77568")
 	)
 	(no_connect
-		(at 265.43 83.058)
+		(at 265.43 82.55)
 		(uuid "23a8402b-2438-49f7-8f83-b19a14daac08")
 	)
 	(no_connect
-		(at 265.43 50.038)
+		(at 229.87 52.07)
+		(uuid "29b16196-ea31-4992-af45-f099c5d3b492")
+	)
+	(no_connect
+		(at 265.43 49.53)
 		(uuid "33edde44-9f33-4deb-90da-766ba5d30ecf")
 	)
 	(no_connect
-		(at 229.87 83.058)
+		(at 265.43 34.29)
+		(uuid "3a985e27-476e-4b32-bffd-d99cfe5e76c8")
+	)
+	(no_connect
+		(at 229.87 82.55)
 		(uuid "43d522f9-78d8-4f92-b2ec-c47149e190c1")
 	)
 	(no_connect
-		(at 229.87 42.418)
+		(at 229.87 41.91)
 		(uuid "46fdad56-06db-42d1-9fc7-1c3b58a6ebcf")
 	)
 	(no_connect
-		(at 265.43 67.818)
+		(at 265.43 67.31)
 		(uuid "488b5206-4019-4d03-bb21-0cef4e8d1a8b")
 	)
 	(no_connect
-		(at 229.87 65.278)
+		(at 229.87 64.77)
 		(uuid "4ebea700-00c0-4ca7-b3d8-1a6a6f544bba")
+	)
+	(no_connect
+		(at 229.87 57.15)
+		(uuid "67a8a858-8912-496f-952b-f05ee7836228")
+	)
+	(no_connect
+		(at 265.43 41.91)
+		(uuid "6ba8913d-989c-4dae-8caf-76eb6c2e8659")
+	)
+	(no_connect
+		(at 229.87 59.69)
+		(uuid "7c2b237f-1f87-46b5-b3a8-836fe4876841")
 	)
 	(no_connect
 		(at 218.948 39.878)
 		(uuid "7daba7f3-c23a-4991-82bf-4d1f618f1696")
 	)
 	(no_connect
-		(at 265.43 39.878)
+		(at 229.87 90.17)
+		(uuid "7ddd1daa-8dcb-481d-8096-ae0248fba408")
+	)
+	(no_connect
+		(at 265.43 39.37)
 		(uuid "91363626-c268-46e0-a82c-ddf857f3d4d1")
 	)
 	(no_connect
-		(at 229.87 80.518)
+		(at 229.87 80.01)
 		(uuid "98b86047-e7e4-4eec-93ea-3aafbeb67632")
 	)
 	(no_connect
-		(at 229.87 62.738)
+		(at 229.87 62.23)
 		(uuid "a5455c2d-9952-4a5a-8da7-e2443158b79d")
 	)
 	(no_connect
-		(at 265.43 93.218)
+		(at 265.43 92.71)
 		(uuid "c44356b7-fb9c-43e6-96ee-80def42446b5")
 	)
 	(no_connect
-		(at 229.87 77.978)
+		(at 229.87 54.61)
+		(uuid "c98e3be1-ed37-4639-a263-e1a979a8dd45")
+	)
+	(no_connect
+		(at 229.87 77.47)
 		(uuid "dfdbf4a9-acd5-429e-bdf8-a43593281ff3")
 	)
 	(no_connect
-		(at 265.43 105.918)
+		(at 265.43 36.83)
+		(uuid "e3ea8afc-163c-45de-b7b6-53e4bd411865")
+	)
+	(no_connect
+		(at 265.43 105.41)
 		(uuid "edfd3751-8089-40f9-8121-5552fcfb462e")
 	)
 	(wire
@@ -4645,6 +4677,16 @@
 			(type default)
 		)
 		(uuid "0207695b-62ea-45b3-a0a3-250623600752")
+	)
+	(wire
+		(pts
+			(xy 250.19 115.57) (xy 250.19 116.078)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03e6f4ad-d019-48f9-bd1a-c26e57825a30")
 	)
 	(wire
 		(pts
@@ -4698,6 +4740,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 115.57) (xy 247.65 116.078)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0de01bb6-004e-41ab-b76f-69b42e1aeeee")
+	)
+	(wire
+		(pts
 			(xy 82.296 84.836) (xy 87.376 84.836)
 		)
 		(stroke
@@ -4708,7 +4760,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.844 30.734) (xy 157.988 30.734)
+			(xy 148.971 31.115) (xy 158.115 31.115)
 		)
 		(stroke
 			(width 0)
@@ -4745,6 +4797,16 @@
 			(type default)
 		)
 		(uuid "131d3909-bbc1-4ccf-ab49-cbb748dc3896")
+	)
+	(wire
+		(pts
+			(xy 265.43 62.23) (xy 265.43 62.738)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16465db2-facb-47d6-b0b1-dd58d713273f")
 	)
 	(wire
 		(pts
@@ -4818,6 +4880,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 39.878) (xy 224.028 39.878)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ff8626a-50dd-44ee-86aa-65270aab34e0")
+	)
+	(wire
+		(pts
 			(xy 54.102 53.848) (xy 67.056 53.848)
 		)
 		(stroke
@@ -4848,7 +4920,17 @@
 	)
 	(wire
 		(pts
-			(xy 229.87 29.718) (xy 206.248 29.718)
+			(xy 265.43 102.87) (xy 265.43 103.378)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2369ee15-ba6d-4a63-9938-f7ff8b4941ff")
+	)
+	(wire
+		(pts
+			(xy 229.87 29.21) (xy 229.235 29.21)
 		)
 		(stroke
 			(width 0)
@@ -4928,6 +5010,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 31.75) (xy 265.43 32.258)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38876fec-477a-4100-bed7-691f866084f3")
+	)
+	(wire
+		(pts
 			(xy 47.244 47.498) (xy 63.5 47.498)
 		)
 		(stroke
@@ -4958,7 +5050,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.988 38.354) (xy 165.608 38.354)
+			(xy 158.115 38.735) (xy 165.735 38.735)
 		)
 		(stroke
 			(width 0)
@@ -4978,6 +5070,26 @@
 	)
 	(wire
 		(pts
+			(xy 229.87 67.31) (xy 229.87 67.818)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f010ae9-ff83-4f4d-bdba-a246d53accad")
+	)
+	(wire
+		(pts
+			(xy 265.43 46.99) (xy 265.43 47.498)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42801892-9aa4-4120-b047-13a7631d4d7d")
+	)
+	(wire
+		(pts
 			(xy 247.65 24.638) (xy 250.19 24.638)
 		)
 		(stroke
@@ -4988,6 +5100,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 100.33) (xy 265.43 100.838)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43959af6-71e1-4b67-84da-b6465e98c5e0")
+	)
+	(wire
+		(pts
 			(xy 206.248 48.768) (xy 193.2085 48.768)
 		)
 		(stroke
@@ -4995,6 +5117,26 @@
 			(type default)
 		)
 		(uuid "443c0d5f-b8be-407e-9e3b-ef80108aff5e")
+	)
+	(wire
+		(pts
+			(xy 265.43 74.93) (xy 265.43 75.438)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44879a2c-a557-4a0d-bffa-eef85a42f926")
+	)
+	(wire
+		(pts
+			(xy 229.235 29.21) (xy 229.235 29.718)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4755d059-9a8f-4fce-8399-585da3bfabcb")
 	)
 	(wire
 		(pts
@@ -5048,6 +5190,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 44.45) (xy 265.43 44.958)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5445596b-bbc4-4dcf-b53c-66cdd2679b71")
+	)
+	(wire
+		(pts
 			(xy 87.63 40.386) (xy 75.692 40.386)
 		)
 		(stroke
@@ -5055,6 +5207,16 @@
 			(type default)
 		)
 		(uuid "550eb518-649c-4c88-9e29-775309901a6b")
+	)
+	(wire
+		(pts
+			(xy 229.87 87.63) (xy 229.87 88.138)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58d00ef6-70e2-47e6-b8fb-22ba798f8491")
 	)
 	(wire
 		(pts
@@ -5078,6 +5240,26 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 90.17) (xy 265.43 90.678)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fed61c1-3dc1-481c-8130-bb74a8a81549")
+	)
+	(wire
+		(pts
+			(xy 252.73 24.13) (xy 252.73 24.638)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61391e6c-a7b2-44f4-8abd-6fd1b503639d")
+	)
+	(wire
+		(pts
 			(xy 32.004 109.728) (xy 40.64 109.728)
 		)
 		(stroke
@@ -5085,6 +5267,26 @@
 			(type default)
 		)
 		(uuid "643379fe-3ad6-42ab-8494-050a6134b250")
+	)
+	(wire
+		(pts
+			(xy 255.27 24.13) (xy 255.27 24.638)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66f02c56-34ce-4617-be83-6cdbffdb78f0")
+	)
+	(wire
+		(pts
+			(xy 229.235 29.718) (xy 206.248 29.718)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67592f47-1b58-4405-8464-2dc83cf79273")
 	)
 	(wire
 		(pts
@@ -5098,7 +5300,17 @@
 	)
 	(wire
 		(pts
-			(xy 139.954 30.734) (xy 140.208 30.734)
+			(xy 265.43 29.21) (xy 265.43 29.718)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c2d7bc8-8e39-4786-8362-74cc829d7277")
+	)
+	(wire
+		(pts
+			(xy 140.081 31.115) (xy 140.335 31.115)
 		)
 		(stroke
 			(width 0)
@@ -5158,6 +5370,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 52.07) (xy 265.43 52.578)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ad0115b-a782-4acd-8139-fc83129b6ce4")
+	)
+	(wire
+		(pts
 			(xy 21.844 39.243) (xy 21.844 39.878)
 		)
 		(stroke
@@ -5168,7 +5390,7 @@
 	)
 	(wire
 		(pts
-			(xy 211.836 37.084) (xy 211.836 34.798)
+			(xy 211.836 37.084) (xy 211.836 34.29)
 		)
 		(stroke
 			(width 0)
@@ -5185,6 +5407,16 @@
 			(type default)
 		)
 		(uuid "83390dc8-4296-4e27-bd6f-d185e397debe")
+	)
+	(wire
+		(pts
+			(xy 250.19 24.13) (xy 250.19 24.638)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "835a297d-cf65-4714-acb4-32896e4e66dd")
 	)
 	(wire
 		(pts
@@ -5218,6 +5450,16 @@
 	)
 	(wire
 		(pts
+			(xy 229.87 72.39) (xy 229.87 72.898)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "894ecf4e-6850-4bf6-9974-29a8c7112aa7")
+	)
+	(wire
+		(pts
 			(xy 34.544 112.268) (xy 45.72 112.268)
 		)
 		(stroke
@@ -5228,7 +5470,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.334 38.354) (xy 140.208 38.354)
+			(xy 132.461 38.735) (xy 140.335 38.735)
 		)
 		(stroke
 			(width 0)
@@ -5258,7 +5500,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.608 38.354) (xy 173.228 38.354)
+			(xy 165.735 38.735) (xy 173.355 38.735)
 		)
 		(stroke
 			(width 0)
@@ -5278,7 +5520,7 @@
 	)
 	(wire
 		(pts
-			(xy 211.836 34.798) (xy 229.87 34.798)
+			(xy 211.836 34.29) (xy 229.87 34.29)
 		)
 		(stroke
 			(width 0)
@@ -5288,7 +5530,17 @@
 	)
 	(wire
 		(pts
-			(xy 121.158 30.734) (xy 124.714 30.734)
+			(xy 265.43 107.95) (xy 265.43 108.458)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "972809ba-47e5-45dc-aacc-9bd12bcbbf07")
+	)
+	(wire
+		(pts
+			(xy 121.285 31.115) (xy 124.841 31.115)
 		)
 		(stroke
 			(width 0)
@@ -5348,6 +5600,16 @@
 	)
 	(wire
 		(pts
+			(xy 229.87 95.25) (xy 229.87 95.758)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2d7656d-5ac5-451b-ada3-c5702b4b3a59")
+	)
+	(wire
+		(pts
 			(xy 77.47 38.608) (xy 77.47 37.338)
 		)
 		(stroke
@@ -5355,6 +5617,16 @@
 			(type default)
 		)
 		(uuid "a383a351-5d46-4613-ba0c-a18bd46f55cd")
+	)
+	(wire
+		(pts
+			(xy 229.87 74.93) (xy 229.87 75.438)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7d159fe-b7c1-4d3a-a543-796e37f10a02")
 	)
 	(wire
 		(pts
@@ -5388,6 +5660,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 97.79) (xy 265.43 98.298)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b35bc0cc-0307-46fd-9167-a5c9c867a003")
+	)
+	(wire
+		(pts
 			(xy 34.544 87.122) (xy 45.72 87.122)
 		)
 		(stroke
@@ -5395,6 +5677,16 @@
 			(type default)
 		)
 		(uuid "b5bc65b0-e69a-4f29-aed0-99158ef8a575")
+	)
+	(wire
+		(pts
+			(xy 265.43 85.09) (xy 265.43 85.598)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7eec459-e17d-4650-8057-d8556a4cd9e8")
 	)
 	(wire
 		(pts
@@ -5438,6 +5730,16 @@
 	)
 	(wire
 		(pts
+			(xy 245.11 24.13) (xy 245.11 24.638)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc54de16-3c9e-46b9-ba4b-860155bdd022")
+	)
+	(wire
+		(pts
 			(xy 63.5 47.498) (xy 63.5 46.101)
 		)
 		(stroke
@@ -5445,6 +5747,16 @@
 			(type default)
 		)
 		(uuid "bd1a2c20-d7c0-490d-b98e-5beb92ec484b")
+	)
+	(wire
+		(pts
+			(xy 265.43 77.47) (xy 265.43 77.978)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf5640c6-f086-421c-82c4-44cf26caac42")
 	)
 	(wire
 		(pts
@@ -5458,6 +5770,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 80.01) (xy 265.43 80.518)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c554eeea-d4be-40a3-91ba-a4d0f258a8f1")
+	)
+	(wire
+		(pts
 			(xy 54.102 51.308) (xy 67.056 51.308)
 		)
 		(stroke
@@ -5465,6 +5787,26 @@
 			(type default)
 		)
 		(uuid "c5f1db7c-3662-4d56-b1ea-229277835271")
+	)
+	(wire
+		(pts
+			(xy 265.43 64.77) (xy 265.43 65.278)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb26b794-0a0d-47cb-a7f2-7c944e718522")
+	)
+	(wire
+		(pts
+			(xy 247.65 24.13) (xy 247.65 24.638)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cba058ce-f521-4749-bd08-7ce42345a9c6")
 	)
 	(wire
 		(pts
@@ -5498,6 +5840,26 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 87.63) (xy 265.43 88.138)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfa2a3cb-5f2d-4e4e-ae17-bea453950c7e")
+	)
+	(wire
+		(pts
+			(xy 265.43 54.61) (xy 265.43 55.118)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d02aed48-caf8-45b7-ac14-67cb50ed31c5")
+	)
+	(wire
+		(pts
 			(xy 221.488 42.418) (xy 221.488 43.688)
 		)
 		(stroke
@@ -5508,7 +5870,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.028 39.878) (xy 229.87 39.878)
+			(xy 228.6 39.37) (xy 229.87 39.37)
 		)
 		(stroke
 			(width 0)
@@ -5518,7 +5880,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.228 30.734) (xy 178.054 30.734)
+			(xy 173.355 31.115) (xy 178.181 31.115)
 		)
 		(stroke
 			(width 0)
@@ -5558,6 +5920,16 @@
 	)
 	(wire
 		(pts
+			(xy 229.87 69.85) (xy 229.87 70.358)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d87b285f-12ba-4b7a-ad1a-20dec95fd7db")
+	)
+	(wire
+		(pts
 			(xy 34.544 102.108) (xy 34.544 104.648)
 		)
 		(stroke
@@ -5565,6 +5937,26 @@
 			(type default)
 		)
 		(uuid "db32d96b-6e7c-48de-8850-dae5dd9175be")
+	)
+	(wire
+		(pts
+			(xy 228.6 39.37) (xy 228.6 39.878)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd3d172e-b1ae-49b4-a8d0-979dcdcc0c68")
+	)
+	(wire
+		(pts
+			(xy 229.87 85.09) (xy 229.87 85.598)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ddbfdd5f-263f-4f8d-b788-8e131efe4725")
 	)
 	(wire
 		(pts
@@ -5608,6 +6000,16 @@
 	)
 	(wire
 		(pts
+			(xy 265.43 72.39) (xy 265.43 72.898)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eacc8dab-a416-45ae-b8e9-2bf840013dde")
+	)
+	(wire
+		(pts
 			(xy 229.87 116.078) (xy 247.65 116.078)
 		)
 		(stroke
@@ -5628,7 +6030,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.714 38.354) (xy 132.334 38.354)
+			(xy 124.841 38.735) (xy 132.461 38.735)
 		)
 		(stroke
 			(width 0)
@@ -5658,7 +6060,17 @@
 	)
 	(wire
 		(pts
-			(xy 140.208 30.734) (xy 148.844 30.734)
+			(xy 242.57 24.13) (xy 242.57 24.638)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd887c52-70d7-4a86-b735-e6faa89df0b9")
+	)
+	(wire
+		(pts
+			(xy 140.335 31.115) (xy 148.971 31.115)
 		)
 		(stroke
 			(width 0)
@@ -5723,17 +6135,6 @@
 		)
 		(uuid "23611f1e-da2c-4f86-9ed8-609e2c74368f")
 	)
-	(text "Blue"
-		(exclude_from_sim no)
-		(at 49.276 144.018 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "26333c2d-d124-46cf-a2b0-97f57acf15fe")
-	)
 	(text "CAN"
 		(exclude_from_sim no)
 		(at 99.314 64.516 0)
@@ -5746,13 +6147,24 @@
 	)
 	(text "LED\n"
 		(exclude_from_sim no)
-		(at 102.616 160.528 0)
+		(at 50.165 161.925 0)
 		(effects
 			(font
 				(size 3.81 3.81)
 			)
 		)
 		(uuid "2cebd12d-d0e0-46fd-b32c-baa7e72b2bf6")
+	)
+	(text "Red"
+		(exclude_from_sim no)
+		(at 48.641 144.653 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "410250e1-d6e9-47cc-93ae-442ff48fdf1e")
 	)
 	(text "Red"
 		(exclude_from_sim no)
@@ -5764,61 +6176,6 @@
 			(justify left bottom)
 		)
 		(uuid "49f083a4-3fde-474a-89c8-d8627caec01e")
-	)
-	(text "Red"
-		(exclude_from_sim no)
-		(at 102.362 144.78 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7cd12abc-f1b0-4855-b91e-013e81c62901")
-	)
-	(text "Red"
-		(exclude_from_sim no)
-		(at 81.026 144.526 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "80f5c5a6-0a3c-42f9-9254-b46dd5d0dbfe")
-	)
-	(text "Blue"
-		(exclude_from_sim no)
-		(at 92.202 144.526 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ae35ec37-75d1-4ee1-ba0e-23c5ef06ea25")
-	)
-	(text "Blue"
-		(exclude_from_sim no)
-		(at 70.866 144.272 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "df49206d-576d-4c8c-8813-80d0761d3286")
-	)
-	(text "Red"
-		(exclude_from_sim no)
-		(at 59.436 144.272 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e854a11e-d4cb-4444-a487-303a7417e327")
 	)
 	(global_label "Enc1B"
 		(shape input)
@@ -5886,28 +6243,6 @@
 			)
 		)
 	)
-	(global_label "CW3"
-		(shape input)
-		(at 229.87 52.578 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "17709b0c-b592-41a9-b561-e27a71747736")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 222.9539 52.578 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "UART_TX"
 		(shape input)
 		(at 131.572 88.9 180)
@@ -5943,28 +6278,6 @@
 		(uuid "2176ff06-4635-42f0-bfe1-09bb0798f849")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 40.1107 133.604 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CCW3"
-		(shape input)
-		(at 77.47 133.858 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "23b88fd8-6bc1-4495-b009-54ea5dbc8e6d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 85.5767 133.858 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6062,50 +6375,6 @@
 			)
 		)
 	)
-	(global_label "CW4"
-		(shape input)
-		(at 229.87 57.658 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "34c127af-5fcc-4e60-a53b-2ce4422cecc1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 222.9539 57.658 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CCW4"
-		(shape input)
-		(at 229.87 60.198 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "34e01ef3-8bd1-487a-b1f7-9c5fe5c630ab")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 221.6839 60.198 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "Enc3B"
 		(shape input)
 		(at 32.004 112.268 180)
@@ -6124,28 +6393,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CCW2"
-		(shape input)
-		(at 265.43 42.418 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "3aa20750-bfd2-465d-a439-932f8c6803fc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 273.6161 42.418 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 				(hide yes)
 			)
 		)
@@ -6238,28 +6485,6 @@
 			)
 		)
 	)
-	(global_label "CW4"
-		(shape input)
-		(at 88.646 133.858 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4b312cdf-7e77-4750-bdac-25f9a2367998")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.4827 133.858 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "Enc4B"
 		(shape input)
 		(at 265.43 90.678 0)
@@ -6295,28 +6520,6 @@
 		(uuid "53708891-9bb9-471c-a430-b7adf5ae915d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 23.2925 34.798 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CW2"
-		(shape input)
-		(at 229.87 90.678 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "5618c642-6997-4a48-ad9e-147bdd8b2daa")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 222.9539 90.678 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6414,9 +6617,9 @@
 			)
 		)
 	)
-	(global_label "CCW3"
+	(global_label "Logic_PW"
 		(shape input)
-		(at 229.87 55.118 180)
+		(at 121.285 31.115 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6424,9 +6627,9 @@
 			)
 			(justify right)
 		)
-		(uuid "71a457f6-3bc6-494d-a27d-d2536701338b")
+		(uuid "7a665bbb-daf0-48b9-bdb1-a90ab7e05dd9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 221.6839 55.118 0)
+			(at 109.5913 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6546,28 +6749,6 @@
 			)
 		)
 	)
-	(global_label "CW2"
-		(shape input)
-		(at 45.72 133.35 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8d511d19-4e90-4a4c-b22e-f16a7548b650")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 52.5567 133.35 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "PWM_L1"
 		(shape input)
 		(at 161.29 116.332 0)
@@ -6647,28 +6828,6 @@
 		(uuid "a02b9db0-d040-4f24-9631-b6dc2f31c640")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 170.8118 130.048 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CW3"
-		(shape input)
-		(at 67.31 133.604 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a13acbfa-0de0-498e-9706-b34019de8325")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.1467 133.604 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6832,28 +6991,6 @@
 			)
 		)
 	)
-	(global_label "CCW4"
-		(shape input)
-		(at 98.806 134.112 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c4c68135-85dd-4165-8eb4-235e5d2e755a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 106.9127 134.112 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "CAN2_TX"
 		(shape input)
 		(at 265.43 103.378 0)
@@ -6986,28 +7123,6 @@
 			)
 		)
 	)
-	(global_label "CCW2"
-		(shape input)
-		(at 55.88 133.604 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "daa30155-08c3-45ab-b7c2-6439b20631ab")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 63.9867 133.604 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "CCW1"
 		(shape input)
 		(at 229.87 88.138 180)
@@ -7048,6 +7163,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Logic_PW"
+		(shape input)
+		(at 45.085 133.985 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e7f6c14d-b422-4214-bba4-bd49c5da4e48")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 56.7787 133.985 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -7757,7 +7894,7 @@
 	(symbol
 		(lib_name "GND_2")
 		(lib_id "power:GND")
-		(at 132.334 38.354 0)
+		(at 132.461 38.735 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7766,7 +7903,7 @@
 		(fields_autoplaced yes)
 		(uuid "1672b45d-94ff-40a9-bd16-86772ac3c4ae")
 		(property "Reference" "#PWR021"
-			(at 132.334 44.704 0)
+			(at 132.461 45.085 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7775,7 +7912,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 132.334 43.18 0)
+			(at 132.461 43.561 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7783,7 +7920,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.334 38.354 0)
+			(at 132.461 38.735 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7792,7 +7929,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.334 38.354 0)
+			(at 132.461 38.735 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7801,7 +7938,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 132.334 38.354 0)
+			(at 132.461 38.735 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7822,35 +7959,17 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 45.72 144.78 90)
+		(lib_id "power:GND")
+		(at 45.085 149.225 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "16b73fb1-1d34-41d2-aea4-b73962caba1d")
-		(property "Reference" "D4"
-			(at 48.768 145.7325 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "CW2"
-			(at 48.768 148.2725 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "MD_formica_expander:LED"
-			(at 45.72 144.78 0)
+		(uuid "1f949f6b-d82a-4bc2-99e3-6d82fa35f74a")
+		(property "Reference" "#PWR05"
+			(at 45.085 155.575 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7858,8 +7977,25 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
-			(at 45.72 144.78 0)
+		(property "Value" "GND"
+			(at 45.085 154.559 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.085 149.225 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 45.085 149.225 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7868,7 +8004,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 45.72 144.78 0)
+			(at 45.085 149.225 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7877,85 +8013,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "4096e7f2-8bd9-436a-8dca-54ec494f6d64")
-		)
-		(pin "2"
-			(uuid "e6112a04-a84a-4e21-9c7b-e66deec80d9b")
+			(uuid "cb0a6c84-edd2-4172-b3e9-6a6716da9276")
 		)
 		(instances
-			(project "MD_formica_expander_ Act"
+			(project "md_seigyo"
 				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 98.806 137.922 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "18509365-5ba8-4ee8-8911-788aed002f58")
-		(property "Reference" "R16"
-			(at 101.6 137.287 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2k"
-			(at 101.6 139.827 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MD_formica_expander:R"
-			(at 97.028 137.922 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 98.806 137.922 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 98.806 137.922 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ab062b72-57d6-4f4d-a029-61e41cb8f58f")
-		)
-		(pin "2"
-			(uuid "4619eed0-081e-48a8-a625-79bae1efb9bf")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "R16")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -8032,7 +8095,7 @@
 	)
 	(symbol
 		(lib_id "Regulator_Linear:AZ1084-3.3")
-		(at 165.608 30.734 0)
+		(at 165.735 31.115 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8041,7 +8104,7 @@
 		(fields_autoplaced yes)
 		(uuid "2236374c-b5a9-4cb8-ab57-c2e26c5d36e5")
 		(property "Reference" "U3"
-			(at 165.608 24.13 0)
+			(at 165.735 24.511 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8049,7 +8112,7 @@
 			)
 		)
 		(property "Value" "AZ1084-3.3"
-			(at 165.608 26.67 0)
+			(at 165.735 27.051 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8057,7 +8120,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 165.608 24.384 0)
+			(at 165.735 24.765 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8067,7 +8130,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AZ1084.pdf"
-			(at 165.608 30.734 0)
+			(at 165.735 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8076,7 +8139,7 @@
 			)
 		)
 		(property "Description" "5A 12V Fixed LDO Linear Regulator, 1.5V, TO-220/TO-252/TO-263"
-			(at 165.608 30.734 0)
+			(at 165.735 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8176,7 +8239,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 121.158 30.734 0)
+		(at 121.285 31.115 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8185,7 +8248,7 @@
 		(fields_autoplaced yes)
 		(uuid "22a6450e-4f54-4412-9ab4-fbf5e28c8e4f")
 		(property "Reference" "#PWR027"
-			(at 121.158 34.544 0)
+			(at 121.285 34.925 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8194,7 +8257,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 121.158 26.416 0)
+			(at 121.285 26.797 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8202,7 +8265,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 121.158 30.734 0)
+			(at 121.285 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8211,7 +8274,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.158 30.734 0)
+			(at 121.285 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8220,7 +8283,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 121.158 30.734 0)
+			(at 121.285 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8307,78 +8370,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 67.31 145.034 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "23ec2fa5-6244-4d89-9293-663f253e9d49")
-		(property "Reference" "D6"
-			(at 70.358 145.9865 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "CW3"
-			(at 70.358 148.5265 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "MD_formica_expander:LED"
-			(at 67.31 145.034 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 67.31 145.034 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 67.31 145.034 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "9e335a0d-2db5-40e2-acbb-ee94ed32e68c")
-		)
-		(pin "2"
-			(uuid "825b3ef8-2b75-4091-bab0-dc4bd2645956")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Regulator_Linear:AZ1084-5.0")
-		(at 132.334 30.734 0)
+		(at 132.461 31.115 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8387,7 +8380,7 @@
 		(fields_autoplaced yes)
 		(uuid "2440b4e8-b38b-4200-afac-14a9084e5a00")
 		(property "Reference" "U1"
-			(at 132.334 24.13 0)
+			(at 132.461 24.511 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8395,7 +8388,7 @@
 			)
 		)
 		(property "Value" "AZ1084-5.0"
-			(at 132.334 26.67 0)
+			(at 132.461 27.051 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8403,7 +8396,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:TO-252-2"
-			(at 132.334 24.384 0)
+			(at 132.461 24.765 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8413,7 +8406,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.diodes.com/assets/Datasheets/AZ1084.pdf"
-			(at 132.334 30.734 0)
+			(at 132.461 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8422,7 +8415,7 @@
 			)
 		)
 		(property "Description" "5A 12V Fixed LDO Linear Regulator, 1.5V, TO-220/TO-252/TO-263"
-			(at 132.334 30.734 0)
+			(at 132.461 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8450,7 +8443,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 140.208 34.544 0)
+		(at 140.335 34.925 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8459,7 +8452,7 @@
 		(fields_autoplaced yes)
 		(uuid "246961d5-0d9f-4343-979a-86b9bc9ac31a")
 		(property "Reference" "C3"
-			(at 144.018 33.909 0)
+			(at 144.145 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8468,7 +8461,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 144.018 36.449 0)
+			(at 144.145 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8477,7 +8470,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 141.1732 38.354 0)
+			(at 141.3002 38.735 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8486,7 +8479,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 140.208 34.544 0)
+			(at 140.335 34.925 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8495,7 +8488,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 140.208 34.544 0)
+			(at 140.335 34.925 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8816,76 +8809,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 77.47 145.288 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "335ca4da-5c69-44c7-b3de-990c6a93693d")
-		(property "Reference" "D7"
-			(at 80.518 146.2405 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "CCW3"
-			(at 80.518 148.7805 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "MD_formica_expander:LED"
-			(at 77.47 145.288 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 77.47 145.288 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 145.288 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "8004b8bb-41a9-4682-96b8-5fd33e68d6f7")
-		)
-		(pin "2"
-			(uuid "fb0e583c-3d81-40b6-9965-88fc23422f54")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "D7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 82.296 81.026 180)
 		(unit 1)
@@ -9055,7 +8978,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MD_formica_expander:R"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 31.496 137.414 90)
 			(effects
 				(font
@@ -9099,76 +9022,6 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 67.31 137.414 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3fea7511-e0d8-4d22-8c2e-202560410b06")
-		(property "Reference" "R13"
-			(at 70.104 136.779 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 70.104 139.319 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MD_formica_expander:R"
-			(at 65.532 137.414 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 67.31 137.414 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 67.31 137.414 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "a97d4999-dbb8-424c-99de-7e415ba0cf68")
-		)
-		(pin "2"
-			(uuid "49042ecb-7bfd-4459-b44e-145f50f98a87")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
 		(at 23.114 137.16 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -9195,7 +9048,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MD_formica_expander:R"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 21.336 137.16 90)
 			(effects
 				(font
@@ -9232,76 +9085,6 @@
 			(project "MD_formica_expander_ Act"
 				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
 					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 55.88 145.034 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4369342b-35c5-4c19-b82f-08bb4110139d")
-		(property "Reference" "D5"
-			(at 58.928 145.9865 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "CCW2"
-			(at 58.928 148.5265 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "MD_formica_expander:LED"
-			(at 55.88 145.034 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 55.88 145.034 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 55.88 145.034 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "6f7a70f0-96d5-45b1-871a-d4d683bc2d7c")
-		)
-		(pin "2"
-			(uuid "48475d65-e025-420d-b72a-ecbed9737ca6")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -9666,6 +9449,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 45.085 137.795 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "565539f0-f78b-4bfe-bf6d-fabb458a3202")
+		(property "Reference" "R5"
+			(at 47.879 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 47.879 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 43.307 137.795 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 45.085 137.795 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 45.085 137.795 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "954d27e4-78d2-44e3-936e-6e86f84dc728")
+		)
+		(pin "2"
+			(uuid "64d72b09-57e6-47e2-9a8e-5ec0521b07b9")
+		)
+		(instances
+			(project "md_seigyo"
+				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 87.376 101.346 0)
 		(unit 1)
@@ -9933,76 +9786,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 55.88 137.414 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5cc1bed7-f3bc-4c43-ae47-77db9515330a")
-		(property "Reference" "R12"
-			(at 58.674 136.779 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2k"
-			(at 58.674 139.319 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MD_formica_expander:R"
-			(at 54.102 137.414 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 55.88 137.414 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 55.88 137.414 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b207c3b0-474f-466a-a492-6fe981559945")
-		)
-		(pin "2"
-			(uuid "af871510-7b2b-45d2-a25b-f5ff19fd1342")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 59.182 53.848 0)
 		(unit 1)
@@ -10154,76 +9937,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 98.806 145.542 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "63ee32e4-5c3c-41ae-87f2-0cd2936f0898")
-		(property "Reference" "D9"
-			(at 102.108 146.4945 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "CCW4"
-			(at 102.108 149.0345 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "MD_formica_expander:LED"
-			(at 98.806 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 98.806 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 98.806 145.542 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "bcbdfae6-d40d-4317-8e9e-22d247e8803c")
-		)
-		(pin "2"
-			(uuid "b143f482-948d-43ef-a314-389ed0d00381")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "D9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 34.544 83.312 180)
 		(unit 1)
@@ -10294,7 +10007,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 124.714 34.544 0)
+		(at 124.841 34.925 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10304,7 +10017,7 @@
 		(fields_autoplaced yes)
 		(uuid "682b3b0b-843d-401b-8f91-aa8758033b90")
 		(property "Reference" "C9"
-			(at 120.904 33.909 0)
+			(at 121.031 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10313,7 +10026,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 120.904 36.449 0)
+			(at 121.031 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10322,7 +10035,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 125.6792 30.734 0)
+			(at 125.8062 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10331,7 +10044,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 124.714 34.544 0)
+			(at 124.841 34.925 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10340,7 +10053,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 124.714 34.544 0)
+			(at 124.841 34.925 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10494,142 +10207,6 @@
 			(project ""
 				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
 					(reference "#PWR035")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 77.47 149.098 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6ac55c95-ac26-4681-94d9-8d9de89b5364")
-		(property "Reference" "#PWR013"
-			(at 77.47 155.448 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 77.47 154.432 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 77.47 149.098 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 149.098 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 149.098 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "ed2a10e8-e4e0-40ed-a683-c3e8cd1167c2")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 88.646 137.668 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "70ea092a-6cb8-44cc-9de5-62fac80188aa")
-		(property "Reference" "R15"
-			(at 91.44 137.033 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 91.44 139.573 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MD_formica_expander:R"
-			(at 86.868 137.668 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 88.646 137.668 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 88.646 137.668 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "477ad1cb-1fbb-4b2d-acd6-3c6a168254c7")
-		)
-		(pin "2"
-			(uuid "71e2c8bd-8f85-4977-bcb0-8134d5d3a97e")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -11130,72 +10707,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 45.72 148.59 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7de34a3d-4383-44f0-920f-908a2d1bdb74")
-		(property "Reference" "#PWR05"
-			(at 45.72 154.94 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 45.72 153.924 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 45.72 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 45.72 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 45.72 148.59 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "61665c5c-85fb-424c-a2c5-b0c8ab2972ac")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "#PWR05")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_02x02_Odd_Even")
 		(at 145.288 130.048 0)
 		(unit 1)
@@ -11270,76 +10781,6 @@
 			(project "MD_formica_lower_Kei"
 				(path "/a845414a-cad7-4260-999f-052b87d86e83"
 					(reference "J15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 45.72 137.16 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8326a49f-9b2a-47c8-8c8e-5a7c4e454fab")
-		(property "Reference" "R11"
-			(at 48.514 136.525 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 48.514 139.065 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MD_formica_expander:R"
-			(at 43.942 137.16 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 45.72 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 45.72 137.16 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "78bb6ce5-30a8-40e3-a87a-f3baa0c67de4")
-		)
-		(pin "2"
-			(uuid "13bae9e0-bf01-4939-bbb8-fa6e4789ea4a")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -11426,7 +10867,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 148.844 30.734 0)
+		(at 148.971 31.115 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11435,7 +10876,7 @@
 		(fields_autoplaced yes)
 		(uuid "873340a9-65d9-42b5-81ac-581b6a5d4d32")
 		(property "Reference" "#PWR026"
-			(at 148.844 34.544 0)
+			(at 148.971 34.925 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11444,7 +10885,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 148.844 26.035 0)
+			(at 148.971 26.416 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11452,7 +10893,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 148.844 30.734 0)
+			(at 148.971 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11461,7 +10902,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.844 30.734 0)
+			(at 148.971 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11470,7 +10911,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 148.844 30.734 0)
+			(at 148.971 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11632,72 +11073,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 55.88 148.844 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "95b7607f-fdbd-48b0-863c-177922934c3a")
-		(property "Reference" "#PWR06"
-			(at 55.88 155.194 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 55.88 154.178 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 55.88 148.844 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 148.844 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 55.88 148.844 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "614760e8-2352-4bcd-b2e2-00965259c464")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 156.718 132.588 270)
 		(unit 1)
@@ -11767,7 +11142,7 @@
 	(symbol
 		(lib_name "GND_2")
 		(lib_id "power:GND")
-		(at 165.608 38.354 0)
+		(at 165.735 38.735 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11776,7 +11151,7 @@
 		(fields_autoplaced yes)
 		(uuid "9e89fb74-27b2-4e08-ad32-e79b3b38a29b")
 		(property "Reference" "#PWR022"
-			(at 165.608 44.704 0)
+			(at 165.735 45.085 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11785,7 +11160,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 165.608 43.18 0)
+			(at 165.735 43.561 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11793,7 +11168,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 165.608 38.354 0)
+			(at 165.735 38.735 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11802,7 +11177,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 165.608 38.354 0)
+			(at 165.735 38.735 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11811,7 +11186,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 165.608 38.354 0)
+			(at 165.735 38.735 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11901,72 +11276,6 @@
 			(project "md_seigyo"
 				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
 					(reference "J8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 67.31 148.844 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a422b2a8-7026-49cd-87e1-01a840b0de9d")
-		(property "Reference" "#PWR012"
-			(at 67.31 155.194 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 67.31 154.178 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 67.31 148.844 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 148.844 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 67.31 148.844 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "40268742-08f3-448b-821b-36ffa3927e96")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -12138,7 +11447,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "MD_formica_expander:LED"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 33.274 145.034 0)
 			(effects
 				(font
@@ -12320,7 +11629,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 178.054 30.734 0)
+		(at 178.181 31.115 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12328,7 +11637,7 @@
 		(dnp no)
 		(uuid "b6234141-de6e-48b5-9cbb-a570c4d770b4")
 		(property "Reference" "#PWR023"
-			(at 178.054 34.544 0)
+			(at 178.181 34.925 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12337,7 +11646,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 175.26 26.67 0)
+			(at 175.387 27.051 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12345,7 +11654,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 178.054 30.734 0)
+			(at 178.181 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12354,7 +11663,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 178.054 30.734 0)
+			(at 178.181 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12363,7 +11672,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 178.054 30.734 0)
+			(at 178.181 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12384,78 +11693,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 77.47 137.668 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b725187b-9c64-4ba2-8818-1a25185dfa2c")
-		(property "Reference" "R14"
-			(at 80.264 137.033 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2k"
-			(at 80.264 139.573 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MD_formica_expander:R"
-			(at 75.692 137.668 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 77.47 137.668 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 77.47 137.668 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "69ee6bab-573f-4e03-8704-465dff228205")
-		)
-		(pin "2"
-			(uuid "21208507-f21a-4e4d-b1df-f26c41351a4c")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
-		(at 173.228 34.544 0)
+		(at 173.355 34.925 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12464,7 +11703,7 @@
 		(fields_autoplaced yes)
 		(uuid "bc4dd67a-25a7-4c5b-86ba-b462b293cc45")
 		(property "Reference" "C4"
-			(at 177.038 33.909 0)
+			(at 177.165 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12473,7 +11712,7 @@
 			)
 		)
 		(property "Value" "22uF"
-			(at 177.038 36.449 0)
+			(at 177.165 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12482,7 +11721,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 174.1932 38.354 0)
+			(at 174.3202 38.735 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12491,7 +11730,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 173.228 34.544 0)
+			(at 173.355 34.925 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12500,7 +11739,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 173.228 34.544 0)
+			(at 173.355 34.925 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13035,76 +12274,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 88.646 145.288 90)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cb002771-bac2-4cc6-91fa-c1ca5b2ed2fb")
-		(property "Reference" "D8"
-			(at 91.948 146.2405 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "CW4"
-			(at 91.948 148.7805 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "MD_formica_expander:LED"
-			(at 88.646 145.288 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 88.646 145.288 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 88.646 145.288 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "dd2b35e2-b348-40c0-8623-8c1596fbcda8")
-		)
-		(pin "2"
-			(uuid "afa3bc21-7dd5-4693-b895-e124373998aa")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "D8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 257.556 20.828 0)
 		(unit 1)
@@ -13201,7 +12370,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "MD_formica_expander:LED"
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 23.114 144.78 0)
 			(effects
 				(font
@@ -13244,74 +12413,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 98.806 149.352 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "deb64317-ebc8-4fc5-aa56-9c263f89feab")
-		(property "Reference" "#PWR015"
-			(at 98.806 155.702 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 98.806 154.686 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 98.806 149.352 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 98.806 149.352 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 98.806 149.352 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "5f652fcc-9d7b-479f-a48f-0e266eb6ddba")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "MCU_ST_STM32F4:STM32F446RETx")
-		(at 247.65 70.358 0)
+		(at 247.65 69.85 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13320,7 +12423,7 @@
 		(fields_autoplaced yes)
 		(uuid "dfa1d17a-afab-4898-9446-a8fa2c28d09a")
 		(property "Reference" "U2"
-			(at 252.1459 115.57 0)
+			(at 252.1459 115.062 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13329,7 +12432,7 @@
 			)
 		)
 		(property "Value" "STM32F446RETx"
-			(at 252.1459 118.11 0)
+			(at 252.1459 117.602 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13338,7 +12441,7 @@
 			)
 		)
 		(property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm"
-			(at 232.41 113.538 0)
+			(at 232.41 113.03 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13348,7 +12451,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32f446re.pdf"
-			(at 247.65 70.358 0)
+			(at 247.65 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13357,7 +12460,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 247.65 70.358 0)
+			(at 247.65 69.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13644,6 +12747,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 45.085 145.415 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e2211e08-e2e9-482d-b6c6-bd36ca1a646c")
+		(property "Reference" "D1"
+			(at 48.26 145.7324 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Logic_PW"
+			(at 48.26 148.2724 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 45.085 145.415 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 45.085 145.415 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 45.085 145.415 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d9c92b15-a5c7-49a4-9c5f-8aa7b99ba25f")
+		)
+		(pin "2"
+			(uuid "a6cb11d3-bb71-4f9a-bff6-43782820b33d")
+		)
+		(instances
+			(project "md_seigyo"
+				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 131.572 93.98 270)
 		(unit 1)
@@ -13842,72 +13015,6 @@
 			(project "MD_formica_expander_ Act"
 				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
 					(reference "SW2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 88.646 149.098 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e81732a1-13f4-45c2-8e73-1cdf0b61222a")
-		(property "Reference" "#PWR014"
-			(at 88.646 155.448 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 88.646 154.432 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 88.646 149.098 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.646 149.098 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 88.646 149.098 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "cd97bd21-1b91-4b8a-89ec-6811188ad66c")
-		)
-		(instances
-			(project "MD_formica_expander_ Act"
-				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
-					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -14200,7 +13307,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 157.988 34.544 0)
+		(at 158.115 34.925 0)
 		(mirror x)
 		(unit 1)
 		(exclude_from_sim no)
@@ -14210,7 +13317,7 @@
 		(fields_autoplaced yes)
 		(uuid "f6f7efa4-f1cd-43e1-8daf-5835686b5258")
 		(property "Reference" "C5"
-			(at 154.178 33.909 0)
+			(at 154.305 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14219,7 +13326,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 154.178 36.449 0)
+			(at 154.305 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14228,7 +13335,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 158.9532 30.734 0)
+			(at 159.0802 31.115 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14237,7 +13344,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 157.988 34.544 0)
+			(at 158.115 34.925 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14246,7 +13353,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 157.988 34.544 0)
+			(at 158.115 34.925 0)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -6853,7 +6853,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MD_formica:R"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 78.4606 111.1817 90)
 			(effects
 				(font
@@ -6890,6 +6890,73 @@
 			(project "MD_formica_V2"
 				(path "/acd61648-3a11-42cd-847f-c5af822f8500"
 					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND3")
+		(at 243.84 135.255 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "04eb343c-dd17-4172-8372-499644e8fc56")
+		(property "Reference" "#PWR017"
+			(at 243.84 141.605 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND3"
+			(at 243.84 140.081 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 135.255 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 135.255 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 135.255 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "68b96376-092f-4fdf-83ad-6320d4fad56c")
+		)
+		(instances
+			(project "md_drive"
+				(path "/acd61648-3a11-42cd-847f-c5af822f8500"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -7490,7 +7557,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MD_formica:R"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 265.938 131.826 90)
 			(effects
 				(font
@@ -7533,6 +7600,76 @@
 			(project "MD_formica_V2"
 				(path "/acd61648-3a11-42cd-847f-c5af822f8500"
 					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 243.84 131.445 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "25ccb95d-80ed-4a0c-87e7-cd0d3149be72")
+		(property "Reference" "D13"
+			(at 247.65 131.7624 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "M_PWR"
+			(at 247.65 134.3024 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D3.0mm_FlatTop"
+			(at 243.84 131.445 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 243.84 131.445 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 131.445 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "04e9a7ef-eadc-4892-afb0-f2e0921dbc04")
+		)
+		(pin "2"
+			(uuid "5924fc6d-d3ea-4025-83a3-326d9ace3643")
+		)
+		(instances
+			(project "md_drive"
+				(path "/acd61648-3a11-42cd-847f-c5af822f8500"
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -7841,7 +7978,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MD_formica:R"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 123.19 122.174 90)
 			(effects
 				(font
@@ -9218,6 +9355,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 243.84 123.825 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "52067669-406c-4692-82f8-783258b98acc")
+		(property "Reference" "R1"
+			(at 241.3 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 241.3 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 245.618 123.825 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 243.84 123.825 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 123.825 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c5068bdf-4738-49aa-b41c-8ab531148ff2")
+		)
+		(pin "2"
+			(uuid "78a05a55-f1fd-4174-b73e-19e9313bbe51")
+		)
+		(instances
+			(project "md_drive"
+				(path "/acd61648-3a11-42cd-847f-c5af822f8500"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 123.19 27.178 0)
 		(unit 1)
@@ -9739,7 +9946,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MD_formica:R"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 69.85 127.254 90)
 			(effects
 				(font
@@ -10388,6 +10595,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+12VA")
+		(at 243.84 120.015 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "85782354-de22-40a3-9173-4632510da228")
+		(property "Reference" "#PWR016"
+			(at 243.84 123.825 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+12VA"
+			(at 243.84 116.713 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 243.84 120.015 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 243.84 120.015 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 243.84 120.015 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "94ec48af-8e4a-4958-b8eb-8e1ccc9946e6")
+		)
+		(instances
+			(project "md_drive"
+				(path "/acd61648-3a11-42cd-847f-c5af822f8500"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Zener")
 		(at 140.462 164.846 270)
 		(unit 1)
@@ -10760,7 +11033,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MD_formica:R"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 60.706 132.588 90)
 			(effects
 				(font
@@ -10832,7 +11105,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "MD_formica:R"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 128.8542 126.0856 90)
 			(effects
 				(font
@@ -10959,7 +11232,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 55.372 61.468 0)
+			(at 55.88 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11184,7 +11457,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MD_formica:R"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 113.538 135.128 90)
 			(effects
 				(font
@@ -12164,7 +12437,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MD_formica:R"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 207.01 134.112 90)
 			(effects
 				(font
@@ -12460,7 +12733,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MD_formica:R"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 207.01 126.238 90)
 			(effects
 				(font
