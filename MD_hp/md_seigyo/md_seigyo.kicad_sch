@@ -4461,6 +4461,12 @@
 		(uuid "9f555484-c32b-45a3-93b6-05d3b5dff9e9")
 	)
 	(junction
+		(at 87.63 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a2660e93-8da3-45d3-9e30-1bc1c1fcb896")
+	)
+	(junction
 		(at 54.102 51.308)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4471,12 +4477,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b73e097a-600a-418c-9afa-048a593f729f")
-	)
-	(junction
-		(at 87.63 40.386)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b84d55db-585f-4227-b7ce-1dc75f684a68")
 	)
 	(junction
 		(at 252.73 24.638)
@@ -4980,7 +4980,7 @@
 	)
 	(wire
 		(pts
-			(xy 75.692 34.798) (xy 75.692 40.386)
+			(xy 75.692 34.798) (xy 75.692 55.88)
 		)
 		(stroke
 			(width 0)
@@ -5047,6 +5047,16 @@
 			(type default)
 		)
 		(uuid "3a7895c5-4a36-4d13-b9df-417f706f12a6")
+	)
+	(wire
+		(pts
+			(xy 87.63 54.61) (xy 87.63 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c14fbbd-1ded-4786-8e74-d33733ebb5ff")
 	)
 	(wire
 		(pts
@@ -5180,7 +5190,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 40.386) (xy 87.63 40.386)
+			(xy 90.17 55.88) (xy 87.63 55.88)
 		)
 		(stroke
 			(width 0)
@@ -5200,7 +5210,7 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 40.386) (xy 75.692 40.386)
+			(xy 87.63 55.88) (xy 75.692 55.88)
 		)
 		(stroke
 			(width 0)
@@ -5700,6 +5710,16 @@
 	)
 	(wire
 		(pts
+			(xy 87.63 38.608) (xy 87.63 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8217acc-1b96-480f-b32f-1d8cbf3d87d4")
+	)
+	(wire
+		(pts
 			(xy 82.296 77.216) (xy 76.2 77.216)
 		)
 		(stroke
@@ -5807,16 +5827,6 @@
 			(type default)
 		)
 		(uuid "cba058ce-f521-4749-bd08-7ce42345a9c6")
-	)
-	(wire
-		(pts
-			(xy 87.63 38.608) (xy 87.63 40.386)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd4ff4a5-cff4-4c65-b27d-fd25030fa577")
 	)
 	(wire
 		(pts
@@ -7345,7 +7355,7 @@
 	)
 	(global_label "CAN_L"
 		(shape input)
-		(at 90.17 40.386 0)
+		(at 90.17 55.88 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7355,7 +7365,7 @@
 		)
 		(uuid "fd7974e1-2542-414f-b9bf-f6caa60be97b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 98.84 40.386 0)
+			(at 98.84 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12337,6 +12347,76 @@
 			(project "MD_formica_expander_ Act"
 				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
 					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_DIP_x01")
+		(at 87.63 46.99 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d60e2cf4-3ea1-4a3b-8538-2ab844f82d9d")
+		(property "Reference" "SW1"
+			(at 91.44 45.7199 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SW_DIP_x01"
+			(at 91.44 48.2599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_1x02_P2.00mm_Vertical"
+			(at 87.63 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 87.63 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "1x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol"
+			(at 87.63 46.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "c3e5ede6-c0f5-42eb-b515-57a5e263ac1b")
+		)
+		(pin "1"
+			(uuid "d1e22720-c60f-47f0-a63c-47b466059937")
+		)
+		(instances
+			(project ""
+				(path "/01cf170e-06e3-49cd-bd94-3252ed931820"
+					(reference "SW1")
 					(unit 1)
 				)
 			)
