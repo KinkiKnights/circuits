@@ -1,0 +1,13 @@
+Plotted to 'C:\Users\kakut\kinki_knigts\circuits\MD_hp\md_power\plot\md_power-F_Cu.gtl'.
+Plotted to 'C:\Users\kakut\kinki_knigts\circuits\MD_hp\md_power\plot\md_power-In1_Cu.g2'.
+Plotted to 'C:\Users\kakut\kinki_knigts\circuits\MD_hp\md_power\plot\md_power-In2_Cu.g3'.
+Plotted to 'C:\Users\kakut\kinki_knigts\circuits\MD_hp\md_power\plot\md_power-B_Cu.gbl'.
+Plotted to 'C:\Users\kakut\kinki_knigts\circuits\MD_hp\md_power\plot\md_power-F_Paste.gtp'.
+Plotted to 'C:\Users\kakut\kinki_knigts\circuits\MD_hp\md_power\plot\md_power-B_Paste.gbp'.
+Plotted to 'C:\Users\kakut\kinki_knigts\circuits\MD_hp\md_power\plot\md_power-F_Silkscreen.gto'.
+Plotted to 'C:\Users\kakut\kinki_knigts\circuits\MD_hp\md_power\plot\md_power-B_Silkscreen.gbo'.
+Plotted to 'C:\Users\kakut\kinki_knigts\circuits\MD_hp\md_power\plot\md_power-F_Mask.gts'.
+Plotted to 'C:\Users\kakut\kinki_knigts\circuits\MD_hp\md_power\plot\md_power-B_Mask.gbs'.
+Plotted to 'C:\Users\kakut\kinki_knigts\circuits\MD_hp\md_power\plot\md_power-Edge_Cuts.gm1'.
+ガーバー ジョブ ファイル 'C:\Users\kakut\kinki_knigts\circuits\MD_hp\md_power\plot\md_power-job.gbrjob' を作成しました。
+情報: 完了.
