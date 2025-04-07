@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "MD_formica")(type "KiCad")(uri "${KIPRJMOD}/MD_formica.kicad_sym")(options "")(descr ""))
+)
