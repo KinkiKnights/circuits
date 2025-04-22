@@ -514,7 +514,7 @@
       "plot": "../基板発注/20240615/PWM/",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "PWM_Ver3.step",
       "svg": "",
       "vrml": ""
     },
