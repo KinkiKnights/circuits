@@ -141,8 +141,8 @@
 	(net 19 "3v3")
 	(net 20 "Net-(D5-A)")
 	(net 21 "LED1")
-	(net 22 "PB1")
-	(net 23 "PB2")
+	(net 22 "PB7_SDA")
+	(net 23 "PB6_SCL")
 	(net 24 "LED2")
 	(net 25 "PWM1")
 	(net 26 "PWM2")
@@ -178,15 +178,26 @@
 	(net 56 "PWM8")
 	(net 57 "Net-(R26-Pad1)")
 	(net 58 "Net-(R28-Pad1)")
-	(net 59 "unconnected-(U2-PA15-Pad25)")
+	(net 59 "BNO055_RESET")
 	(net 60 "Net-(R30-Pad1)")
-	(net 61 "unconnected-(U2-PA5-Pad11)")
-	(net 62 "unconnected-(U2-PA7-Pad13)")
+	(net 61 "unconnected-(J6-Pin_4-Pad4)")
+	(net 62 "unconnected-(J6-Pin_2-Pad2)")
 	(net 63 "GND2")
 	(net 64 "PowerON")
 	(net 65 "Net-(R31-Pad1)")
 	(net 66 "Net-(U8-VO)")
 	(net 67 "Power_PWM")
+	(net 68 "PB4_CH1")
+	(net 69 "PB3_CH2")
+	(net 70 "PB5_CH2")
+	(net 71 "PA15_CH1")
+	(net 72 "PA5")
+	(net 73 "PA6")
+	(net 74 "unconnected-(U2-PB0-Pad14)")
+	(net 75 "PA1")
+	(net 76 "unconnected-(U2-PA8-Pad18)")
+	(net 77 "unconnected-(U2-PB1-Pad15)")
+	(net 78 "PA0")
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "0315870b-a92a-4f1b-9fbf-fa057070747f")
@@ -224,6 +235,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -236,6 +248,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -248,6 +261,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -266,7 +280,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0f660fc3-9bbc-4b0e-8619-443caab7d4ba")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -446,6 +460,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -458,6 +473,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -470,11 +486,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "DIP*W7.62mm*")
-		(path "/9739857a-1fe9-40ae-8523-e1ced5105992")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr through_hole)
@@ -729,6 +745,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -741,6 +758,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -753,6 +771,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -771,7 +790,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c24f2357-10a5-427d-8ab4-ac87182cc277")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -951,6 +970,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -963,6 +983,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -975,6 +996,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -986,11 +1008,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/35ffdf11-ab8f-4d37-af98-7c6796f6e9ad")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -1173,6 +1195,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1185,6 +1208,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1197,6 +1221,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1208,13 +1233,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/2be29ca7-5567-4f41-a7b6-799089582ae6")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.66 -0.735)
@@ -1416,6 +1442,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1428,6 +1455,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -1440,13 +1468,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/d812ce63-74e3-48be-8870-7da7183ffdcb")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 10.06 -2.41)
@@ -2004,6 +2033,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2016,6 +2046,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2028,13 +2059,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/30f87669-4a67-4e62-ae3a-855ded6b3d2c")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.29 -1.545)
@@ -2235,6 +2267,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2247,6 +2280,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2259,13 +2293,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "SW?DIP?x1*")
 		(path "/963efe75-8d1c-4fb9-baa7-06db39bf8ddc")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 5.5 -1)
@@ -2525,7 +2560,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 23 "PB2")
+			(net 73 "PA6")
 			(pintype "passive")
 			(uuid "dd231117-5b33-400e-bf2e-e04aa04e7a37")
 		)
@@ -2535,7 +2570,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 23 "PB2")
+			(net 73 "PA6")
 			(pintype "passive")
 			(uuid "df26690b-36f5-4699-9167-76935163186a")
 		)
@@ -2588,6 +2623,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2600,6 +2636,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2612,6 +2649,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2630,7 +2668,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/d7dc3aef-881e-4a0f-b1c6-855bd91c041c")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -2810,6 +2848,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2822,6 +2861,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2834,6 +2874,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -2845,11 +2886,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/cb5d27dc-65ec-4dac-9706-4fd0117581cd")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -3032,6 +3073,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -3044,6 +3086,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -3056,11 +3099,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
-		(path "/03791370-33fa-4221-a62b-03dd0eb958f6")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr through_hole)
@@ -3468,6 +3511,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -3480,6 +3524,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -3492,11 +3537,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
-		(path "/820d9d90-1a4e-4909-9c0d-f21e73cba32d")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr through_hole)
@@ -4246,6 +4291,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4258,6 +4304,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4270,6 +4317,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4281,11 +4329,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/6b6da4bc-356a-43b7-9a9c-e2f3b45b925d")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -4467,6 +4515,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4479,6 +4528,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4491,6 +4541,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4502,13 +4553,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "C_*")
 		(path "/24f0661c-9ee3-4b7d-af9c-8153e6493863")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -4688,6 +4740,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4700,6 +4753,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4712,6 +4766,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4723,11 +4778,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/d8852b4e-6295-444c-888b-d1e2bbb25d11")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -4909,6 +4964,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4921,6 +4977,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4933,6 +4990,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -4944,11 +5002,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/dda8e517-d8f4-48f7-bae1-1da82adc2362")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -5130,6 +5188,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5142,6 +5201,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5154,6 +5214,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5165,11 +5226,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "SOIC*4.55x10.3mm*P1.27mm*")
-		(path "/edf2324f-288f-4a2d-ae95-db54b1f2006e")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -5559,6 +5620,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5571,6 +5633,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -5583,11 +5646,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
-		(path "/0ce2383f-5543-42a6-9b32-3d3bec5abe79")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr through_hole)
@@ -6337,6 +6400,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6349,6 +6413,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6361,6 +6426,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6372,13 +6438,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
 		(path "/161328de-8daa-4b25-8dfa-2b81f2c37c57")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -6558,6 +6625,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6570,6 +6638,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6582,6 +6651,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -6593,13 +6663,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "LQFP*7x7mm*P0.8mm*")
 		(path "/26869c3c-b1a8-4047-94d5-e7738a3f2941")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.61 -3.61)
@@ -7049,7 +7120,7 @@
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 25 "PWM1")
+			(net 78 "PA0")
 			(pinfunction "PA0")
 			(pintype "bidirectional")
 			(uuid "96efb704-40a8-4473-b59d-7e7b526352b4")
@@ -7059,7 +7130,7 @@
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 26 "PWM2")
+			(net 75 "PA1")
 			(pinfunction "PA1")
 			(pintype "bidirectional")
 			(uuid "1c31b9b2-c798-4e4c-8a99-5fc9b3489512")
@@ -7069,7 +7140,7 @@
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 42 "PWM3")
+			(net 21 "LED1")
 			(pinfunction "PA2")
 			(pintype "bidirectional")
 			(uuid "69aaec4d-6717-4bdd-a54e-e5e205262242")
@@ -7079,7 +7150,7 @@
 			(size 0.5 1.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 44 "PWM4")
+			(net 24 "LED2")
 			(pinfunction "PA3")
 			(pintype "bidirectional")
 			(uuid "9ef7c870-8455-4ba8-833a-4a6060c8342e")
@@ -7089,7 +7160,7 @@
 			(size 0.5 1.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 48 "PWM5")
+			(net 28 "LED3")
 			(pinfunction "PA4")
 			(pintype "bidirectional")
 			(uuid "ee7c6233-854b-48ef-b7cb-c341f0b2f5dc")
@@ -7099,7 +7170,7 @@
 			(size 0.5 1.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 61 "unconnected-(U2-PA5-Pad11)")
+			(net 72 "PA5")
 			(pinfunction "PA5")
 			(pintype "bidirectional")
 			(uuid "f101b858-06b9-44bb-ab7a-0fca0c02ba19")
@@ -7109,7 +7180,7 @@
 			(size 0.5 1.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 49 "PWM6")
+			(net 73 "PA6")
 			(pinfunction "PA6")
 			(pintype "bidirectional")
 			(uuid "2a0f3db1-6651-4271-9e5f-9ff05bce3007")
@@ -7119,7 +7190,7 @@
 			(size 0.5 1.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 62 "unconnected-(U2-PA7-Pad13)")
+			(net 59 "BNO055_RESET")
 			(pinfunction "PA7")
 			(pintype "bidirectional")
 			(uuid "160c9113-cc91-48c2-a0a0-5a99362a6b9e")
@@ -7129,7 +7200,7 @@
 			(size 0.5 1.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 54 "PWM7")
+			(net 74 "unconnected-(U2-PB0-Pad14)")
 			(pinfunction "PB0")
 			(pintype "bidirectional")
 			(uuid "1639f543-8582-456f-927c-f1fae94097dc")
@@ -7139,7 +7210,7 @@
 			(size 0.5 1.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 56 "PWM8")
+			(net 77 "unconnected-(U2-PB1-Pad15)")
 			(pinfunction "PB1")
 			(pintype "bidirectional")
 			(uuid "5b75483c-fde3-4c07-aa15-ac2e29149bf1")
@@ -7169,7 +7240,7 @@
 			(size 1.5 0.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 64 "PowerON")
+			(net 76 "unconnected-(U2-PA8-Pad18)")
 			(pinfunction "PA8")
 			(pintype "bidirectional")
 			(uuid "4b701a1d-7c2f-4ba1-a65b-1d17438f03c0")
@@ -7239,7 +7310,7 @@
 			(size 0.5 1.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 59 "unconnected-(U2-PA15-Pad25)")
+			(net 71 "PA15_CH1")
 			(pinfunction "PA15")
 			(pintype "bidirectional")
 			(uuid "cad503b1-d688-4624-b161-af1a8914fddb")
@@ -7249,7 +7320,7 @@
 			(size 0.5 1.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 21 "LED1")
+			(net 69 "PB3_CH2")
 			(pinfunction "PB3")
 			(pintype "bidirectional")
 			(uuid "3d128ec8-1a7a-41a0-aca4-6f238fbfa994")
@@ -7259,7 +7330,7 @@
 			(size 0.5 1.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 24 "LED2")
+			(net 68 "PB4_CH1")
 			(pinfunction "PB4")
 			(pintype "bidirectional")
 			(uuid "087c893d-bd55-42ea-bae5-d4f40adffba5")
@@ -7269,7 +7340,7 @@
 			(size 0.5 1.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 23 "PB2")
+			(net 70 "PB5_CH2")
 			(pinfunction "PB5")
 			(pintype "bidirectional")
 			(uuid "ec2fa134-6fa5-4a77-b7cd-42c04e771cea")
@@ -7279,7 +7350,7 @@
 			(size 0.5 1.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 28 "LED3")
+			(net 23 "PB6_SCL")
 			(pinfunction "PB6")
 			(pintype "bidirectional")
 			(uuid "ae7edc34-c266-435b-b2ea-0def904be5bd")
@@ -7289,7 +7360,7 @@
 			(size 0.5 1.5)
 			(layers "F.Cu" "F.Paste" "F.Mask")
 			(roundrect_rratio 0.25)
-			(net 22 "PB1")
+			(net 22 "PB7_SDA")
 			(pinfunction "PB7")
 			(pintype "bidirectional")
 			(uuid "9d6092cc-637d-45ac-ba5d-7bc1debb911a")
@@ -7364,6 +7435,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7376,6 +7448,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7388,6 +7461,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7399,13 +7473,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/2564da47-09bb-48f3-92ea-192b57ade144")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.66 -0.735)
@@ -7608,6 +7683,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7620,6 +7696,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7632,13 +7709,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/118a78b1-3807-443e-879f-316fe2564d65")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.33 3.87)
@@ -7872,6 +7950,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7884,6 +7963,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7896,6 +7976,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -7907,13 +7988,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
 		(path "/59512b98-52bd-4c0d-85dd-5ad5e32e8fd2")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 0.5225)
@@ -8095,6 +8177,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8107,6 +8190,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8119,6 +8203,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8130,13 +8215,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
 		(path "/966ca6a3-189f-47eb-a992-74da7f9b3945")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -8316,6 +8402,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8328,6 +8415,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8340,6 +8428,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8351,11 +8440,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/117f7b1d-d525-41a7-9866-ac3923314970")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -8539,6 +8628,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8551,6 +8641,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8563,13 +8654,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "SW?DIP?x1*")
 		(path "/a54003b4-cf88-44c1-9fe2-f31a8590e425")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1 5.5)
@@ -8829,7 +8921,7 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 22 "PB1")
+			(net 72 "PA5")
 			(pintype "passive")
 			(uuid "70320c41-8fc7-4dd4-b9e6-6c0784bbcc6c")
 		)
@@ -8839,11 +8931,696 @@
 			(drill 1.1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net 22 "PB1")
+			(net 72 "PA5")
 			(pintype "passive")
 			(uuid "804ede30-c8cd-44a2-b3ae-d342a7f3238d")
 		)
 		(model "${KICAD6_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Connector_Harting:Harting_har-flexicon_14110213001xxx_1x02-MP_P2.54mm_Vertical"
+		(layer "F.Cu")
+		(uuid "59efbf04-e1e3-44dc-81c3-6cd29db1ca41")
+		(at 138.08 33.3)
+		(descr "Harting har-flexicon series connector, 14110213001xxx (https://b2b.harting.com/files/download/PRD/PDF_TS/1411XX13001XXX_100228421DRW046C.pdf), generated with kicad-footprint-generator")
+		(tags "connector Harting har-flexicon vertical")
+		(property "Reference" "J7"
+			(at 0 -4.3 0)
+			(layer "F.SilkS")
+			(uuid "5742887c-986f-4699-82db-b2749c9d3798")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "encoder"
+			(at 0 3.5 0)
+			(layer "F.Fab")
+			(uuid "602b4970-81df-494c-946d-93a2f31c9f44")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Connector_Harting:Harting_har-flexicon_14110213001xxx_1x02-MP_P2.54mm_Vertical"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5623660e-386c-4798-9dac-3b611bbc90b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "653f064a-7f16-4fae-aaed-701b52ec95c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f958b30b-e2f3-49f8-b804-2932dec017e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
+		(path "/6b551589-ed5b-47da-8ceb-888177f5a5f7")
+		(sheetname "ルート")
+		(sheetfile "Odometer Board.kicad_sch")
+		(attr smd)
+		(fp_line
+			(start -5.305 -2.61)
+			(end -5.305 2.61)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6664e6cd-5114-4d3c-944b-2f9f52e18756")
+		)
+		(fp_line
+			(start -3.048 -2.61)
+			(end -2.032 -2.61)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "bf0a9f03-6305-4a2e-a05a-87a5bf1d91b1")
+		)
+		(fp_line
+			(start -3.048 2.61)
+			(end -2.032 2.61)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "bd8e6822-64ed-41f3-a099-886f5d1db697")
+		)
+		(fp_line
+			(start -1.82 -3.3)
+			(end -0.72 -3.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7260c8d7-8c68-4c28-b1d2-602c32a561b8")
+		)
+		(fp_line
+			(start -0.508 -2.61)
+			(end 0.508 -2.61)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "77575a68-4fff-4287-a705-709c48747d69")
+		)
+		(fp_line
+			(start -0.508 2.61)
+			(end 0.508 2.61)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5f97128b-f276-4fa7-958d-77b559a5f1e2")
+		)
+		(fp_line
+			(start 2.032 -2.61)
+			(end 3.048 -2.61)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a307b288-3b25-46a2-9d3f-0d85796e0d50")
+		)
+		(fp_line
+			(start 2.032 2.61)
+			(end 3.048 2.61)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7967db3d-ab79-4e3f-a432-293ec1ce735e")
+		)
+		(fp_line
+			(start 5.305 -2.61)
+			(end 5.305 2.61)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2662f665-4290-4712-a761-3629581a09a7")
+		)
+		(fp_line
+			(start -5.42 -3.3)
+			(end -5.42 3.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "51b3b4d1-d073-47dc-8238-0176cca5c1b1")
+		)
+		(fp_line
+			(start -5.42 3.75)
+			(end 5.42 3.75)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5299ab30-d389-4979-a8ed-b46107c1abbc")
+		)
+		(fp_line
+			(start 5.42 -3.3)
+			(end -5.42 -3.3)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "0e295c1e-8c91-4393-843b-bd9082b97d0b")
+		)
+		(fp_line
+			(start 5.42 3.75)
+			(end 5.42 -3.3)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4f8a897f-725d-469a-93a3-cc6d2e91e54a")
+		)
+		(fp_line
+			(start -5.195 -2.5)
+			(end -5.195 2.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "79205a60-c39e-488d-974f-f8c0590359f5")
+		)
+		(fp_line
+			(start -5.195 2.5)
+			(end 5.195 2.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2d056855-a10d-4ee7-bac1-9f2e386dbc33")
+		)
+		(fp_line
+			(start -1.77 2.5)
+			(end -1.27 2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "688a90aa-efdf-4f92-b837-f1e274e99ec9")
+		)
+		(fp_line
+			(start -1.27 2)
+			(end -0.77 2.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "35dc65f4-2381-4a7b-b779-a1c489c45acd")
+		)
+		(fp_line
+			(start 5.195 -2.5)
+			(end -5.195 -2.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "20fc0514-f6ee-4cdc-ba9b-cecd58df3b3a")
+		)
+		(fp_line
+			(start 5.195 2.5)
+			(end 5.195 -2.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "985ed94f-351b-47e1-88fd-e24b02da4f9e")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "055e4be9-0a49-48ab-83eb-fa714305c434")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at -2.54 0)
+			(size 1 1)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(uuid "09b0b306-396e-4543-bc08-f120ff257bca")
+		)
+		(pad "" np_thru_hole circle
+			(at 2.54 0.6)
+			(size 1 1)
+			(drill 1)
+			(layers "*.Cu" "*.Mask")
+			(uuid "b2ea0a8b-a0dd-468f-85bc-1dac82322a4f")
+		)
+		(pad "1" smd rect
+			(at -1.27 0)
+			(size 1.1 6)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(net 71 "PA15_CH1")
+			(pinfunction "Pin_1")
+			(pintype "passive")
+			(uuid "4b2bf77f-a25f-4b4e-9400-eb70748e820c")
+		)
+		(pad "2" smd rect
+			(at 1.27 0)
+			(size 1.1 6)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(net 69 "PB3_CH2")
+			(pinfunction "Pin_2")
+			(pintype "passive")
+			(uuid "31fe3b65-f4a0-48e0-809b-617eef97ebcf")
+		)
+		(pad "MP" smd rect
+			(at -3.81 0)
+			(size 1.1 6)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "1d3d6857-2ed6-4b3d-8c4b-c9a3baa11c5b")
+		)
+		(pad "MP" smd rect
+			(at 3.81 0)
+			(size 1.1 6)
+			(layers "F.Cu" "F.Paste" "F.Mask")
+			(uuid "64fa3f04-e0d3-4a33-abf9-326b8c5c02f5")
+		)
+		(model "${KICAD8_3DMODEL_DIR}/Connector_Harting.3dshapes/Harting_har-flexicon_14110213001xxx_1x02-MP_P2.54mm_Vertical.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "Connector:FanPinHeader_1x04_P2.54mm_Vertical"
+		(layer "F.Cu")
+		(uuid "7008da0d-76dc-4c7f-9711-5c28c401f2fb")
+		(at 136.88 41.45)
+		(descr "4-pin CPU fan Through hole pin header, e.g. for Wieson part number 2366C888-007 Molex 47053-1000, Foxconn HF27040-M1, Tyco 1470947-1 or equivalent, see http://www.formfactors.org/developer%5Cspecs%5Crev1_2_public.pdf")
+		(tags "pin header 4-pin CPU fan")
+		(property "Reference" "J4"
+			(at 4 -3.55 0)
+			(layer "F.SilkS")
+			(uuid "1a37f548-fc88-463f-90c4-31ac1a20ca52")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "BNO055_right"
+			(at 4.05 4.35 0)
+			(layer "F.Fab")
+			(uuid "74a38270-1d94-4327-898f-075dbd4d4226")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Connector:FanPinHeader_1x04_P2.54mm_Vertical"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63343db6-a13b-4b00-b7c1-4ac2773e9505")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c25c2f92-e154-4232-a689-1c5d2dd9a79d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c4bb4f44-6ae0-4b34-90d9-89ffbba1414d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
+		(path "/1e91f074-21d3-401c-b4e7-e3bd75dd8a06")
+		(sheetname "ルート")
+		(sheetfile "Odometer Board.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -1.35 -2.6)
+			(end 4.4 -2.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0e308d7e-3931-420d-851c-f9243efebe4f")
+		)
+		(fp_line
+			(start -1.35 3.4)
+			(end -1.35 -2.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "084d83bc-393d-46b2-8f35-43095e261aac")
+		)
+		(fp_line
+			(start 0 2.29)
+			(end 5.08 2.29)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "df5226b6-f547-47e7-94e0-10ec56427d42")
+		)
+		(fp_line
+			(start 0 3.3)
+			(end 0 2.29)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "43cbd8a0-ceb9-428b-bdf0-e0db7fcdf092")
+		)
+		(fp_line
+			(start 5.08 2.29)
+			(end 5.08 3.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "79b414e1-dfa2-4562-94dd-c51156f30bbb")
+		)
+		(fp_line
+			(start 5.75 -2.55)
+			(end 8.95 -2.55)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "86d4446e-f2b6-4e70-8d3c-4d46f5651493")
+		)
+		(fp_line
+			(start 8.95 -2.55)
+			(end 8.95 3.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "add3530e-74a9-46db-ba74-9da0d9bb5f88")
+		)
+		(fp_line
+			(start 8.95 3.4)
+			(end -1.35 3.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f2ccd35c-17f1-49c8-a0fa-c79eba64611d")
+		)
+		(fp_line
+			(start -1.75 3.8)
+			(end -1.75 -3.2)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c5b6e7d0-544a-4434-a35b-2f9d270439e0")
+		)
+		(fp_line
+			(start -1.75 3.8)
+			(end 9.35 3.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "73bff5a4-ef9d-43c4-95fb-32d415deaf18")
+		)
+		(fp_line
+			(start 9.35 -3.2)
+			(end -1.75 -3.2)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "4b168dea-0a32-41f6-a8ce-bb5f34a04cdf")
+		)
+		(fp_line
+			(start 9.35 -3.2)
+			(end 9.35 3.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c175cb12-f1c2-4bc4-9bc4-0db6bfedccd8")
+		)
+		(fp_line
+			(start -1.25 -2.5)
+			(end 4.4 -2.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f99d406f-145a-40cd-8cff-423b2d9ddb3f")
+		)
+		(fp_line
+			(start -1.25 3.3)
+			(end -1.25 -2.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a03142b3-a054-4889-bfc5-32b5de050d20")
+		)
+		(fp_line
+			(start -1.2 3.3)
+			(end -1.25 3.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "85d696a8-5053-4538-99e0-63fc5733fe06")
+		)
+		(fp_line
+			(start 0 2.3)
+			(end 0 3.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9676d0d6-0daa-4d85-bc10-18687383ef2e")
+		)
+		(fp_line
+			(start 5.1 2.3)
+			(end 0 2.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f7d298d4-b85f-4072-8439-8bdf0985f256")
+		)
+		(fp_line
+			(start 5.1 3.3)
+			(end 5.1 2.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2585a84a-29c4-48df-80fa-012793bcad38")
+		)
+		(fp_line
+			(start 5.75 -2.5)
+			(end 8.85 -2.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "15423b2d-c70d-4e45-b4d6-2ee51eb060e3")
+		)
+		(fp_line
+			(start 8.85 -2.5)
+			(end 8.85 3.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "88b7a921-2fd9-42b6-822e-d43a2dd7abcf")
+		)
+		(fp_line
+			(start 8.85 3.3)
+			(end -1.2 3.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5a97dcb6-57e1-425e-b031-2d2ce5b7dbb4")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 1.85 -1.75 0)
+			(layer "F.Fab")
+			(uuid "78abdf70-4f72-454c-b755-1ae32b654484")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 5.08 -2.16 90)
+			(size 1.1 1.1)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(uuid "bbd62e15-d068-4b45-8601-3b3b74d1478d")
+		)
+		(pad "1" thru_hole rect
+			(at 0 0 90)
+			(size 2.03 1.73)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 19 "3v3")
+			(pinfunction "Pin_1")
+			(pintype "passive")
+			(uuid "d650f920-52bc-489d-8afd-fa853d32858c")
+		)
+		(pad "2" thru_hole oval
+			(at 2.54 0 90)
+			(size 2.03 1.73)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 13 "GND")
+			(pinfunction "Pin_2")
+			(pintype "passive")
+			(uuid "ea77ddf6-4ae6-43e7-825c-4373f8300e93")
+		)
+		(pad "3" thru_hole oval
+			(at 5.08 0 90)
+			(size 2.03 1.73)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 22 "PB7_SDA")
+			(pinfunction "Pin_3")
+			(pintype "passive")
+			(uuid "21aa8d1c-a1ec-42a6-9e46-9805f5aebdc6")
+		)
+		(pad "4" thru_hole oval
+			(at 7.62 0 90)
+			(size 2.03 1.73)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 23 "PB6_SCL")
+			(pinfunction "Pin_4")
+			(pintype "passive")
+			(uuid "67751283-b983-4bb7-8c05-1bd97d50f1bc")
+		)
+		(model "${KICAD8_3DMODEL_DIR}/Connector.3dshapes/FanPinHeader_1x04_P2.54mm_Vertical.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8892,6 +9669,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8904,6 +9682,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8916,6 +9695,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -8927,11 +9707,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/52ff7de9-b350-40d4-9191-f93eec98c224")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -9113,6 +9893,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9125,6 +9906,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9137,6 +9919,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9155,7 +9938,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/ed4dc49c-f4e9-46b5-af46-72342fcbbf69")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -9335,6 +10118,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9347,6 +10131,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9359,6 +10144,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9377,7 +10163,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/6ff37bca-9f16-4ca3-bed7-484bd615e652")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -9557,6 +10343,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9569,6 +10356,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -9581,11 +10369,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
-		(path "/b4921e99-4a84-478d-af94-a73c1c0e6b79")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr through_hole)
@@ -10335,6 +11123,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10347,6 +11136,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10359,6 +11149,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10370,11 +11161,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/face6e4e-fbc3-4a2f-8b04-1e50cb9c8dc2")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -10556,6 +11347,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10568,6 +11360,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10580,6 +11373,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10591,11 +11385,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/62ac5bea-cb18-47ba-b7aa-89647d29e761")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -10777,6 +11571,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10789,6 +11584,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -10801,13 +11597,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "SW?DIP?x1*")
 		(path "/9470987f-478b-44fd-8db2-39ed5eb8b868")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1 5.5)
@@ -11130,6 +11927,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11142,6 +11940,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11154,6 +11953,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11165,11 +11965,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/67ece8e2-ac65-4fec-a986-6433c8b8ddfb")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -11351,6 +12151,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11363,6 +12164,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11375,6 +12177,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11386,11 +12189,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/c5923fea-5801-4548-8ae2-927aed180fb9")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -11572,6 +12375,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11584,6 +12388,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11596,6 +12401,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11607,11 +12413,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/9d1e9876-4ad9-4b47-9f2c-e05d2d88641d")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -11793,6 +12599,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11805,6 +12612,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11817,6 +12625,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -11828,13 +12637,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm*")
 		(path "/b892972e-c3bc-4509-8d26-af4ba5b6c68f")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0 2.56)
@@ -12118,6 +12928,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12130,6 +12941,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12142,6 +12954,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12153,13 +12966,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
 		(path "/f7ee45b4-8a88-459f-9c7c-369e7109fa00")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -12339,6 +13153,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12351,6 +13166,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12363,13 +13179,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/26f6ac5d-226a-474b-bc3c-500fe65b86bc")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.6 -2.75)
@@ -12834,6 +13651,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12846,6 +13664,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12858,6 +13677,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -12874,7 +13694,6 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/94bf1833-4fc9-45ec-a8a0-305a04d936ae")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -13056,6 +13875,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13068,6 +13888,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13080,6 +13901,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13091,11 +13913,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/84c2bbb9-d07d-4871-87e4-2aefa6feeea0")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -13277,6 +14099,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13289,6 +14112,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13301,6 +14125,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13312,11 +14137,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/03c06a55-a146-4e7f-bda0-22c031f7d780")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -13500,6 +14325,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13512,6 +14338,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13524,6 +14351,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13535,13 +14363,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
 		(path "/5888d144-3a92-4b75-9cb0-3630c82b2eca")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.254724 -0.5225)
@@ -13721,6 +14550,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13733,6 +14563,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13745,6 +14576,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13756,11 +14588,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/8f444f19-d7a8-4e2d-8ac0-2b28a7d006f0")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -13942,6 +14774,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13954,6 +14787,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13966,6 +14800,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -13977,11 +14812,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/b52f7848-0c01-4d07-8b49-8b7e3e991203")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -14163,6 +14998,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14175,6 +15011,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14187,6 +15024,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14198,11 +15036,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/e5a0760e-b286-493e-abc7-dd96e8430ae3")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -14384,6 +15222,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14396,6 +15235,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14408,6 +15248,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14419,11 +15260,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/5a4b711d-62c0-4ea7-8b8b-0c1294f285b1")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -14605,6 +15446,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14617,6 +15459,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14629,6 +15472,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14647,7 +15491,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/e17fb98d-b85b-4cc1-a618-6f2397f0fe23")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -14827,6 +15671,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14839,6 +15684,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14851,6 +15697,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -14862,11 +15709,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/1f6982c9-cb2d-4d22-9d24-f5e908a979f6")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -15048,6 +15895,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15060,6 +15908,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15072,6 +15921,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15083,11 +15933,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/38f685aa-b360-426f-ab28-1b51516dd85b")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -15269,6 +16119,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15281,6 +16132,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15293,6 +16145,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15304,11 +16157,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "SOIC*4.55x10.3mm*P1.27mm*")
-		(path "/37164133-00b9-4b73-8b3e-0a72a5cc3f7d")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -15698,6 +16551,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15710,6 +16564,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15722,6 +16577,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15733,11 +16589,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/f7379b59-56d9-42b8-9181-5a09cb54efe2")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -15919,6 +16775,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15931,6 +16788,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15943,6 +16801,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -15954,11 +16813,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/722196ba-6472-4089-9e31-793422bb3452")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -16140,6 +16999,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16152,6 +17012,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16164,6 +17025,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16175,11 +17037,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/bd999fc7-f2b7-4aff-b547-16c495739959")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -16324,6 +17186,362 @@
 			)
 		)
 	)
+	(footprint "Connector:FanPinHeader_1x04_P2.54mm_Vertical"
+		(layer "F.Cu")
+		(uuid "d7438e31-c731-480b-8370-826288f36041")
+		(at 136.88 49.5)
+		(descr "4-pin CPU fan Through hole pin header, e.g. for Wieson part number 2366C888-007 Molex 47053-1000, Foxconn HF27040-M1, Tyco 1470947-1 or equivalent, see http://www.formfactors.org/developer%5Cspecs%5Crev1_2_public.pdf")
+		(tags "pin header 4-pin CPU fan")
+		(property "Reference" "J6"
+			(at 4 -3.55 0)
+			(layer "F.SilkS")
+			(uuid "c1687a3f-72d7-45f2-bf42-4cb14cc5cb06")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "BNO055_reft"
+			(at 4.05 4.35 0)
+			(layer "F.Fab")
+			(uuid "eed993c9-c24d-4c74-9a3e-484f0797b397")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Footprint" "Connector:FanPinHeader_1x04_P2.54mm_Vertical"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c021fc7d-4775-4583-99ba-8ccb04894072")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0caaf3f3-626c-4e55-a750-d3ff1591cdc4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e85fc1db-4a18-4824-9813-6e02e2010df7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
+		(path "/07092b35-9a03-43e5-8564-3f605740312a")
+		(sheetname "ルート")
+		(sheetfile "Odometer Board.kicad_sch")
+		(attr through_hole)
+		(fp_line
+			(start -1.35 -2.6)
+			(end 4.4 -2.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "795feb06-9359-4924-88bb-186098f11940")
+		)
+		(fp_line
+			(start -1.35 3.4)
+			(end -1.35 -2.6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2dbffa55-0e8b-4836-88da-9c161096e0e0")
+		)
+		(fp_line
+			(start 0 2.29)
+			(end 5.08 2.29)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2f51ced7-3fb7-4f2f-b085-50b93b5b4e24")
+		)
+		(fp_line
+			(start 0 3.3)
+			(end 0 2.29)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "34393112-c5d8-4073-abe2-7a8c8da67b56")
+		)
+		(fp_line
+			(start 5.08 2.29)
+			(end 5.08 3.3)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f8df0405-aa8d-42bd-b2b1-04755ba95b4a")
+		)
+		(fp_line
+			(start 5.75 -2.55)
+			(end 8.95 -2.55)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b70852a9-6479-4c69-bfcd-7f1291b28d22")
+		)
+		(fp_line
+			(start 8.95 -2.55)
+			(end 8.95 3.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fcf22767-5e76-499c-acba-619d9a24fc52")
+		)
+		(fp_line
+			(start 8.95 3.4)
+			(end -1.35 3.4)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a351de91-0c60-4842-b86a-8a32ff0f4e63")
+		)
+		(fp_line
+			(start -1.75 3.8)
+			(end -1.75 -3.2)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "9dd2863f-ada8-4c5b-912e-ec63f9ecad85")
+		)
+		(fp_line
+			(start -1.75 3.8)
+			(end 9.35 3.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "84f95a6d-102f-4604-bedb-28ac716e0d93")
+		)
+		(fp_line
+			(start 9.35 -3.2)
+			(end -1.75 -3.2)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a93a1e03-c5fb-430f-9dbb-3bfeec89870d")
+		)
+		(fp_line
+			(start 9.35 -3.2)
+			(end 9.35 3.8)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "8e9d41ee-2367-4d3e-bc53-83e31b19b127")
+		)
+		(fp_line
+			(start -1.25 -2.5)
+			(end 4.4 -2.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "152e38d4-9080-43e1-a659-f6839b84cba8")
+		)
+		(fp_line
+			(start -1.25 3.3)
+			(end -1.25 -2.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "9dc80c01-7517-499b-98cb-e83b4eff9ecd")
+		)
+		(fp_line
+			(start -1.2 3.3)
+			(end -1.25 3.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "14c4e94f-8496-430a-a24c-81dd2cd72bf5")
+		)
+		(fp_line
+			(start 0 2.3)
+			(end 0 3.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "95814d89-d101-4af3-8fea-19924f6df190")
+		)
+		(fp_line
+			(start 5.1 2.3)
+			(end 0 2.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d6796b49-9152-44f8-8ba9-e8c7e5ae70e8")
+		)
+		(fp_line
+			(start 5.1 3.3)
+			(end 5.1 2.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e38bb551-ef7c-4122-a118-b34a9b6e2608")
+		)
+		(fp_line
+			(start 5.75 -2.5)
+			(end 8.85 -2.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cdbf350f-b52a-495a-9dbf-5ca71fc859c6")
+		)
+		(fp_line
+			(start 8.85 -2.5)
+			(end 8.85 3.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "597e2f79-d890-48f4-9b45-eab32cd1a8e9")
+		)
+		(fp_line
+			(start 8.85 3.3)
+			(end -1.2 3.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f787d4be-5e92-44dc-9013-78d42f364803")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 1.85 -1.75 0)
+			(layer "F.Fab")
+			(uuid "73c4207f-ecf0-4b3f-a7c5-9f7f562df94b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 5.08 -2.16 90)
+			(size 1.1 1.1)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(uuid "d8a944fb-cc16-452e-ae81-7cfab5be52d1")
+		)
+		(pad "1" thru_hole rect
+			(at 0 0 90)
+			(size 2.03 1.73)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 59 "BNO055_RESET")
+			(pinfunction "Pin_1")
+			(pintype "passive")
+			(uuid "0d3491a4-1db2-4b2b-8b7d-69a69584f9a6")
+		)
+		(pad "2" thru_hole oval
+			(at 2.54 0 90)
+			(size 2.03 1.73)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 62 "unconnected-(J6-Pin_2-Pad2)")
+			(pinfunction "Pin_2")
+			(pintype "passive+no_connect")
+			(uuid "fa063944-447b-4eb6-b257-52d83eeb9749")
+		)
+		(pad "3" thru_hole oval
+			(at 5.08 0 90)
+			(size 2.03 1.73)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 13 "GND")
+			(pinfunction "Pin_3")
+			(pintype "passive")
+			(uuid "b0a0aa5d-de41-4507-80e1-9dada20551a9")
+		)
+		(pad "4" thru_hole oval
+			(at 7.62 0 90)
+			(size 2.03 1.73)
+			(drill 1.02)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net 61 "unconnected-(J6-Pin_4-Pad4)")
+			(pinfunction "Pin_4")
+			(pintype "passive+no_connect")
+			(uuid "7d07af22-2a19-4792-8687-08f9be4af885")
+		)
+		(model "${KICAD8_3DMODEL_DIR}/Connector.3dshapes/FanPinHeader_1x04_P2.54mm_Vertical.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "d7f0a4cf-3d03-4e62-b599-2b1081d45280")
@@ -16361,6 +17579,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16373,6 +17592,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16385,6 +17605,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16396,13 +17617,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/3d9fe655-17f8-4cbb-90de-6e5649af4b03")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -1.66 -0.735)
@@ -16604,6 +17826,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16616,6 +17839,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16628,6 +17852,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16639,11 +17864,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/33c3749a-cb12-4b6d-85b4-4de5220bffb9")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -16825,6 +18050,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16837,6 +18063,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16849,6 +18076,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -16867,7 +18095,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/547dbf84-759e-41ae-938f-135b8f52e54f")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -17047,6 +18275,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -17059,6 +18288,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -17071,13 +18301,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "Crystal*")
 		(path "/75569d06-8a39-4332-9d15-eee0964f1b52")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 1.33 1.27)
@@ -17322,6 +18553,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -17334,6 +18566,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -17346,11 +18579,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
-		(path "/a5217bdd-7577-4420-b7f8-e80033f4f84e")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr through_hole)
@@ -18101,6 +19334,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18113,6 +19347,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18125,11 +19360,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
-		(path "/563ad79a-488e-4a4d-9e31-b8e68075115b")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr through_hole)
@@ -18330,6 +19565,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18342,6 +19578,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18354,6 +19591,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18365,11 +19603,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/2f76359f-242b-448a-97a4-1b1bd03e0f2f")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -18551,6 +19789,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18563,6 +19802,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18575,6 +19815,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18586,11 +19827,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/c7308e2d-33f9-4dd5-8f2a-8b3e26b56e78")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -18772,6 +20013,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18784,6 +20026,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18796,6 +20039,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -18807,13 +20051,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "C_*")
 		(path "/91ed9f49-133f-4fd8-822a-5bdc9aaf4386")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -18993,6 +20238,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19005,6 +20251,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19017,13 +20264,14 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/c47a4cb1-9525-4843-b3d7-da4e789d1b66")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 10.06 -2.41)
@@ -19580,6 +20828,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19592,6 +20841,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19604,6 +20854,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19615,11 +20866,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/e7660fe4-2abc-4fc8-9546-491d686b7523")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -19801,6 +21052,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19813,6 +21065,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19825,6 +21078,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
@@ -19836,11 +21090,11 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/1a918c10-abdc-4e5c-8ca6-c2beee669bce")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -20024,6 +21278,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -20037,6 +21292,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -20050,6 +21306,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -20057,7 +21314,7 @@
 		(property ki_fp_filters "TO?220* TO?252* TO?263*")
 		(path "/1791eaa4-e6d3-4c3c-b258-3361d72becc6")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.31 3.45)
@@ -20424,6 +21681,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -20437,6 +21695,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -20450,12 +21709,12 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/eecb960b-6ebf-4176-89b6-fed39427f6d7")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -20640,6 +21899,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -20653,6 +21913,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -20666,6 +21927,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -20673,7 +21935,7 @@
 		(property ki_fp_filters "TO?220* TO?252* TO?263*")
 		(path "/312e932d-8e76-4244-9b88-6361c26cb834")
 		(sheetname "ルート")
-		(sheetfile "PWM_5V_Ver3.kicad_sch")
+		(sheetfile "Odometer Board.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -3.31 3.45)
@@ -21040,6 +22302,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -21053,6 +22316,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -21066,12 +22330,12 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "TO?220* TO?252* TO?263*")
-		(path "/0e5e5c51-1dcf-4f14-b8a0-64bfe9480887")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -21440,6 +22704,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -21453,6 +22718,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
@@ -21466,12 +22732,12 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
 				)
 				(justify mirror)
 			)
 		)
 		(property ki_fp_filters "R_*")
-		(path "/89becda7-a080-48f8-9e26-72089da9f01b")
 		(sheetname "ルート")
 		(sheetfile "PWM_5V_Ver3.kicad_sch")
 		(attr smd)
@@ -21876,6 +23142,174 @@
 			)
 			(justify left bottom)
 		)
+	)
+	(segment
+		(start 198.1125 31.04375)
+		(end 195.2125 28.14375)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "02d79940-adf3-4a61-8098-013c2e6e6dc3")
+	)
+	(segment
+		(start 182.4625 34.64375)
+		(end 184.663236 32.443014)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "2bf8794e-cdac-4ce9-a447-bc0929bcb3d4")
+	)
+	(segment
+		(start 201.35 47.9)
+		(end 201.35 42.847056)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "3115df2e-befe-4773-8a52-60195ca1fb0e")
+	)
+	(segment
+		(start 204.55 37.95)
+		(end 205.325 37.175)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "3f4817f7-dfd6-475f-90dd-48933e51b271")
+	)
+	(segment
+		(start 203.961028 31.04375)
+		(end 198.1125 31.04375)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "4b08a7d2-49b8-429d-9d67-9633029bad9b")
+	)
+	(segment
+		(start 199.75 42.75)
+		(end 199.75 47.9)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "50bc51fe-cf5b-4f21-b0d9-8a21a73e9115")
+	)
+	(segment
+		(start 184.663236 32.443014)
+		(end 200.75 32.443014)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "58e145fa-4ed3-4f31-b38e-510f7b41c251")
+	)
+	(segment
+		(start 201.35 42.847056)
+		(end 204.55 39.647056)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "5b5c1a79-ebe0-4e98-a7b6-89c144dbc43c")
+	)
+	(segment
+		(start 204.55 39.647056)
+		(end 204.55 37.95)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "61a21a52-7898-4dbb-886c-98ce3a5f3ab5")
+	)
+	(segment
+		(start 200.75 32.443014)
+		(end 201.25 32.943014)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "8b2be07c-018c-4110-b3a4-237de5bfe1b7")
+	)
+	(segment
+		(start 201.25 32.943014)
+		(end 201.25 41.25)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "922947a8-a6ca-4223-b43e-51dceb5fd879")
+	)
+	(segment
+		(start 205.325 37.175)
+		(end 205.325 36.636649)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "9e5389a2-a232-45ed-a3ab-bb376d242b14")
+	)
+	(segment
+		(start 205.634375 32.717097)
+		(end 203.961028 31.04375)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "9faa7b80-aaf1-4417-a959-0eb21552d961")
+	)
+	(segment
+		(start 205.7 36.261649)
+		(end 205.7 36.2)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "a6e4eaef-5f9d-4db9-a86e-141843e35c0e")
+	)
+	(segment
+		(start 201.25 41.25)
+		(end 199.75 42.75)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "b36e2a5a-49c3-48f4-a703-1b56e911cd21")
+	)
+	(segment
+		(start 205.634375 36.134375)
+		(end 205.634375 32.717097)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "c1cc069e-772f-43dd-b89b-a395973c0083")
+	)
+	(segment
+		(start 205.7 36.2)
+		(end 205.634375 36.134375)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "e4e7e0f1-d391-4746-b922-7f65a3fe5a43")
+	)
+	(segment
+		(start 205.325 36.636649)
+		(end 205.7 36.261649)
+		(width 0.4)
+		(layer "F.Cu")
+		(net 0)
+		(uuid "f69f942c-ef66-4e1a-b5bd-12990ce5ec65")
+	)
+	(segment
+		(start 182.4625 28.14375)
+		(end 182.4625 34.64375)
+		(width 0.4)
+		(layer "B.Cu")
+		(net 0)
+		(uuid "054d5cdf-5a32-483e-868e-befab6ed9ff3")
+	)
+	(segment
+		(start 195.2125 28.14375)
+		(end 195.2125 31.59375)
+		(width 0.6)
+		(layer "B.Cu")
+		(net 0)
+		(uuid "29c829d3-a2a3-4b4f-8ce2-21fe8e64516f")
+	)
+	(segment
+		(start 195.2125 31.69375)
+		(end 195.2125 34.64375)
+		(width 0.6)
+		(layer "B.Cu")
+		(net 0)
+		(uuid "b7d47bff-a2f5-4975-9341-ee34c4cf9c6f")
 	)
 	(segment
 		(start 176.25 39.995)
@@ -24612,174 +26046,6 @@
 		(layer "F.Cu")
 		(net 21)
 		(uuid "f9bf8bc7-ff35-49e9-9cf7-5fa66d2e79bf")
-	)
-	(segment
-		(start 182.4625 34.64375)
-		(end 184.663236 32.443014)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 22)
-		(uuid "2bf8794e-cdac-4ce9-a447-bc0929bcb3d4")
-	)
-	(segment
-		(start 199.75 42.75)
-		(end 199.75 47.9)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 22)
-		(uuid "50bc51fe-cf5b-4f21-b0d9-8a21a73e9115")
-	)
-	(segment
-		(start 184.663236 32.443014)
-		(end 200.75 32.443014)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 22)
-		(uuid "58e145fa-4ed3-4f31-b38e-510f7b41c251")
-	)
-	(segment
-		(start 200.75 32.443014)
-		(end 201.25 32.943014)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 22)
-		(uuid "8b2be07c-018c-4110-b3a4-237de5bfe1b7")
-	)
-	(segment
-		(start 201.25 32.943014)
-		(end 201.25 41.25)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 22)
-		(uuid "922947a8-a6ca-4223-b43e-51dceb5fd879")
-	)
-	(segment
-		(start 201.25 41.25)
-		(end 199.75 42.75)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 22)
-		(uuid "b36e2a5a-49c3-48f4-a703-1b56e911cd21")
-	)
-	(segment
-		(start 182.4625 28.14375)
-		(end 182.4625 34.64375)
-		(width 0.4)
-		(layer "B.Cu")
-		(net 22)
-		(uuid "054d5cdf-5a32-483e-868e-befab6ed9ff3")
-	)
-	(segment
-		(start 198.1125 31.04375)
-		(end 195.2125 28.14375)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 23)
-		(uuid "02d79940-adf3-4a61-8098-013c2e6e6dc3")
-	)
-	(segment
-		(start 201.35 47.9)
-		(end 201.35 42.847056)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 23)
-		(uuid "3115df2e-befe-4773-8a52-60195ca1fb0e")
-	)
-	(segment
-		(start 204.55 37.95)
-		(end 205.325 37.175)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 23)
-		(uuid "3f4817f7-dfd6-475f-90dd-48933e51b271")
-	)
-	(segment
-		(start 203.961028 31.04375)
-		(end 198.1125 31.04375)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 23)
-		(uuid "4b08a7d2-49b8-429d-9d67-9633029bad9b")
-	)
-	(segment
-		(start 201.35 42.847056)
-		(end 204.55 39.647056)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 23)
-		(uuid "5b5c1a79-ebe0-4e98-a7b6-89c144dbc43c")
-	)
-	(segment
-		(start 204.55 39.647056)
-		(end 204.55 37.95)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 23)
-		(uuid "61a21a52-7898-4dbb-886c-98ce3a5f3ab5")
-	)
-	(segment
-		(start 205.325 37.175)
-		(end 205.325 36.636649)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 23)
-		(uuid "9e5389a2-a232-45ed-a3ab-bb376d242b14")
-	)
-	(segment
-		(start 205.634375 32.717097)
-		(end 203.961028 31.04375)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 23)
-		(uuid "9faa7b80-aaf1-4417-a959-0eb21552d961")
-	)
-	(segment
-		(start 205.7 36.261649)
-		(end 205.7 36.2)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 23)
-		(uuid "a6e4eaef-5f9d-4db9-a86e-141843e35c0e")
-	)
-	(segment
-		(start 205.634375 36.134375)
-		(end 205.634375 32.717097)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 23)
-		(uuid "c1cc069e-772f-43dd-b89b-a395973c0083")
-	)
-	(segment
-		(start 205.7 36.2)
-		(end 205.634375 36.134375)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 23)
-		(uuid "e4e7e0f1-d391-4746-b922-7f65a3fe5a43")
-	)
-	(segment
-		(start 205.325 36.636649)
-		(end 205.7 36.261649)
-		(width 0.4)
-		(layer "F.Cu")
-		(net 23)
-		(uuid "f69f942c-ef66-4e1a-b5bd-12990ce5ec65")
-	)
-	(segment
-		(start 195.2125 28.14375)
-		(end 195.2125 31.59375)
-		(width 0.6)
-		(layer "B.Cu")
-		(net 23)
-		(uuid "29c829d3-a2a3-4b4f-8ce2-21fe8e64516f")
-	)
-	(segment
-		(start 195.2125 31.69375)
-		(end 195.2125 34.64375)
-		(width 0.6)
-		(layer "B.Cu")
-		(net 23)
-		(uuid "b7d47bff-a2f5-4975-9341-ee34c4cf9c6f")
 	)
 	(segment
 		(start 202.15 42.895584)
