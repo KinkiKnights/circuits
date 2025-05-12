@@ -1270,6 +1270,102 @@
 				)
 			)
 		)
+		(symbol "GND_1"
+			(power)
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_1_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "GND_10"
 			(power)
 			(pin_names
@@ -3035,6 +3131,102 @@
 				)
 			)
 		)
+		(symbol "power:PWR_FLAG"
+			(power)
+			(pin_numbers hide)
+			(pin_names
+				(offset 0) hide)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+		)
 	)
 	(junction
 		(at 78.74 50.8)
@@ -3125,6 +3317,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f4a37743-4195-43bd-9e53-ed50c4163aea")
+	)
+	(no_connect
+		(at 91.44 85.09)
+		(uuid "301f1130-46ab-4f76-bb92-9dfa56932494")
+	)
+	(no_connect
+		(at 63.5 85.09)
+		(uuid "a5e7ee1f-4e0b-43a0-9e84-43e13302ba28")
+	)
+	(no_connect
+		(at 63.5 82.55)
+		(uuid "b5e4e64e-19f2-4bfe-ad8c-aa5f8b4623cd")
 	)
 	(no_connect
 		(at 53.34 247.65)
@@ -3266,6 +3470,16 @@
 	)
 	(wire
 		(pts
+			(xy 176.53 25.4) (xy 176.53 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c1a0a79-47fe-47ff-aed2-d5592d1c735c")
+	)
+	(wire
+		(pts
 			(xy 53.34 31.75) (xy 60.96 31.75)
 		)
 		(stroke
@@ -3293,6 +3507,16 @@
 			(type default)
 		)
 		(uuid "3c5dfd72-b7b9-47ee-b606-fb55286aa185")
+	)
+	(wire
+		(pts
+			(xy 167.64 24.13) (xy 167.64 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ca8869e-0ae5-4fd8-9964-d2b8908c9adf")
 	)
 	(wire
 		(pts
@@ -3666,7 +3890,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 64.77) (xy 40.64 64.77)
+			(xy 35.56 64.77) (xy 40.64 64.77)
 		)
 		(stroke
 			(width 0)
@@ -4738,6 +4962,28 @@
 			)
 		)
 	)
+	(global_label "VCC"
+		(shape input)
+		(at 176.53 25.4 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a6227376-2adf-4ba8-9616-4136387726b3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 176.53 18.7862 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "CAN_RX"
 		(shape input)
 		(at 91.44 92.71 0)
@@ -5281,7 +5527,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR04")
 					(unit 1)
@@ -5380,7 +5626,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C4")
 					(unit 1)
@@ -5461,7 +5707,7 @@
 			(uuid "de3ffc32-292a-4edb-921d-a258ade8a829")
 		)
 		(instances
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "J5")
 					(unit 1)
@@ -5528,7 +5774,7 @@
 			(uuid "63e36d57-ad31-4b64-aee0-6e902aa61f48")
 		)
 		(instances
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "R4")
 					(unit 1)
@@ -5612,7 +5858,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "U1")
 					(unit 1)
@@ -5698,7 +5944,7 @@
 			(uuid "cb2cb063-0de7-401f-859b-de2e3061d50f")
 		)
 		(instances
-			(project ""
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "J4")
 					(unit 1)
@@ -5786,7 +6032,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C9")
 					(unit 1)
@@ -5871,7 +6117,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "D5")
 					(unit 1)
@@ -6032,7 +6278,7 @@
 			(uuid "fb65405f-d621-48d4-9d5d-26ea623d9ace")
 		)
 		(instances
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "U2")
 					(unit 1)
@@ -6111,7 +6357,7 @@
 			(uuid "850c541c-b62d-47a7-8f52-7c19db3309dc")
 		)
 		(instances
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "J3")
 					(unit 1)
@@ -6184,7 +6430,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "D3")
 					(unit 1)
@@ -6264,7 +6510,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR016")
 					(unit 1)
@@ -6349,7 +6595,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "D2")
 					(unit 1)
@@ -6427,7 +6673,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "U3")
 					(unit 1)
@@ -6580,7 +6826,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR015")
 					(unit 1)
@@ -6665,7 +6911,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "D4")
 					(unit 1)
@@ -6744,7 +6990,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR013")
 					(unit 1)
@@ -6834,7 +7080,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR012")
 					(unit 1)
@@ -6925,7 +7171,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR019")
 					(unit 1)
@@ -7025,7 +7271,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C2")
 					(unit 1)
@@ -7104,7 +7350,7 @@
 			(uuid "8e88eae6-04a8-41fa-9c9b-d557a88626c3")
 		)
 		(instances
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "R3")
 					(unit 1)
@@ -7171,7 +7417,7 @@
 			(uuid "627d6451-6303-424e-9984-9adc742030a2")
 		)
 		(instances
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "R2")
 					(unit 1)
@@ -7251,7 +7497,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR022")
 					(unit 1)
@@ -7343,7 +7589,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR023")
 					(unit 1)
@@ -7440,6 +7686,72 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 167.64 24.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ef5ae11-ac30-4d5b-8dd5-bbe069ed8aa4")
+		(property "Reference" "#FLG01"
+			(at 167.64 22.225 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 167.64 19.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 167.64 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 167.64 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 167.64 24.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "12d397d8-4ae9-429d-bc6b-b6db34ce0c6b")
+		)
+		(instances
+			(project "Odometer Board"
+				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 45.72 64.77 270)
 		(unit 1)
@@ -7516,7 +7828,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C1")
 					(unit 1)
@@ -7601,7 +7913,7 @@
 			(uuid "fd897e2e-cacb-4026-a1ac-aabeb0a55a35")
 		)
 		(instances
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "Y1")
 					(unit 1)
@@ -7681,7 +7993,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR024")
 					(unit 1)
@@ -7772,7 +8084,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR011")
 					(unit 1)
@@ -7864,7 +8176,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR01")
 					(unit 1)
@@ -7964,7 +8276,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C5")
 					(unit 1)
@@ -8055,7 +8367,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR020")
 					(unit 1)
@@ -8140,7 +8452,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "SW1")
 					(unit 1)
@@ -8213,7 +8525,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "SW3")
 					(unit 1)
@@ -8280,9 +8592,75 @@
 			(uuid "b760d843-0314-4c45-8c1f-40ae86ed772a")
 		)
 		(instances
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 176.53 27.94 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9a093fda-5ff6-4cdb-9a74-597d71eb8370")
+		(property "Reference" "#FLG04"
+			(at 176.53 29.845 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 176.53 33.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 176.53 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 176.53 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 176.53 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fcb8e39c-298e-4b9a-af6c-140d019ebd94")
+		)
+		(instances
+			(project "Odometer Board"
+				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -8359,7 +8737,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR017")
 					(unit 1)
@@ -8442,7 +8820,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR010")
 					(unit 1)
@@ -8515,7 +8893,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "SW2")
 					(unit 1)
@@ -8604,7 +8982,7 @@
 			(uuid "83f900f1-8f01-487a-b06d-04af9ec70b62")
 		)
 		(instances
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "U4")
 					(unit 1)
@@ -8682,7 +9060,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR018")
 					(unit 1)
@@ -8783,7 +9161,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C7")
 					(unit 1)
@@ -8880,7 +9258,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "J1")
 					(unit 1)
@@ -8903,7 +9281,7 @@
 	(symbol
 		(lib_name "GND_7")
 		(lib_id "power:GND")
-		(at 39.37 64.77 270)
+		(at 35.56 64.77 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8912,7 +9290,7 @@
 		(fields_autoplaced yes)
 		(uuid "cc8d04ca-5bc5-46eb-a54e-c22432e91406")
 		(property "Reference" "#PWR01"
-			(at 33.02 64.77 0)
+			(at 29.21 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8921,7 +9299,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 35.56 64.77 90)
+			(at 31.75 64.77 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8930,7 +9308,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 39.37 64.77 0)
+			(at 35.56 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8939,7 +9317,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 39.37 64.77 0)
+			(at 35.56 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8948,7 +9326,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 39.37 64.77 0)
+			(at 35.56 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8972,7 +9350,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR06")
 					(unit 1)
@@ -9131,7 +9509,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR05")
 					(unit 1)
@@ -9230,7 +9608,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C8")
 					(unit 1)
@@ -9327,7 +9705,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "J2")
 					(unit 1)
@@ -9410,7 +9788,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR09")
 					(unit 1)
@@ -9489,7 +9867,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR014")
 					(unit 1)
@@ -9580,7 +9958,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR021")
 					(unit 1)
@@ -9679,7 +10057,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C3")
 					(unit 1)
@@ -9778,7 +10156,7 @@
 					(unit 1)
 				)
 			)
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C6")
 					(unit 1)
@@ -9793,6 +10171,73 @@
 			(project "KK_HAT"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "GND_1")
+		(lib_id "power:GND")
+		(at 167.64 29.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f4af159c-8fa4-4fa1-8fdb-ad66c811c546")
+		(property "Reference" "#PWR07"
+			(at 167.64 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 167.64 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 167.64 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 167.64 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 167.64 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fd5bd6dd-8824-48f7-bca5-b1cd29e36fa1")
+		)
+		(instances
+			(project "Odometer Board"
+				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -9858,7 +10303,7 @@
 			(uuid "67957888-0736-4570-9d1d-5d2831558692")
 		)
 		(instances
-			(project "loadcell"
+			(project "Odometer Board"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "R1")
 					(unit 1)
