@@ -1,6 +1,0 @@
-(fp_lib_table
-  (version 7)
-  (lib (name "MD_formica_expander")(type "KiCad")(uri "${KIPRJMOD}/MD_formica_expander.pretty")(options "")(descr ""))
-  (lib (name "logos")(type "KiCad")(uri "C:/Users/teras/OneDrive/デスクトップ/kairo/使用中のもの/MD_formica/MD_formica/MD_formica_Mil/logos.pretty")(options "")(descr ""))
-  (lib (name "Logo_Robohan")(type "KiCad")(uri "C:/Users/teras/OneDrive/デスクトップ/kairo/KiCAD_Library/Logo_Robohan")(options "")(descr ""))
-)
