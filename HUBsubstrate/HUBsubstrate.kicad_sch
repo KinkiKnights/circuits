@@ -5,22 +5,22 @@
 	(uuid "8c91ce13-8aed-469e-b0e0-96d21b2a9b21")
 	(paper "A2")
 	(lib_symbols
-		(symbol "Connector:Conn_01x06_Pin"
+		(symbol "Connector:Conn_01x04_Pin"
 			(pin_names
 				(offset 1.016) hide)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(property "Reference" "J"
-				(at 0 7.62 0)
+				(at 0 5.08 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "Conn_01x06_Pin"
-				(at 0 -10.16 0)
+			(property "Value" "Conn_01x04_Pin"
+				(at 0 -7.62 0)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -45,7 +45,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Generic connector, single row, 01x06, script generated"
+			(property "Description" "Generic connector, single row, 01x04, script generated"
 				(at 0 0 0)
 				(effects
 					(font
@@ -80,19 +80,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "Conn_01x06_Pin_1_1"
-				(polyline
-					(pts
-						(xy 1.27 -7.62) (xy 0.8636 -7.62)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			(symbol "Conn_01x04_Pin_1_1"
 				(polyline
 					(pts
 						(xy 1.27 -5.08) (xy 0.8636 -5.08)
@@ -141,29 +129,6 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 1.27 5.08) (xy 0.8636 5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(rectangle
-					(start 0.8636 -7.493)
-					(end 0 -7.747)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
 				(rectangle
 					(start 0.8636 -4.953)
 					(end 0 -5.207)
@@ -208,19 +173,8 @@
 						(type outline)
 					)
 				)
-				(rectangle
-					(start 0.8636 5.207)
-					(end 0 4.953)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
 				(pin passive line
-					(at 5.08 5.08 180)
+					(at 5.08 2.54 180)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -238,7 +192,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 2.54 180)
+					(at 5.08 0 180)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -256,7 +210,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
+					(at 5.08 -2.54 180)
 					(length 3.81)
 					(name "Pin_3"
 						(effects
@@ -274,7 +228,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 -2.54 180)
+					(at 5.08 -5.08 180)
 					(length 3.81)
 					(name "Pin_4"
 						(effects
@@ -284,42 +238,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -5.08 180)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 -7.62 180)
-					(length 3.81)
-					(name "Pin_6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -354,31 +272,9 @@
 		)
 		(uuid "2c87a111-4c4e-462e-8f14-54a16e0ee482")
 	)
-	(global_label "CAN_pin_4"
-		(shape input)
-		(at 80.01 88.9 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "01ec4442-c3a0-412e-ae2c-ac65115fc9d5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.7318 88.9 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "CAN_pin_2"
 		(shape input)
-		(at 44.45 40.64 0)
+		(at 35.56 40.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -388,51 +284,7 @@
 		)
 		(uuid "024e0f3b-a9c3-4142-9730-dbfb26beba7c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.1718 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_6"
-		(shape input)
-		(at 44.45 50.8 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "096141c0-f788-4ef1-88a6-eacf6a2c47ef")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.1718 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_1"
-		(shape input)
-		(at 78.74 38.1 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0a535a46-ce89-4fb2-aed7-dafcb4ce1763")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.4618 38.1 0)
+			(at 48.2818 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -444,7 +296,7 @@
 	)
 	(global_label "CAN_pin_2"
 		(shape input)
-		(at 46.99 83.82 0)
+		(at 36.83 80.01 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -452,53 +304,9 @@
 			)
 			(justify left)
 		)
-		(uuid "13a45a14-9872-4bb8-ab1b-033ffb4e14db")
+		(uuid "0ee2f654-e414-4948-ba07-bd485e618536")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.7118 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_1"
-		(shape input)
-		(at 78.74 59.69 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "20632c49-c2fa-4725-b072-d4845bf2c772")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.4618 59.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_4"
-		(shape input)
-		(at 78.74 67.31 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "23f535f6-cbe2-4e77-9db7-a468ad3c4f74")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.4618 67.31 0)
+			(at 49.5518 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -510,7 +318,7 @@
 	)
 	(global_label "CAN_pin_3"
 		(shape input)
-		(at 80.01 86.36 0)
+		(at 73.66 62.23 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -518,31 +326,9 @@
 			)
 			(justify left)
 		)
-		(uuid "27cafa3c-b7b2-4e17-9742-a56e98727d9f")
+		(uuid "182f7028-70dd-4c4d-8d72-fca9d5fc55c6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.7318 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_3"
-		(shape input)
-		(at 78.74 64.77 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2b6db447-317d-4d3e-9a91-8e4e3db3fe18")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.4618 64.77 0)
+			(at 86.3818 62.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -554,7 +340,7 @@
 	)
 	(global_label "CAN_pin_2"
 		(shape input)
-		(at 78.74 62.23 0)
+		(at 76.2 80.01 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -562,119 +348,9 @@
 			)
 			(justify left)
 		)
-		(uuid "324b87f7-896b-4281-b1dd-bf7a97fa9c61")
+		(uuid "2504ef1c-0974-49e6-9fd6-4aa0328a7c78")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.4618 62.23 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_3"
-		(shape input)
-		(at 78.74 43.18 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "34eb9319-3789-4856-a100-aca70deb76b0")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.4618 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_3"
-		(shape input)
-		(at 45.72 64.77 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "49c18a4f-3215-4694-8708-87db86d0427d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.4418 64.77 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_5"
-		(shape input)
-		(at 45.72 69.85 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5093df9a-31d3-4bb9-a47c-c4c7cb67cd09")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.4418 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_5"
-		(shape input)
-		(at 78.74 69.85 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5d224a97-59d0-4704-8a51-3dbb840a1d3c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.4618 69.85 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_2"
-		(shape input)
-		(at 45.72 62.23 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "6d233ea5-1bcb-4073-bb57-b9e5b8e38425")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.4418 62.23 0)
+			(at 88.9218 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -686,7 +362,7 @@
 	)
 	(global_label "CAN_pin_1"
 		(shape input)
-		(at 46.99 81.28 0)
+		(at 73.66 57.15 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -694,9 +370,119 @@
 			)
 			(justify left)
 		)
-		(uuid "712ca67a-4529-4e3b-a5ab-a392bded8e82")
+		(uuid "297a45a0-3841-4a1a-91ba-e3be5ca98a87")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.7118 81.28 0)
+			(at 86.3818 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CAN_pin_1"
+		(shape input)
+		(at 76.2 77.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "33ba1eff-a2fa-497d-b0c3-edf38bd338f4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 88.9218 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CAN_pin_2"
+		(shape input)
+		(at 72.39 41.91 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "424aa9f4-5fd6-496b-8d7b-8043ed6884ed")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 85.1118 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CAN_pin_3"
+		(shape input)
+		(at 36.83 82.55 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4accf3bf-81c1-4492-817d-7eb3299c4e64")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 49.5518 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CAN_pin_3"
+		(shape input)
+		(at 35.56 60.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4b6ea051-9f37-4782-bc9d-593f6dba8bc2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 48.2818 60.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CAN_pin_1"
+		(shape input)
+		(at 35.56 55.88 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "55669290-8f44-4f85-826d-7c0e9a762fb0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 48.2818 55.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -708,7 +494,7 @@
 	)
 	(global_label "CAN_pin_4"
 		(shape input)
-		(at 45.72 67.31 0)
+		(at 36.83 85.09 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -716,9 +502,31 @@
 			)
 			(justify left)
 		)
-		(uuid "7afd4b2d-641b-45f6-92d0-b0b2d29e23de")
+		(uuid "64c44e4b-3c6d-47af-9a6c-a0f84ec8c534")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.4418 67.31 0)
+			(at 49.5518 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CAN_pin_2"
+		(shape input)
+		(at 73.66 59.69 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "66d09310-a3fa-452d-a71d-a227ca6e5f0f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 86.3818 59.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -730,7 +538,73 @@
 	)
 	(global_label "CAN_pin_4"
 		(shape input)
-		(at 44.45 45.72 0)
+		(at 73.66 64.77 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "68086ac4-de39-47f2-a1a3-2d8f0a863dff")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 86.3818 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CAN_pin_1"
+		(shape input)
+		(at 72.39 39.37 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "68f0f308-16a1-45f0-b750-898f0242f290")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 85.1118 39.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CAN_pin_4"
+		(shape input)
+		(at 76.2 85.09 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "74a78247-aab1-43bb-918e-48eb9dbbe4c2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 88.9218 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CAN_pin_4"
+		(shape input)
+		(at 35.56 45.72 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -740,29 +614,7 @@
 		)
 		(uuid "81e48f42-027b-426c-96a5-a45811deaf33")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.1718 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_2"
-		(shape input)
-		(at 78.74 40.64 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "8a8fcdcd-b4e0-48d9-b473-1bad9d03e644")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.4618 40.64 0)
+			(at 48.2818 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -774,7 +626,29 @@
 	)
 	(global_label "CAN_pin_1"
 		(shape input)
-		(at 44.45 38.1 0)
+		(at 36.83 77.47 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "901a1d3c-cb26-4416-b1d0-dfb658a5eb74")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 49.5518 77.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CAN_pin_1"
+		(shape input)
+		(at 35.56 38.1 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -784,7 +658,7 @@
 		)
 		(uuid "9ac65d64-8a92-4af0-83fa-4558028427d8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.1718 38.1 0)
+			(at 48.2818 38.1 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -794,9 +668,9 @@
 			)
 		)
 	)
-	(global_label "CAN_pin_6"
+	(global_label "CAN_pin_3"
 		(shape input)
-		(at 46.99 93.98 0)
+		(at 72.39 44.45 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -804,207 +678,9 @@
 			)
 			(justify left)
 		)
-		(uuid "9d95d94f-a925-4d5d-8580-cc50701f9cd7")
+		(uuid "a4234944-c6a4-4336-8c91-3c559dafc373")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.7118 93.98 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_4"
-		(shape input)
-		(at 78.74 45.72 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a2be4834-c87c-4692-a8c5-a0b5bf281368")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.4618 45.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_5"
-		(shape input)
-		(at 46.99 91.44 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a5e09ed3-93ba-4fbc-81f1-1562e59efc15")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.7118 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_5"
-		(shape input)
-		(at 44.45 48.26 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "ac736e66-f191-4673-a3b3-f81dd34148bc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.1718 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_6"
-		(shape input)
-		(at 45.72 72.39 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bb2100e5-af6e-4664-90ce-8c5d55c8988e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.4418 72.39 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_1"
-		(shape input)
-		(at 80.01 81.28 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bb282e10-125e-4713-89eb-36e3cea86b77")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.7318 81.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_5"
-		(shape input)
-		(at 78.74 48.26 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d420facf-770c-4354-9ea7-03b887aef54d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.4618 48.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_6"
-		(shape input)
-		(at 78.74 50.8 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "dcd03eba-0368-4118-9aff-cd2a8b0068bf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.4618 50.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_5"
-		(shape input)
-		(at 80.01 91.44 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e405f403-08ea-4d51-a77c-78c0e118f495")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.7318 91.44 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_6"
-		(shape input)
-		(at 80.01 93.98 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "e657ecc9-ca61-4e01-bcd6-68947b14a23b")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.7318 93.98 0)
+			(at 85.1118 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1016,7 +692,7 @@
 	)
 	(global_label "CAN_pin_2"
 		(shape input)
-		(at 80.01 83.82 0)
+		(at 35.56 58.42 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1024,53 +700,9 @@
 			)
 			(justify left)
 		)
-		(uuid "ebc6a9e8-09b7-4075-82d4-78d4f21d325f")
+		(uuid "c8c1a633-79b8-4af7-b592-556b293b17da")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.7318 83.82 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_3"
-		(shape input)
-		(at 44.45 43.18 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f041ec29-3d04-4a49-a885-3306fb517a1e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.1718 43.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "CAN_pin_6"
-		(shape input)
-		(at 78.74 72.39 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "f4d3984a-aaa2-4981-bcf7-d9fb0dc54fbc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 91.4618 72.39 0)
+			(at 48.2818 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1082,7 +714,7 @@
 	)
 	(global_label "CAN_pin_4"
 		(shape input)
-		(at 46.99 88.9 0)
+		(at 35.56 63.5 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1090,9 +722,31 @@
 			)
 			(justify left)
 		)
-		(uuid "f54ddfa8-971b-4633-9364-fa4e28f21068")
+		(uuid "c9c0433c-4bfb-4d1c-8403-1423aa010afd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.7118 88.9 0)
+			(at 48.2818 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "CAN_pin_4"
+		(shape input)
+		(at 72.39 46.99 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e291dccc-b97d-489a-b153-29d2cb9d34aa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 85.1118 46.99 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1104,7 +758,7 @@
 	)
 	(global_label "CAN_pin_3"
 		(shape input)
-		(at 46.99 86.36 0)
+		(at 35.56 43.18 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1112,9 +766,9 @@
 			)
 			(justify left)
 		)
-		(uuid "f5ea565f-ea73-48a6-9148-091033f340c6")
+		(uuid "f041ec29-3d04-4a49-a885-3306fb517a1e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.7118 86.36 0)
+			(at 48.2818 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1124,9 +778,9 @@
 			)
 		)
 	)
-	(global_label "CAN_pin_1"
+	(global_label "CAN_pin_3"
 		(shape input)
-		(at 45.72 59.69 0)
+		(at 76.2 82.55 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -1134,9 +788,9 @@
 			)
 			(justify left)
 		)
-		(uuid "fd7a3819-37aa-4e88-a523-6bc443f1e3cd")
+		(uuid "f996def3-2639-4c44-a3d1-358b25e165ae")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 58.4418 59.69 0)
+			(at 88.9218 82.55 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1147,33 +801,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x06_Pin")
-		(at 39.37 43.18 0)
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 30.48 40.64 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2986976f-32ac-43bd-af88-84d725e882b3")
+		(uuid "0c92190c-17a7-4157-bc58-fe8c7684e44b")
 		(property "Reference" "J1"
-			(at 40.005 33.02 0)
+			(at 31.115 33.02 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "CAN_1"
-			(at 40.005 35.56 0)
+		(property "Value" "Conn_01x04_Pin"
+			(at 31.115 35.56 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical"
-			(at 39.37 43.18 0)
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+			(at 30.48 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1182,7 +836,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 39.37 43.18 0)
+			(at 30.48 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1190,32 +844,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated"
-			(at 39.37 43.18 0)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 30.48 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
-		)
-		(pin "2"
-			(uuid "7f8fcd48-a90d-4ac8-b250-74b550939fef")
-		)
-		(pin "1"
-			(uuid "269ac3bf-416f-4782-8982-766c605e7492")
 		)
 		(pin "4"
-			(uuid "6c4eb5c3-562c-4e50-9d8f-a00cc6ee6f7e")
+			(uuid "03e3f423-9f21-4b8f-93f2-07b51a07caa5")
 		)
 		(pin "3"
-			(uuid "b8139e10-84d7-440e-a137-951a92f23f80")
+			(uuid "8df2b43f-eddf-4fe2-9204-6a8ea2b22b08")
 		)
-		(pin "5"
-			(uuid "4f4d2cda-c9e8-4d33-b447-9654f732f931")
+		(pin "1"
+			(uuid "b006ef56-a188-48bd-9a42-7a249d998ccf")
 		)
-		(pin "6"
-			(uuid "7f048a2e-1292-4fe5-a986-d706305d918b")
+		(pin "2"
+			(uuid "31641e7b-2892-44f4-b4ca-ca381cd1d1f6")
 		)
 		(instances
 			(project "HUBsubstrate"
@@ -1227,113 +875,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x06_Pin")
-		(at 41.91 86.36 0)
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 67.31 41.91 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "3fa5a348-a34b-47f5-be0d-b7fbcb844751")
-		(property "Reference" "J3"
-			(at 42.545 76.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CAN_3"
-			(at 42.545 78.74 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical"
-			(at 41.91 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 41.91 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x06, script generated"
-			(at 41.91 86.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "2dd95079-acfc-489a-93b4-6e9995717891")
-		)
-		(pin "1"
-			(uuid "44e665b4-ae3e-4bfe-a88b-d179bac7d57f")
-		)
-		(pin "4"
-			(uuid "697f497b-8b91-49ec-9b9a-e81fc1b969f8")
-		)
-		(pin "3"
-			(uuid "e3bd3fd9-f5e3-4956-b2a3-cee4248a9d1b")
-		)
-		(pin "5"
-			(uuid "fde34bc6-b908-4f51-b5eb-c59622d4ef10")
-		)
-		(pin "6"
-			(uuid "66643a50-427f-4bd3-ac8e-836d0c1f9f84")
-		)
-		(instances
-			(project "HUBsubstrate"
-				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x06_Pin")
-		(at 73.66 43.18 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8f00bb49-cd2e-4e93-ae95-2bee2fa92384")
+		(uuid "4b6a806f-554b-4efd-8661-e296b2adbb48")
 		(property "Reference" "J4"
-			(at 74.295 33.02 0)
+			(at 67.945 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "CAN_4"
-			(at 74.295 35.56 0)
+		(property "Value" "Conn_01x04_Pin"
+			(at 67.945 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical"
-			(at 73.66 43.18 0)
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+			(at 67.31 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1342,7 +910,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 73.66 43.18 0)
+			(at 67.31 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1350,32 +918,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated"
-			(at 73.66 43.18 0)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 67.31 41.91 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
-		)
-		(pin "2"
-			(uuid "7fd37549-3184-45e9-83b4-e5703fc6e770")
-		)
-		(pin "1"
-			(uuid "cf351e2d-ce0e-414c-819d-c50b93aff8f6")
 		)
 		(pin "4"
-			(uuid "8273efcb-4a19-452e-bc10-8091245b14f8")
+			(uuid "87b2c9a1-1849-4d6a-bbaa-3a0a6a7ee36d")
 		)
 		(pin "3"
-			(uuid "a9ca709e-d2c7-4435-a6d3-8d24ee93a08f")
+			(uuid "841f8a11-e5b0-4fcd-b8b2-467875a20719")
 		)
-		(pin "5"
-			(uuid "70657042-6b80-4a0f-ab40-9f156b739a9b")
+		(pin "1"
+			(uuid "76839d7c-b12f-4a9e-a69f-c499a6553a6b")
 		)
-		(pin "6"
-			(uuid "d35b8be3-9471-4372-9752-372fe4dbcf6e")
+		(pin "2"
+			(uuid "5bae6fc7-6078-4931-b92b-6d7a5552ba09")
 		)
 		(instances
 			(project "HUBsubstrate"
@@ -1387,33 +949,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x06_Pin")
-		(at 73.66 64.77 0)
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 31.75 80.01 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "a23eb47b-b5e6-411a-a213-e77bbd6a6a67")
-		(property "Reference" "J5"
-			(at 74.295 54.61 0)
+		(uuid "56c54833-d6a7-4fc5-8f2d-880425aa22f4")
+		(property "Reference" "J3"
+			(at 32.385 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "CAN_5"
-			(at 74.295 57.15 0)
+		(property "Value" "Conn_01x04_Pin"
+			(at 32.385 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical"
-			(at 73.66 64.77 0)
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+			(at 31.75 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1422,7 +984,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 73.66 64.77 0)
+			(at 31.75 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1430,70 +992,64 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated"
-			(at 73.66 64.77 0)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 31.75 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
-		)
-		(pin "2"
-			(uuid "ac085a31-e310-43f6-8ff6-b069c6a39fbc")
-		)
-		(pin "1"
-			(uuid "db1d2708-b05b-4e86-b09b-2d6ded84eed9")
 		)
 		(pin "4"
-			(uuid "ae5ea208-a2ce-4863-9c4c-5f09f90ebf10")
+			(uuid "db33a0c4-0c26-47cb-b2fe-7ab87bf27cfb")
 		)
 		(pin "3"
-			(uuid "e21c8ad7-f089-4fa8-8e0a-1d5bf35a40e0")
+			(uuid "c8bc461e-1c66-405c-960b-6e00a0f136e9")
 		)
-		(pin "5"
-			(uuid "2ab82ef0-c8b0-418d-988a-f5d00a8be2ba")
+		(pin "1"
+			(uuid "9b83e78e-2805-4db8-8a09-a3ceba14646e")
 		)
-		(pin "6"
-			(uuid "f699f258-f792-4623-ae49-c592394deb0d")
+		(pin "2"
+			(uuid "12a2b09e-adc0-4d5a-b215-dcfebbcf2cf7")
 		)
 		(instances
 			(project "HUBsubstrate"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
-					(reference "J5")
+					(reference "J3")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x06_Pin")
-		(at 74.93 86.36 0)
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 71.12 80.01 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d7eac678-1f37-4f3a-b48c-a853b42b2f27")
+		(uuid "812cb1a0-e00e-4f79-8318-e4fdb7cd9c82")
 		(property "Reference" "J6"
-			(at 75.565 76.2 0)
+			(at 71.755 72.39 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "CAN_6"
-			(at 75.565 78.74 0)
+		(property "Value" "Conn_01x04_Pin"
+			(at 71.755 74.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical"
-			(at 74.93 86.36 0)
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+			(at 71.12 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1502,7 +1058,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 74.93 86.36 0)
+			(at 71.12 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1510,32 +1066,26 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated"
-			(at 74.93 86.36 0)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 71.12 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
-		)
-		(pin "2"
-			(uuid "f4125f8e-a30f-4121-a673-490607b0a909")
-		)
-		(pin "1"
-			(uuid "c1dd3b6a-f111-4757-a954-d6987c824315")
 		)
 		(pin "4"
-			(uuid "53d9bb08-fb92-43ea-a204-384de94b5c2d")
+			(uuid "d9c683e4-c4cb-4dfd-b12b-885dadcdbb38")
 		)
 		(pin "3"
-			(uuid "3abace85-995b-4e32-9d92-7cdefa0b0da8")
+			(uuid "9d6a91d1-4240-40e5-bbad-38ec5be810b7")
 		)
-		(pin "5"
-			(uuid "817490d6-64bf-4ba3-9f13-de68f2232924")
+		(pin "1"
+			(uuid "735a9c76-202d-4142-8da9-5ffbd547af4a")
 		)
-		(pin "6"
-			(uuid "30f83420-14ae-4418-b6d2-0f30db4087f2")
+		(pin "2"
+			(uuid "fa1b14b5-3dd4-4a58-a3aa-3f81d8cd3692")
 		)
 		(instances
 			(project "HUBsubstrate"
@@ -1547,33 +1097,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x06_Pin")
-		(at 40.64 64.77 0)
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 30.48 58.42 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "dd90a31f-4461-4b9c-ac7c-7acc89acd0b5")
+		(uuid "d63c5887-6bf5-4b81-bfe3-1ccf32fe329d")
 		(property "Reference" "J2"
-			(at 41.275 54.61 0)
+			(at 31.115 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "CAN_2"
-			(at 41.275 57.15 0)
+		(property "Value" "Conn_01x04_Pin"
+			(at 31.115 53.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical"
-			(at 40.64 64.77 0)
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+			(at 30.48 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1582,7 +1132,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 40.64 64.77 0)
+			(at 30.48 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1590,37 +1140,105 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x06, script generated"
-			(at 40.64 64.77 0)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 30.48 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(hide yes)
 			)
-		)
-		(pin "2"
-			(uuid "eab79262-b337-47e4-8bae-d36b4094b7fd")
-		)
-		(pin "1"
-			(uuid "fff5494e-b668-4f36-be5e-411c26515129")
 		)
 		(pin "4"
-			(uuid "21519df9-e3cf-445d-85ee-98e82b41458a")
+			(uuid "97e0c1d8-bcc0-435d-8236-22cf5b55d9c4")
 		)
 		(pin "3"
-			(uuid "c4c97262-a4d8-4c6c-a368-e453313d546e")
+			(uuid "db65eace-4baa-4c0e-9557-f821dc09f178")
 		)
-		(pin "5"
-			(uuid "e2eadcb1-0b89-4795-8ce5-d2ecde247e2c")
+		(pin "1"
+			(uuid "2f4ee792-b272-4456-99aa-d7fd95e17d4b")
 		)
-		(pin "6"
-			(uuid "30b1d018-9783-4daf-b429-463a8044868c")
+		(pin "2"
+			(uuid "b7736053-c966-4488-95be-892bdd324d5e")
 		)
 		(instances
 			(project "HUBsubstrate"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x04_Pin")
+		(at 68.58 59.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ed151a88-5eea-4fb0-87f8-60a26f30ec97")
+		(property "Reference" "J5"
+			(at 69.215 52.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04_Pin"
+			(at 69.215 54.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
+			(at 68.58 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 68.58 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated"
+			(at 68.58 59.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "4"
+			(uuid "9c5b7f9c-0283-46c0-bbe3-5ad2c1e5331f")
+		)
+		(pin "3"
+			(uuid "827a4de5-a330-42be-9901-1b4d69913dbc")
+		)
+		(pin "1"
+			(uuid "9a2111c5-2fe3-4f1b-8b25-574d27f5b4a3")
+		)
+		(pin "2"
+			(uuid "3164a480-83c9-4fad-b86b-95a54a6814ec")
+		)
+		(instances
+			(project "HUBsubstrate"
+				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
+					(reference "J5")
 					(unit 1)
 				)
 			)
