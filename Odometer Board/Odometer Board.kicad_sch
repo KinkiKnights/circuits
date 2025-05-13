@@ -7881,7 +7881,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
 			(at 39.37 250.19 0)
 			(effects
 				(font
