@@ -3632,16 +3632,44 @@
 		(uuid "f4a37743-4195-43bd-9e53-ed50c4163aea")
 	)
 	(no_connect
-		(at 68.58 254)
-		(uuid "90465791-353d-4e17-97b4-24b0ea32409e")
+		(at 91.44 77.47)
+		(uuid "00dea7c9-943c-4dee-8df7-efa4f2eaa8aa")
+	)
+	(no_connect
+		(at 91.44 74.93)
+		(uuid "07bf729f-75b3-4acf-804a-1f1b7d02b7ca")
+	)
+	(no_connect
+		(at 63.5 92.71)
+		(uuid "5ec6d3cc-af58-49ee-81cb-1ca3002cb434")
+	)
+	(no_connect
+		(at 63.5 90.17)
+		(uuid "8ff91649-59d6-49c4-8687-864b3e8513cd")
+	)
+	(no_connect
+		(at 91.44 102.87)
+		(uuid "9cb4808b-90ff-448e-8196-163d7cfdeba5")
 	)
 	(no_connect
 		(at 63.5 85.09)
 		(uuid "a5e7ee1f-4e0b-43a0-9e84-43e13302ba28")
 	)
 	(no_connect
+		(at 63.5 87.63)
+		(uuid "ac5b3d10-0d4e-4ecb-bb88-32a2735dd2a1")
+	)
+	(no_connect
+		(at 63.5 97.79)
+		(uuid "ad706f52-e1e7-4a07-bd08-30d55d1c51c1")
+	)
+	(no_connect
 		(at 63.5 82.55)
 		(uuid "b5e4e64e-19f2-4bfe-ad8c-aa5f8b4623cd")
+	)
+	(no_connect
+		(at 63.5 95.25)
+		(uuid "e671f895-943b-4a48-9a3a-f837edaaf190")
 	)
 	(no_connect
 		(at 81.28 254)
@@ -5383,6 +5411,28 @@
 			)
 		)
 	)
+	(global_label "PA1"
+		(shape input)
+		(at 68.58 254 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ff8303ac-2e05-4b32-8035-7d3da6da6e2b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 62.0267 254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+	)
 	(symbol
 		(lib_name "GND_7")
 		(lib_id "power:GND")
@@ -5454,7 +5504,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR05")
 					(unit 1)
@@ -5553,7 +5603,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C4")
 					(unit 1)
@@ -5634,7 +5684,7 @@
 			(uuid "de3ffc32-292a-4edb-921d-a258ade8a829")
 		)
 		(instances
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "J6")
 					(unit 1)
@@ -5701,7 +5751,7 @@
 			(uuid "63e36d57-ad31-4b64-aee0-6e902aa61f48")
 		)
 		(instances
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "R3")
 					(unit 1)
@@ -5785,7 +5835,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "U1")
 					(unit 1)
@@ -5885,7 +5935,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C9")
 					(unit 1)
@@ -5970,7 +6020,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "D3")
 					(unit 1)
@@ -6131,7 +6181,7 @@
 			(uuid "fb65405f-d621-48d4-9d5d-26ea623d9ace")
 		)
 		(instances
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "U2")
 					(unit 1)
@@ -6210,7 +6260,7 @@
 			(uuid "850c541c-b62d-47a7-8f52-7c19db3309dc")
 		)
 		(instances
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "J3")
 					(unit 1)
@@ -6283,7 +6333,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "D1")
 					(unit 1)
@@ -6363,7 +6413,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR04")
 					(unit 1)
@@ -6448,7 +6498,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "D4")
 					(unit 1)
@@ -6526,7 +6576,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "U3")
 					(unit 1)
@@ -6612,7 +6662,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR03")
 					(unit 1)
@@ -6697,7 +6747,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "D2")
 					(unit 1)
@@ -6776,7 +6826,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR016")
 					(unit 1)
@@ -6866,7 +6916,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR011")
 					(unit 1)
@@ -6957,7 +7007,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR020")
 					(unit 1)
@@ -7057,7 +7107,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C2")
 					(unit 1)
@@ -7136,7 +7186,7 @@
 			(uuid "8e88eae6-04a8-41fa-9c9b-d557a88626c3")
 		)
 		(instances
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "R2")
 					(unit 1)
@@ -7203,7 +7253,7 @@
 			(uuid "627d6451-6303-424e-9984-9adc742030a2")
 		)
 		(instances
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "R7")
 					(unit 1)
@@ -7283,7 +7333,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR013")
 					(unit 1)
@@ -7375,7 +7425,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR014")
 					(unit 1)
@@ -7453,7 +7503,7 @@
 			(uuid "12d397d8-4ae9-429d-bc6b-b6db34ce0c6b")
 		)
 		(instances
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#FLG01")
 					(unit 1)
@@ -7538,7 +7588,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C1")
 					(unit 1)
@@ -7623,7 +7673,7 @@
 			(uuid "fd897e2e-cacb-4026-a1ac-aabeb0a55a35")
 		)
 		(instances
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "Y1")
 					(unit 1)
@@ -7789,7 +7839,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR015")
 					(unit 1)
@@ -7880,7 +7930,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR010")
 					(unit 1)
@@ -7972,7 +8022,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR01")
 					(unit 1)
@@ -8072,7 +8122,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C5")
 					(unit 1)
@@ -8163,7 +8213,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR021")
 					(unit 1)
@@ -8248,7 +8298,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "SW3")
 					(unit 1)
@@ -8321,7 +8371,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "SW2")
 					(unit 1)
@@ -8388,7 +8438,7 @@
 			(uuid "b760d843-0314-4c45-8c1f-40ae86ed772a")
 		)
 		(instances
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "R4")
 					(unit 1)
@@ -8454,7 +8504,7 @@
 			(uuid "fcb8e39c-298e-4b9a-af6c-140d019ebd94")
 		)
 		(instances
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#FLG02")
 					(unit 1)
@@ -8533,7 +8583,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR018")
 					(unit 1)
@@ -8616,7 +8666,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR09")
 					(unit 1)
@@ -8757,7 +8807,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "SW1")
 					(unit 1)
@@ -8846,7 +8896,7 @@
 			(uuid "83f900f1-8f01-487a-b06d-04af9ec70b62")
 		)
 		(instances
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "U4")
 					(unit 1)
@@ -8924,7 +8974,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR019")
 					(unit 1)
@@ -9025,7 +9075,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C7")
 					(unit 1)
@@ -9122,7 +9172,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "J1")
 					(unit 1)
@@ -9214,7 +9264,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR06")
 					(unit 1)
@@ -9373,7 +9423,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR07")
 					(unit 1)
@@ -9472,7 +9522,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C8")
 					(unit 1)
@@ -9569,7 +9619,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "J2")
 					(unit 1)
@@ -9652,7 +9702,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR08")
 					(unit 1)
@@ -9731,7 +9781,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR017")
 					(unit 1)
@@ -9822,7 +9872,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR023")
 					(unit 1)
@@ -9921,7 +9971,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C3")
 					(unit 1)
@@ -10020,7 +10070,7 @@
 					(unit 1)
 				)
 			)
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "C6")
 					(unit 1)
@@ -10099,7 +10149,7 @@
 			(uuid "fd5bd6dd-8824-48f7-bca5-b1cd29e36fa1")
 		)
 		(instances
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "#PWR025")
 					(unit 1)
@@ -10167,7 +10217,7 @@
 			(uuid "67957888-0736-4570-9d1d-5d2831558692")
 		)
 		(instances
-			(project "Odometer Board"
+			(project "CAN to ICS"
 				(path "/8c91ce13-8aed-469e-b0e0-96d21b2a9b21"
 					(reference "R1")
 					(unit 1)
