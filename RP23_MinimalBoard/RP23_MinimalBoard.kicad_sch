@@ -7441,6 +7441,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 264.16) (xy 199.39 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51221d16-46fd-4447-9ad5-2ba13437c488")
+	)
+	(wire
+		(pts
 			(xy 220.98 158.75) (xy 220.98 161.29)
 		)
 		(stroke
@@ -8731,16 +8741,6 @@
 	)
 	(wire
 		(pts
-			(xy 21.59 146.05) (xy 22.86 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e1cb1014-d1fa-4556-9e02-19e80424a3c9")
-	)
-	(wire
-		(pts
 			(xy 60.96 138.43) (xy 81.28 138.43)
 		)
 		(stroke
@@ -8988,16 +8988,6 @@
 			(type default)
 		)
 		(uuid "fce5e82e-e30e-4334-a0d7-4a7feedff8ee")
-	)
-	(wire
-		(pts
-			(xy 46.99 217.17) (xy 46.99 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fdf2f6b4-efda-45ef-9cbb-4643ae1a7696")
 	)
 	(wire
 		(pts
@@ -10927,7 +10917,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 46.99 218.44 0)
+		(at 46.99 217.17 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10935,7 +10925,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005edb5c1d")
 		(property "Reference" "#PWR06"
-			(at 46.99 224.79 0)
+			(at 46.99 223.52 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10944,7 +10934,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 50.8 219.71 0)
+			(at 50.8 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10952,7 +10942,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 46.99 218.44 0)
+			(at 46.99 217.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10961,7 +10951,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 46.99 218.44 0)
+			(at 46.99 217.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10970,7 +10960,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 46.99 218.44 0)
+			(at 46.99 217.17 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14217,8 +14207,8 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 21.59 146.05 270)
-		(mirror x)
+		(at 22.86 146.05 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14226,7 +14216,7 @@
 		(dnp no)
 		(uuid "7ae3837d-a2a5-42d5-abc4-4d25b391c9b6")
 		(property "Reference" "#PWR019"
-			(at 15.24 146.05 0)
+			(at 22.86 152.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14235,7 +14225,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 17.272 144.272 90)
+			(at 21.082 150.368 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14243,7 +14233,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 21.59 146.05 0)
+			(at 22.86 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14252,7 +14242,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 21.59 146.05 0)
+			(at 22.86 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14261,7 +14251,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 21.59 146.05 0)
+			(at 22.86 146.05 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16560,7 +16550,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 58.42 195.58 270)
+		(at 58.42 195.58 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16568,7 +16558,7 @@
 		(dnp no)
 		(uuid "f20187ba-bb64-46c4-87d8-045556e9b148")
 		(property "Reference" "#PWR015"
-			(at 52.07 195.58 0)
+			(at 58.42 201.93 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16577,7 +16567,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 57.15 191.77 0)
+			(at 54.61 196.85 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16625,7 +16615,7 @@
 	(symbol
 		(lib_name "GND_7")
 		(lib_id "power:GND")
-		(at 199.39 264.16 270)
+		(at 185.42 264.16 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16633,7 +16623,7 @@
 		(dnp no)
 		(uuid "f2bcb9a7-deed-4a93-91e5-4aa5b3e69173")
 		(property "Reference" "#PWR035"
-			(at 193.04 264.16 0)
+			(at 185.42 270.51 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16642,7 +16632,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 195.834 262.128 90)
+			(at 183.388 267.716 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16650,7 +16640,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 199.39 264.16 0)
+			(at 185.42 264.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16659,7 +16649,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 199.39 264.16 0)
+			(at 185.42 264.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16668,7 +16658,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 199.39 264.16 0)
+			(at 185.42 264.16 0)
 			(effects
 				(font
 					(size 1.27 1.27)
