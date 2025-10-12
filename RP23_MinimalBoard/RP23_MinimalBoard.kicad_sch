@@ -9467,22 +9467,22 @@
 	)
 	(global_label "LED1"
 		(shape input)
-		(at 248.92 180.34 0)
+		(at 237.49 181.61 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "436f6736-1f1a-435b-98a7-7beb88839d6b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.4824 180.34 0)
+			(at 230.5024 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -9533,22 +9533,22 @@
 	)
 	(global_label "LED2"
 		(shape input)
-		(at 248.92 182.88 0)
+		(at 237.49 186.69 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "4d7995b2-dc2b-4a2e-a4f6-538c82abf09b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.4824 182.88 0)
+			(at 230.5024 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -10281,22 +10281,22 @@
 	)
 	(global_label "LED3"
 		(shape input)
-		(at 248.92 185.42 0)
+		(at 237.49 191.77 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "ee8ec679-2765-4852-91dd-f6316a7256d7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.4824 185.42 0)
+			(at 230.5024 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 				(hide yes)
 			)
 		)
@@ -12071,7 +12071,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 245.11 180.34 90)
+		(at 241.3 181.61 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12079,7 +12079,7 @@
 		(dnp no)
 		(uuid "1b049707-5585-441e-bd6f-167bdc508960")
 		(property "Reference" "R6"
-			(at 242.57 195.58 90)
+			(at 242.062 194.056 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12087,7 +12087,7 @@
 			)
 		)
 		(property "Value" "120"
-			(at 246.38 195.58 90)
+			(at 237.49 194.056 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12095,7 +12095,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 245.11 182.118 90)
+			(at 241.3 179.832 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12104,7 +12104,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 245.11 180.34 0)
+			(at 241.3 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12113,7 +12113,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 245.11 180.34 0)
+			(at 241.3 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12272,7 +12272,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 237.49 185.42 0)
+		(at 248.92 191.77 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12280,7 +12280,7 @@
 		(dnp no)
 		(uuid "2564da47-09bb-48f3-92ea-192b57ade144")
 		(property "Reference" "D3"
-			(at 229.87 193.04 0)
+			(at 255.016 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12288,7 +12288,7 @@
 			)
 		)
 		(property "Value" "FREE_LED"
-			(at 236.22 193.04 0)
+			(at 248.412 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12296,7 +12296,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 237.49 185.42 0)
+			(at 248.92 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12305,7 +12305,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 237.49 185.42 0)
+			(at 248.92 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12314,7 +12314,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 237.49 185.42 0)
+			(at 248.92 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12619,7 +12619,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 237.49 180.34 0)
+		(at 248.92 181.61 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12627,7 +12627,7 @@
 		(dnp no)
 		(uuid "2be29ca7-5567-4f41-a7b6-799089582ae6")
 		(property "Reference" "D1"
-			(at 229.87 195.58 0)
+			(at 254 194.056 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12635,7 +12635,7 @@
 			)
 		)
 		(property "Value" "IO1_LED"
-			(at 236.22 195.58 0)
+			(at 247.65 194.056 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12643,7 +12643,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 237.49 180.34 0)
+			(at 248.92 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12652,7 +12652,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 237.49 180.34 0)
+			(at 248.92 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12661,7 +12661,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 237.49 180.34 0)
+			(at 248.92 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13035,7 +13035,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 237.49 182.88 0)
+		(at 248.92 186.69 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13043,7 +13043,7 @@
 		(dnp no)
 		(uuid "3d9fe655-17f8-4cbb-90de-6e5649af4b03")
 		(property "Reference" "D2"
-			(at 229.87 190.5 0)
+			(at 254.762 196.088 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13051,7 +13051,7 @@
 			)
 		)
 		(property "Value" "TEST_LED"
-			(at 236.22 190.5 0)
+			(at 248.412 196.088 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13059,7 +13059,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder"
-			(at 237.49 182.88 0)
+			(at 248.92 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13068,7 +13068,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 237.49 182.88 0)
+			(at 248.92 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13077,7 +13077,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 237.49 182.88 0)
+			(at 248.92 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14005,7 +14005,7 @@
 	(symbol
 		(lib_name "GND_7")
 		(lib_id "power:GND")
-		(at 233.68 180.34 270)
+		(at 252.73 181.61 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14014,7 +14014,7 @@
 		(fields_autoplaced yes)
 		(uuid "62a54689-4346-40bc-8651-f9a73ceb341f")
 		(property "Reference" "#PWR01"
-			(at 227.33 180.34 0)
+			(at 259.08 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14023,7 +14023,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 229.87 180.34 90)
+			(at 256.54 181.61 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14032,7 +14032,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 180.34 0)
+			(at 252.73 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14041,7 +14041,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 180.34 0)
+			(at 252.73 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14050,7 +14050,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 233.68 180.34 0)
+			(at 252.73 181.61 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14338,7 +14338,7 @@
 	(symbol
 		(lib_name "GND_7")
 		(lib_id "power:GND")
-		(at 233.68 182.88 270)
+		(at 252.73 186.69 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14347,7 +14347,7 @@
 		(fields_autoplaced yes)
 		(uuid "7dc05562-8ef8-4452-9a66-890f223f9283")
 		(property "Reference" "#PWR03"
-			(at 227.33 182.88 0)
+			(at 259.08 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14356,7 +14356,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 229.87 182.88 90)
+			(at 256.54 186.69 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14365,7 +14365,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 182.88 0)
+			(at 252.73 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14374,7 +14374,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 182.88 0)
+			(at 252.73 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14383,7 +14383,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 233.68 182.88 0)
+			(at 252.73 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14671,7 +14671,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 245.11 185.42 90)
+		(at 241.3 191.77 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14679,7 +14679,7 @@
 		(dnp no)
 		(uuid "94b35a3d-7f16-4c5b-a9f3-69853330c4d8")
 		(property "Reference" "R8"
-			(at 243.84 193.04 90)
+			(at 242.062 197.866 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14687,7 +14687,7 @@
 			)
 		)
 		(property "Value" "120"
-			(at 247.65 193.04 90)
+			(at 237.49 197.866 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14695,7 +14695,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 245.11 187.198 90)
+			(at 241.3 189.992 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14704,7 +14704,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 245.11 185.42 0)
+			(at 241.3 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14713,7 +14713,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 245.11 185.42 0)
+			(at 241.3 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15287,7 +15287,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 245.11 182.88 90)
+		(at 241.3 186.69 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15295,7 +15295,7 @@
 		(dnp no)
 		(uuid "b307df48-da26-48e2-8b17-69f511d4f905")
 		(property "Reference" "R7"
-			(at 243.84 190.5 90)
+			(at 242.062 196.088 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15303,7 +15303,7 @@
 			)
 		)
 		(property "Value" "120"
-			(at 247.65 190.5 90)
+			(at 237.49 196.088 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15311,7 +15311,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 245.11 184.658 90)
+			(at 241.3 184.912 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15320,7 +15320,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 245.11 182.88 0)
+			(at 241.3 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15329,7 +15329,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 245.11 182.88 0)
+			(at 241.3 186.69 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16750,7 +16750,7 @@
 	(symbol
 		(lib_name "GND_7")
 		(lib_id "power:GND")
-		(at 233.68 185.42 270)
+		(at 252.73 191.77 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16759,7 +16759,7 @@
 		(fields_autoplaced yes)
 		(uuid "f60437d6-707b-4a14-8312-fac54574b2e7")
 		(property "Reference" "#PWR04"
-			(at 227.33 185.42 0)
+			(at 259.08 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16768,7 +16768,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 229.87 185.42 90)
+			(at 256.54 191.77 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16777,7 +16777,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 185.42 0)
+			(at 252.73 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16786,7 +16786,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 185.42 0)
+			(at 252.73 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16795,7 +16795,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 233.68 185.42 0)
+			(at 252.73 191.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
