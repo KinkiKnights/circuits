@@ -5221,6 +5221,12 @@
 		(uuid "34c9ab56-9e9f-4890-a1f2-f800621ee4fb")
 	)
 	(junction
+		(at 208.28 193.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3c5a6a22-b19e-43e2-85db-9622625158e1")
+	)
+	(junction
 		(at 140.97 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5315,6 +5321,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "83b56191-ec9f-43dc-b919-42c0010f4864")
+	)
+	(junction
+		(at 210.82 181.61)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84f270eb-d812-4a86-807e-a4e381438262")
 	)
 	(junction
 		(at 68.58 120.65)
@@ -5723,6 +5735,16 @@
 			(type default)
 		)
 		(uuid "2302fd9d-1283-4eea-b250-7867995ffa7d")
+	)
+	(wire
+		(pts
+			(xy 208.28 193.04) (xy 212.09 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24ea4348-f988-4f39-be15-9b77662e9b9d")
 	)
 	(polyline
 		(pts
@@ -6806,6 +6828,16 @@
 	)
 	(wire
 		(pts
+			(xy 208.28 193.04) (xy 208.28 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc613f8c-2b4b-4565-a8e9-5407222d6ec0")
+	)
+	(wire
+		(pts
 			(xy 90.17 90.17) (xy 90.17 91.44)
 		)
 		(stroke
@@ -6856,7 +6888,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 181.61) (xy 212.09 181.61)
+			(xy 207.01 181.61) (xy 210.82 181.61)
 		)
 		(stroke
 			(width 0)
@@ -6996,6 +7028,16 @@
 	)
 	(wire
 		(pts
+			(xy 210.82 181.61) (xy 212.09 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d33a6a3d-2037-45f8-9e2e-aeda9df93271")
+	)
+	(wire
+		(pts
 			(xy 19.05 58.42) (xy 19.05 57.15)
 		)
 		(stroke
@@ -7036,7 +7078,7 @@
 	)
 	(wire
 		(pts
-			(xy 207.01 193.04) (xy 212.09 193.04)
+			(xy 207.01 193.04) (xy 208.28 193.04)
 		)
 		(stroke
 			(width 0)
@@ -8034,6 +8076,28 @@
 	)
 	(global_label "3v3"
 		(shape input)
+		(at 215.9 196.85 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "89480da3-3e4e-45a8-882e-39abe2f766c2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 222.2718 196.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "3v3"
+		(shape input)
 		(at 256.54 205.74 0)
 		(fields_autoplaced yes)
 		(effects
@@ -8463,6 +8527,28 @@
 		(uuid "e14be47a-f7ff-4122-8bbf-248db58f7476")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 160.949 246.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "3v3"
+		(shape input)
+		(at 210.82 189.23 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e6805fb9-b01f-4d3b-9d16-82337c46898d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 217.1918 189.23 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11969,6 +12055,73 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 212.09 196.85 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6ced0c43-da2a-4226-b537-aa0ccda3b1e2")
+		(property "Reference" "R11"
+			(at 205.994 196.088 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 205.74 198.374 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 212.09 195.072 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 212.09 196.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 212.09 196.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ed2aa656-4134-4795-96dd-10447135760a")
+		)
+		(pin "2"
+			(uuid "7f0b9004-c2cd-438d-a68b-b0813076e034")
+		)
+		(instances
+			(project "RP23_MinimalTemplate"
+				(path "/94683f5c-9cd9-448e-be96-9792537b5cb8"
+					(reference "R11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 21.59 146.05 270)
 		(mirror x)
@@ -12495,6 +12648,73 @@
 			(project "RP2350_80QFN_minimal"
 				(path "/94683f5c-9cd9-448e-be96-9792537b5cb8"
 					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 210.82 185.42 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9a774d38-8c38-4c20-ad3a-9aa0a3140248")
+		(property "Reference" "R10"
+			(at 213.868 186.944 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 213.868 184.912 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 212.598 185.42 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 210.82 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 210.82 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c62d8413-4b0f-4b32-8e21-7f7efdb0bffe")
+		)
+		(pin "2"
+			(uuid "5c801035-910b-4922-8c5e-efbe8a4dc686")
+		)
+		(instances
+			(project "RP23_MinimalTemplate"
+				(path "/94683f5c-9cd9-448e-be96-9792537b5cb8"
+					(reference "R10")
 					(unit 1)
 				)
 			)
