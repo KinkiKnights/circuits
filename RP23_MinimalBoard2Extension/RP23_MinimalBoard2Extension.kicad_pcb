@@ -13658,7 +13658,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "KinkiKnights\nRP23 ExtensionBoard\nVer 0.0.0\nDesigned By Sanjo"
+	(gr_text "KinkiKnights\nRP23 DebugController\nVer 0.0.0\nDesigned By Sanjo"
 		(at 139.7 70.612 0)
 		(layer "F.SilkS")
 		(uuid "70b17ddf-661e-4118-bb4b-dffaf3a3a419")
