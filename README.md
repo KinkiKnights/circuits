@@ -1,20 +1,57 @@
 # KINKI KNIGHTS 基板リポジトリ
-KICADデータをまとめたリポジトリです。
-# 基板一覧
-## 通常基板
-- 非常停止基板(EPB)
-- 11VLEDテープ基板(LED)
-- ICSサーボ基板(ICS)
-- HV_PWM基板(PWM_HV)
-- 5V_PWM基板(PWM_5V)
-- ジャイロマウント(MNT_GYRO)
-## RaspberryPi HAT
-- 8チャンネルADC(HAT_ADC)
-- SPI通信版CAN・ジャイロ(HAT_CAN_GYRO)
-## 過去基板
-- MCP2515版CANハット(HAT_V1)
+- download_lib：外部シンボル・フットプリントライブラリ
+- EX_Board：マイコンを搭載しない変換基板
+- RP_Board：RP系マイコンの基板
+- ST_Board：ST系マイコンの基板
 
-# 更新履歴
-## 1/4
-- EPB・MNT_GYRO・HAT_ADC・HAT_CAN_GYRO完成
-- HAT_V1を過去基板に分類
+# 基板一覧
+## RP_Board
+### RP23_MinimalBoard
+RP2350の最小構成基板
+
+### RP23_Minimal_DebugController
+デバッグ用コントローラ基板 (最小構成基板を使用)
+
+機能
+- LED x 4個
+- ボタン x 12個
+- LCD(I2C)
+
+### RP23_MinimalBoard2Extension
+機能試験用基板 (最小構成基板を使用)
+
+機能
+- LED x 4個
+- ボタン x 3個
+- エンコーダポート (インバータ有) x 1
+- エンコーダポート (直接入力) x 1
+- ADCポート x 4
+- I2Cポート x 1
+- UARTポート x 1
+
+## ST_Board
+
+### BLD1
+マブチモーターのブラシレスドライバ
+
+### CoREINterFace
+CoRE2025用のUART、IOインターフェイス基板
+
+### HAT3
+RaspberryPi4用のCAN Hat基板
+
+### LED
+PWM式のLEDテープ駆動基板
+
+### MD_Mini3.1
+VNH7070AY式モータードライバ
+
+### MD_RS555
+FET式モータードライバ
+
+### Odometer Board
+自己位置推定基板(運用実績無し)
+
+### PWM_Ver3
+PWMサーボ駆動基板
+
