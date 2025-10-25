@@ -1,0 +1,10 @@
+(unit MM)
+
+(package "G8K27RDC12"
+    (type UNDEF)
+    (uver 2)
+    (mountForm default
+        (footprintRef "G8K27RDC12")
+        (spec "default")
+    )
+)

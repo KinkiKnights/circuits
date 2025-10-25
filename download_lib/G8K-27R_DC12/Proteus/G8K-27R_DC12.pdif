@@ -1,0 +1,228 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "G8K-27R_DC12"
+   (description "G8K Ultra Miniature Power PCB Relay DC 12 V, SPDT  2 (1 Form C  2), 75mA, 160, 900mW")
+   (family "RLY")
+   (package "G8K27RDC12")
+   (attribute "Datasheet Link" "https://components.omron.com/us-en/sites/components.omron.com.us/files/datasheet_pdf/J264-E1.pdf")
+   (attribute "Geometry.Height" "14.5mm")
+   (attribute "Manufacturer_Name" "OMRON Electronic Components LLC")
+   (attribute "Manufacturer_Part_Number" "G8K-27R DC12")
+   (attribute "Mouser Part Number" "653-G8K-27RDC12")
+   (attribute "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Omron-Electronics/G8K-27R-DC12?qs=Li%252BoUPsLEnuDLe98jcyepA%3D%3D")
+   (attribute "Arrow Part Number" "")
+   (attribute "Arrow Price/Stock" "")
+   (gate
+    (symbol "G8K-27R_DC12")
+    (pin "COIL_1_1" 11 PS)
+    (pin "COIL_1_2" 12 PS)
+    (pin "COM_1" 13 PS)
+    (pin "NC_1" 14 PS)
+    (pin "NO_1" 15 PS)
+    (pin "COIL_2_1" 21 PS)
+    (pin "COIL_2_2" 22 PS)
+    (pin "COM_2" 23 PS)
+    (pin "NC_2" 24 PS)
+    (pin "NO_2" 25 PS)
+   )
+  )
+  (symbol "G8K-27R_DC12"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 100) (pt 1300 100) (pt 1300 -500) (pt 200 -500) (pt 200 100) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -200) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -300) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -400) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1500 0) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1500 -100) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1500 -200) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1500 -300) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1500 -400) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "G8K27RDC12"
+   (units MM)
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -1.45 1.65)
+      (pt 8.15 1.65)
+      (pt 8.15 -15.45)
+      (pt -1.45 -15.45)
+      (pt -1.45 1.65))))
+   (layer OCCA
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -2.45 -16.45)
+      (pt 9.25 -16.45)
+      (pt 9.25 2.65)
+      (pt -2.45 2.65)
+      (pt -2.45 -16.45))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt 5.2 -15.45)
+      (pt -1.45 -15.45)
+      (pt -1.45 -12.3))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -1.45 -10.1)
+      (pt -1.45 -3.9))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt -1.45 -1.7)
+      (pt -1.45 1.65)
+      (pt 8.15 1.65)
+      (pt 8.15 -0.1))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt 8.15 -2.3)
+      (pt 8.15 -8.3))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed false)
+      (pt 8.15 -10.5)
+      (pt 8.15 -15.45)
+      (pt 7.2 -15.45))))
+   (layer TSLK
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -2.1 0)
+      (arc (pt -2.100 0.000) (pt -2.100 0.050) (pt -2.000 -0.050) (start 180.0) (sweep 180.0))
+      (pt -2 0)
+      (arc (pt -2.000 0.000) (pt -2.100 0.050) (pt -2.000 -0.050) (start 180.0) (sweep .0))
+      (pt -2.1 0))))
+   (leg 11 (pt 0.000 0.000) (padstack 1))
+   (leg 12 (pt 0.000 -5.800) (padstack 2))
+   (leg 13 (pt -0.300 -2.900) (padstack 3))
+   (leg 14 (pt 7.200 -1.150) (padstack 0))
+   (leg 15 (pt 6.250 -6.000) (padstack 0))
+   (leg 21 (pt 0.000 -8.300) (padstack 6))
+   (leg 22 (pt 0.000 -14.100) (padstack 7))
+   (leg 23 (pt -0.300 -11.200) (padstack 8))
+   (leg 24 (pt 7.200 -9.450) (padstack 0))
+   (leg 25 (pt 6.250 -14.300) (padstack 0))
+   (padstack 0
+    (hole 1.4)
+    (plated true)
+    (pad (layer TCOP) (round 2.100))
+    (pad (layer INNER) (round 2.100))
+    (pad (layer BCOP) (round 2.100))
+   )
+   (padstack 1
+    (hole 0.9)
+    (plated true)
+    (pad (layer TCOP) (square 1.400))
+    (pad (layer INNER) (round 1.400))
+    (pad (layer BCOP) (square 1.400))
+   )
+   (padstack 2
+    (hole 0.9)
+    (plated true)
+    (pad (layer TCOP) (round 1.400))
+    (pad (layer INNER) (round 1.400))
+    (pad (layer BCOP) (round 1.400))
+   )
+   (padstack 3
+    (hole 1.5)
+    (plated true)
+    (pad (layer TCOP) (round 2.250))
+    (pad (layer INNER) (round 2.250))
+    (pad (layer BCOP) (round 2.250))
+   )
+   (padstack 6
+    (hole 0.9)
+    (plated true)
+    (pad (layer TCOP) (round 1.400))
+    (pad (layer INNER) (round 1.400))
+    (pad (layer BCOP) (round 1.400))
+   )
+   (padstack 7
+    (hole 0.9)
+    (plated true)
+    (pad (layer TCOP) (round 1.400))
+    (pad (layer INNER) (round 1.400))
+    (pad (layer BCOP) (round 1.400))
+   )
+   (padstack 8
+    (hole 1.5)
+    (plated true)
+    (pad (layer TCOP) (round 2.250))
+    (pad (layer INNER) (round 2.250))
+    (pad (layer BCOP) (round 2.250))
+   )
+   (model "G8K-27R_DC12.stp"
+    (euler 0 0 90)
+    (offset 3.4000000953674316 -6.900000095367432 0)
+   )
+  )
+ )
+)

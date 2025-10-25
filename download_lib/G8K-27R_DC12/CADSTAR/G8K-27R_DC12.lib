@@ -1,0 +1,18 @@
+.G8K-27R_DC12 :1 ;G8K Ultra Miniature Power PCB Relay DC 12 V, SPDT  2 (1 Form C  2), 75mA, 160, 900mW
+G8K27RDC12
+*STM K
+*NGS
+*PLB 11="COIL_1_1" 12="COIL_1_2" 13="COM_1" 14="NC_1" 15="NO_1" 21="COIL_2_1" 22="COIL_2_2" 23="COM_2" 24="NC_2" 25="NO_2"
+*MXP 10
+*DFN G8K-27R_DC12
+~!Manufacturer_Name (OMRON Electronic Components LLC)
+~!Manufacturer_Part_Number (G8K-27R DC12)
+~!Mouser Part Number (653-G8K-27RDC12)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Omron-Electronics/G8K-27R-DC12?qs=Li%252BoUPsLEnuDLe98jcyepA%3D%3D)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (https://components.omron.com/us-en/sites/components.omron.com.us/files/datasheet_pdf/J264-E1.pdf)
+~!Height (14.5mm)
+~!3D_Model (G8K-27R_DC12)
+G8K-27R_DC12
+11.1!U 12.1!U 13.1!U 14.1!U 15.1!U 21.1!U 22.1!U 23.1!U 24.1!U 25.1!U 

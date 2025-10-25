@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP G8K-27R_DC12
+D G8K Ultra Miniature Power PCB Relay DC 12 V, SPDT  2 (1 Form C  2), 75mA, 160, 900mW
+K
+F https://components.omron.com/us-en/sites/components.omron.com.us/files/datasheet_pdf/J264-E1.pdf
+$ENDCMP
+#
+#End Doc Library

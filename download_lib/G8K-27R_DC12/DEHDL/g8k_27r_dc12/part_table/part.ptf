@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'G8K_27R_DC12'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "OMRON Electronic Components LLC", "G8K-27R DC12" (!) = "", "G8K27RDC12", "Other", "653-G8K-27RDC12", "https://www.mouser.co.uk/ProductDetail/Omron-Electronics/G8K-27R-DC12?qs=Li%252BoUPsLEnuDLe98jcyepA%3D%3D", "", "", "G8K Ultra Miniature Power PCB Relay DC 12 V, SPDT  2 (1 Form C  2), 75mA, 160, 900mW", "https://components.omron.com/us-en/sites/components.omron.com.us/files/datasheet_pdf/J264-E1.pdf", "14.5 mm"
+END_PART
+
+END.
