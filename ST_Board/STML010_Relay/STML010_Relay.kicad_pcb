@@ -8,10 +8,11 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "RP2350B QFN-80 Minimal Design Example")
-		(date "2024-07-04")
-		(rev "REV3")
-		(company "Raspberry Pi Ltd")
+		(title "STM32L010_Relay")
+		(date "2025-10-25")
+		(rev "REV1")
+		(company "KINKI KNIGHTS")
+		(comment 1 "Designed By sanjof")
 	)
 	(layers
 		(0 "F.Cu" signal)
