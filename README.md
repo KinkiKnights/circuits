@@ -57,10 +57,10 @@ PWMサーボ駆動基板
 
 # 基板詳細ドキュメント
 ## 目次
-- [非常停止基板](./Doc/Emergency.md)
+- [非常停止基板](./Docs/Emergency.md)
 
 <img width="300px" alt="image" src="https://github.com/user-attachments/assets/6c071a83-ca02-4b9a-bf86-8759cc417c95" />
 
-- [リレー基板](./Doc/Relay.md)
+- [リレー基板](./Docs/Relay.md)
 
 <img width="300px" alt="リレー駆動基板" src="https://github.com/user-attachments/assets/19f2bf25-6052-4ac3-8972-e10b85a3c3ba" />
