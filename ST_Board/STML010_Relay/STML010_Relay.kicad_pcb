@@ -6933,8 +6933,8 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "3.3V\n\nGND\n\n5V"
-		(at 97.028 92.71 0)
+	(gr_text "BP5293\n7~24V→3V"
+		(at 96.774 86.36 90)
 		(layer "F.SilkS")
 		(uuid "2a9322a2-c989-4c1d-b121-01dfbdaa06e5")
 		(effects
