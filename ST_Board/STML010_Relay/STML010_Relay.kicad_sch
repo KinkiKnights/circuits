@@ -3275,16 +3275,6 @@
 		)
 		(uuid "5a862e78-cea9-4c64-8da2-ee3fbb4c6552")
 	)
-	(text "BP5293"
-		(exclude_from_sim no)
-		(at 131.826 49.53 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "d289811a-02c4-4a03-82a2-8aaae317fa69")
-	)
 	(text "マイコン"
 		(exclude_from_sim no)
 		(at 17.526 51.054 0)
@@ -3415,6 +3405,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 20.32) (xy 147.32 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "214f01c9-0c5a-4391-ac2b-227c294a44c8")
+	)
+	(wire
+		(pts
 			(xy 29.21 73.66) (xy 25.4 73.66)
 		)
 		(stroke
@@ -3462,16 +3462,6 @@
 			(type default)
 		)
 		(uuid "3606c439-3620-4dec-be9d-fd95a3f576c1")
-	)
-	(wire
-		(pts
-			(xy 147.32 29.21) (xy 147.32 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3a30d5ad-f4f5-4775-b925-6525c380344c")
 	)
 	(wire
 		(pts
@@ -3725,6 +3715,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 30.48) (xy 147.32 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae1ff0df-6fa6-4865-a3ec-56cf31e22d37")
+	)
+	(wire
+		(pts
 			(xy 40.64 67.31) (xy 40.64 73.66)
 		)
 		(stroke
@@ -3911,28 +3911,6 @@
 			)
 		)
 	)
-	(global_label "Power"
-		(shape input)
-		(at 147.32 29.21 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2feb33ae-1a6d-4742-a3d5-add12ae1fdd5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 155.2753 29.21 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
 	(global_label "UART"
 		(shape input)
 		(at 71.12 78.74 0)
@@ -4100,6 +4078,28 @@
 		(uuid "6a12e74d-1ea3-4795-ba89-ef30afb1a568")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 79.68 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "Power"
+		(shape input)
+		(at 147.32 20.32 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "76a32360-3a58-4eff-8ccc-e11822910c37")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 155.2753 20.32 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4939,7 +4939,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x03_Pin"
+		(property "Value" "BP5293"
 			(at 130.175 53.34 0)
 			(effects
 				(font
@@ -5061,7 +5061,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 147.32 34.29 90)
+		(at 147.32 25.4 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5069,7 +5069,7 @@
 		(dnp no)
 		(uuid "30f87669-4a67-4e62-ae3a-855ded6b3d2c")
 		(property "Reference" "D6"
-			(at 144.526 34.036 90)
+			(at 144.526 25.146 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5077,7 +5077,7 @@
 			)
 		)
 		(property "Value" "PWR_LED"
-			(at 143.002 31.75 90)
+			(at 143.002 22.86 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5085,7 +5085,7 @@
 			)
 		)
 		(property "Footprint" "LED_THT:LED_D5.0mm"
-			(at 147.32 34.29 0)
+			(at 147.32 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5094,7 +5094,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 147.32 34.29 0)
+			(at 147.32 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5103,7 +5103,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 147.32 34.29 0)
+			(at 147.32 25.4 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5935,6 +5935,73 @@
 			(project "STML010_Relay"
 				(path "/94683f5c-9cd9-448e-be96-9792537b5cb8"
 					(reference "U10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 147.32 34.29 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8b9a9632-01f2-4932-ae29-eb91db0ca118")
+		(property "Reference" "R1"
+			(at 144.78 32.766 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "400/800Ω"
+			(at 140.97 35.306 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal"
+			(at 149.098 34.29 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 147.32 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 147.32 34.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "1f4a5f5f-9b83-4967-8493-4c760571f496")
+		)
+		(pin "1"
+			(uuid "5dcb270d-73c2-4ef7-b40a-2b9f0b21e5d6")
+		)
+		(instances
+			(project "STML010_Relay"
+				(path "/94683f5c-9cd9-448e-be96-9792537b5cb8"
+					(reference "R1")
 					(unit 1)
 				)
 			)
