@@ -1,0 +1,43 @@
+# KiCad自動生成ファイル／バックアップファイルの除外
+
+# 自動保存ファイル（.bak, .kicad_pcb-bak, etc）
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.dcm-bak
+*.lib-bak
+
+# ロックファイル
+*.kicad_pcb-lock
+*.kicad_sch-lock
+
+# 自動保存された一時ファイル
+_autosave-*
+*.autosave
+
+# バックアップフォルダ
+*.backup
+backup/
+*.tmp
+*.temp
+
+# KiCadのビルド・生成物
+*.net
+*.xml
+*.bom
+fp-info-cache
+*-cache.lib
+
+# KiCad 6/7/8 プロジェクト設定などのローカルキャッシュ
+sym-lib-table-bak
+fp-lib-table-bak
+eeschema-doctree
+*.kicad_prl
+
+# OS固有の不要ファイル（macOS / Windows）
+.DS_Store
+Thumbs.db
+
+# その他プロジェクトごとの一時出力
+*.zip
+*.tar.gz
