@@ -1,0 +1,51 @@
+# KiCad バックアップファイル
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.sch-bak
+*.kicad_sch-bak
+*.kicad_prl
+*.tmp
+
+# 自動生成ファイル
+*.net
+*.xml
+*.dcm
+*.dsn
+*.ses
+
+# キャッシュ
+*-cache.lib
+*-rescue.lib
+sym-lib-table-bak
+fp-info-cache
+fp-lib-table-bak
+
+# プロジェクト設定の自動生成ファイル
+*.kicad_prl
+*.kicad_pro-bak
+*.kicad_sch-bak
+
+# 3Dモデルキャッシュ
+3dshapes/*/._*
+*.3dshapes/__pycache__/
+
+# 生成される出力物（Gerber, Drill, BOM, PDFなど）
+*.gbr
+*.gtp
+*.gbp
+*.gto
+*.gbo
+*.gts
+*.gbs
+*.gml
+*.drl
+*.zip
+*.pdf
+*.csv
+*.pos
+*.rpt
+
+# OS依存ファイル
+.DS_Store
+Thumbs.db
