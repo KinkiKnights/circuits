@@ -49,3 +49,4 @@ fp-lib-table-bak
 # OS依存ファイル
 .DS_Store
 Thumbs.db
+*.lck
