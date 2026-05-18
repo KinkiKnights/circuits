@@ -1,0 +1,7 @@
+- Button1 : GPIO23
+- Button2 : GPIO24
+- LED_RUN : GPIO27
+- LED1 : GPIO25
+- LED2 : GPIO26
+
+- GPIO_IN1：GPIO41

@@ -6,14 +6,15 @@ C30,0.1u,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,6.0185,1.956,0.0,top
 C5,0.1u,C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,9.982,9.957,90.0,top
 D1,1N4007,D_DO-41_SOD81_P10.16mm_Horizontal,-2.337,-0.711,-90.0,top
 D5,LED,LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,5.537,-3.999,90.0,top
-D6,PWR_LED,LED_D5.0mm,-8.306,-16.84,90.0,top
+D6,PWR_LED,LED_D5.0mm,-22.911,-16.332,-90.0,top
 D7,LED,LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,3.836,-4.013,90.0,top
 FB1,FerriteBead,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,7.569,18.085,180.0,top
 J2,Conn_01x02_Pin,AMASS_XT60-M_1x02_P7.20mm_Vertical,-15.589,16.942,0.0,top
 J3,Conn_01x02_Pin,AMASS_XT60-F_1x02_P7.20mm_Vertical,-15.799,-6.045,0.0,top
-J4,Conn_01x03_Pin,PinHeader_1x03_P2.54mm_Vertical,-1.321,10.211,180.0,top
+J4,BP5293,PinHeader_1x03_P2.54mm_Vertical,-1.321,10.211,180.0,top
 J9,CAN_XH4,JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical,3.946,-16.84,180.0,top
 K2,G8K-27R_DC12,G8K27RDC12,-15.981,5.0475,-90.0,top
+R1,400/800Ω,R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,-29.261,-6.426,-90.0,top
 R18,10k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,3.505,2.9955,90.0,top
 R19,10k,R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,-1.829,22.149,90.0,top
 R20,3.3k,R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,2.235,22.149,-90.0,top

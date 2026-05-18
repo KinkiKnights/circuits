@@ -1,0 +1,19 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+C28,10uF,C_0603_1608Metric,-12.025,15.75,180.0,bottom
+C5,10uF,C_0603_1608Metric,-12.475,2.75,0.0,bottom
+D1,PWR_LED,LED_D5.0mm,-15.5,26.495,90.0,top
+D4,PWR_LED,LED_D5.0mm,12.5,-2.23,-90.0,top
+J1,Conn_01x28_Pin,PinHeader_2x14_P2.54mm_Vertical,-21.895,5.004,0.0,bottom
+J10,Conn_01x02_Pin,AMASS_XT60PW-M_1x02_P7.20mm_Horizontal,-9.5,-14.225,180.0,top
+J11,Conn_01x02_Pin,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,20.0,-7.25,90.0,top
+J12,MotorPort,AMASS_XT30PW-F_1x02_P2.50mm_Horizontal,10.62,22.475,0.0,top
+J13,Adum3224,JEITA_SOIC-16_3.9x9.9mm_P1.27mm,-14.6125,9.555,180.0,bottom
+J14,MotorPort,AMASS_XT30PW-F_1x02_P2.50mm_Horizontal,-4.63,22.475,0.0,top
+J5,SecondPower,AMASS_XT30PW-F_1x02_P2.50mm_Horizontal,7.5,-13.475,180.0,top
+K2,G8K-27R_DC12,G8K27RDC12,-0.625,-2.65,90.0,top
+Q1,Q_NMOS_GDS,TO-252-2,-1.655,11.325,90.0,bottom
+Q7,Q_NMOS_GDS,TO-252-2,7.7975,11.25,90.0,bottom
+R1,10,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,-7.75,11.5,180.0,bottom
+R15,10,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,-7.6625,4.75,180.0,bottom
+R16,20k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,-7.6625,8.25,180.0,bottom
+R5,20k,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,-7.75,14.5,180.0,bottom

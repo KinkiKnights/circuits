@@ -1,0 +1,10 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+D1,LED,LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,79.629,-49.417,-90.0,top
+D2,LED,LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,76.454,-49.417,-90.0,top
+J1,Conn_01x03_Pin,JST_XA_S03B-XASK-1_1x03_P2.50mm_Horizontal,119.039,-52.1095,180.0,top
+J12,EPB,JST_XH_S2B-XH-A-1_1x02_P2.50mm_Horizontal,85.872,-54.229,180.0,top
+R1,1k,R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,89.408,-66.167,90.0,top
+R2,10k,R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,101.6,-70.993,180.0,top
+R3,120,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,79.629,-53.8245,-90.0,top
+R4,120,R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,77.119,-53.8245,-90.0,top
+U1,XIAO-ESP32-S3-SMD,XIAO-ESP32S3-SMD,101.772,-57.1115,0.0,top
