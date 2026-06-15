@@ -80,8 +80,8 @@ public:
 CanBuffer canBufferTx;
 CanBuffer canBufferRx;
 
-// ==== can 関連ピンは pins_odometry.hpp から取得 ====
-// オドメトリ基板: SPI0, MISO=36, CS=37, SCK=38, MOSI=39, RST=40
+// ==== can 関連ピンは pins.hpp から取得 ====
+// オドメトリ基板: SPI1, MISO=28, CS=29, SCK=30, MOSI=31, RST=32（Res2026MotorPWM と同一）
 
 MCP25625 can0(CAN_SPI_INST, CAN_PIN_CS, CAN_PIN_MOSI, CAN_PIN_MISO, CAN_PIN_SCK);
 
