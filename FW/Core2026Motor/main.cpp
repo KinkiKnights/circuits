@@ -1,5 +1,11 @@
 #include <stdio.h>
 #include "pico/stdlib.h"
+
+// テストモード: 正転 → 逆転 → 停止 を duty 0.2 で順繰り（コメントを外して有効化）
+#define test
+#ifdef test
+#define TEST_PHASE_MS  2000u
+#endif
 #include "pico/multicore.h"
 #include "pico/stdio_uart.h"
 #include "hardware/uart.h"
@@ -126,7 +132,11 @@ int main() {
     gpio_init_buttons_leds();
     motor_pwm_init();
 
+#ifdef test
+    printf("Core2026Motor TEST mode (fwd/rev/stop @ duty 0.2, %u ms/phase)\n\n", TEST_PHASE_MS);
+#else
     printf("Core2026Interface2 Ready (2 motors)\n\n");
+#endif
 
     can_frame msg;
     absolute_time_t last_can_sec = get_absolute_time();
@@ -139,9 +149,35 @@ int main() {
     uint8_t motor1_cmd = 128;  // 停止
     uint8_t motor2_cmd = 128;
 
+#ifdef test
+    int test_phase = 0;
+    absolute_time_t last_test_change = get_absolute_time();
+#endif
+
     while (true) {
         absolute_time_t now = get_absolute_time();
 
+#ifdef test
+        // 正転(0.2) → 逆転(0.2) → 停止 を順繰り
+        if (absolute_time_diff_us(last_test_change, now) >= (int64_t)TEST_PHASE_MS * 1000) {
+            last_test_change = now;
+            test_phase = (test_phase + 1) % 3;
+        }
+        switch (test_phase) {
+            case 0:  // 正転
+                set_motor_duty(slice_m1, BUTTON_DUTY, 0);
+                set_motor_duty(slice_m2, BUTTON_DUTY, 0);
+                break;
+            case 1:  // 逆転
+                set_motor_duty(slice_m1, 0, BUTTON_DUTY);
+                set_motor_duty(slice_m2, 0, BUTTON_DUTY);
+                break;
+            default:  // 停止
+                set_motor_duty(slice_m1, 0, 0);
+                set_motor_duty(slice_m2, 0, 0);
+                break;
+        }
+#else
         // ボタン: Button1 → 両モーター Duty 0.2 正転, Button2 → 逆転（押していないときは CAN 指令を反映）
         bool btn1 = gpio_get(BUTTON1_PIN);
         bool btn2 = gpio_get(BUTTON2_PIN);
@@ -156,6 +192,7 @@ int main() {
             apply_cmd(slice_m2, motor2_cmd);
             printf("motor1_cmd: %d, motor2_cmd: %d\n", motor1_cmd, motor2_cmd);
         }
+#endif
 
         // LED_RUN: 200ms 周期で明滅
         if (absolute_time_diff_us(last_led_run, now) >= (int64_t)led_run_period_ms * 1000) {

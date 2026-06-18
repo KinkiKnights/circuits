@@ -1,63 +1,40 @@
-#ifndef BNO055_HPP
-#define BNO055_HPP
+#pragma once
 
-#include <cstdint>
 #include "hardware/i2c.h"
+#include "pico/stdlib.h"
+#include <stdint.h>
 
-// =========================================================
-// BNO055 (Bosch) I2C 最小ドライバ
-// 秋月 AE-BNO055-BO モジュール（PS0=PS1=GND -> I2C モード）想定。
-// 既定アドレス: 0x28 (ADR ピンを HIGH にすると 0x29)。
-// =========================================================
-
-class BNO055 {
+/** Bosch BNO055（I2C）。融合オイラー角はレジスタ値＝1/16° の int16。 */
+class Bno055 {
 public:
-    // 動作モード（OPR_MODE レジスタの下位 4bit）
-    enum OperationMode : uint8_t {
-        OP_CONFIG       = 0x00,
-        OP_ACCONLY      = 0x01,
-        OP_MAGONLY      = 0x02,
-        OP_GYRONLY      = 0x03,
-        OP_ACCMAG       = 0x04,
-        OP_ACCGYRO      = 0x05,
-        OP_MAGGYRO      = 0x06,
-        OP_AMG          = 0x07,
-        OP_IMU          = 0x08,  // 加速度+ジャイロのフュージョン（磁気不要）
-        OP_COMPASS      = 0x09,
-        OP_M4G          = 0x0A,
-        OP_NDOF_FMC_OFF = 0x0B,
-        OP_NDOF         = 0x0C,  // 9 軸フルフュージョン
-    };
+    static constexpr uint8_t ADDR_PRIM = 0x28;
+    static constexpr uint8_t ADDR_SEC  = 0x29;
 
-    BNO055(i2c_inst_t* i2c, uint8_t address) : i2c_(i2c), addr_(address) {}
+    Bno055(i2c_inst_t *i2c, uint8_t sda_pin, uint8_t scl_pin, uint8_t rst_pin);
 
-    // 起動 + チップ ID 確認 + 既定モード設定。
-    // 戻り値: true = OK, false = チップ未応答／ID 不一致。
-    bool init(OperationMode mode = OP_NDOF);
+    /** RST をパルスして再起動後、チップIDを確認して NDOF へ。成功で true */
+    bool init(uint8_t i2c_addr = ADDR_PRIM);
 
-    bool set_mode(OperationMode mode);
+    /** 融合オイラー（Heading=YAW / Roll / Pitch）。単位: レジスタ生値（1 LSB = 1/16°） */
+    bool readEulerDegRaw(int16_t *heading, int16_t *roll, int16_t *pitch);
 
-    // フュージョン結果（モードに依存。CONFIG では未定義）
-    // オイラー角は LSB = 1/16 degree。
-    bool read_euler_deg(float& heading, float& roll, float& pitch);
-    // クォータニオン LSB = 1/2^14
-    bool read_quaternion(float& w, float& x, float& y, float& z);
-    // 線形加速度 [m/s^2] (重力除去後)
-    bool read_linear_accel(float& x, float& y, float& z);
-    // 角速度 [deg/s]
-    bool read_gyro_dps(float& x, float& y, float& z);
+    uint8_t chipId() const { return chip_id_; }
 
-    // キャリブレーション状態。各値 0..3（3 が完全キャリブ）。
-    bool read_calib_status(uint8_t& sys, uint8_t& gyr, uint8_t& acc, uint8_t& mag);
-
-    bool read_chip_id(uint8_t& id);
+    /** ハードウェア RST パルス（I2C 応答不能時の復帰用） */
+    void pulseResetPin();
 
 private:
-    bool write_reg(uint8_t reg, uint8_t value);
-    bool read_regs(uint8_t reg, uint8_t* dst, size_t len);
+    bool writeRegRaw(uint8_t reg, uint8_t val);
+    bool writeReg(uint8_t reg, uint8_t val);
+    bool readRegs(uint8_t reg, uint8_t *buf, size_t len);
+    bool readRegsSamePage(uint8_t reg, uint8_t *buf, size_t len);
+    bool setOperationMode(uint8_t mode);
+    bool ensurePage0();
 
-    i2c_inst_t* i2c_;
-    uint8_t     addr_;
+    i2c_inst_t *i2c_;
+    uint8_t sda_pin_;
+    uint8_t scl_pin_;
+    uint8_t rst_pin_;
+    uint8_t addr_;
+    uint8_t chip_id_;
 };
-
-#endif // BNO055_HPP
