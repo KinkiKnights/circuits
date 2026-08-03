@@ -317,22 +317,23 @@ int main() {
             f.data[6] = 0;
             f.data[7] = 0;
             canBufferTx.putMsg(&f);
+
         }
 
         // uint8型の値を8個送れるサンプル
-        can_frame f;
-        f.can_id  = CAN_ID_CALC_DATA_TX;
-        f.can_dlc = 8;
-        f.data[0] = (uint8_t)(c0 >>  0);
-        f.data[1] = (uint8_t)(c0 >>  8);
-        f.data[2] = (uint8_t)(c0 >> 16);
-        f.data[3] = (uint8_t)(c0 >> 24);
-        f.data[4] = (uint8_t)(c1 >>  0);
-        f.data[5] = (uint8_t)(c1 >>  8);
-        f.data[6] = (uint8_t)(c1 >> 16);
-        f.data[7] = (uint8_t)(c1 >> 24);
-        // 送信
-        canBufferTx.putMsg(&f);
+        // can_frame f;
+        // f.can_id  = CAN_ID_CALC_DATA_TX;
+        // f.can_dlc = 8;
+        // f.data[0] = (uint8_t)(c0 >>  0);
+        // f.data[1] = (uint8_t)(c0 >>  8);
+        // f.data[2] = (uint8_t)(c0 >> 16);
+        // f.data[3] = (uint8_t)(c0 >> 24);
+        // f.data[4] = (uint8_t)(c1 >>  0);
+        // f.data[5] = (uint8_t)(c1 >>  8);
+        // f.data[6] = (uint8_t)(c1 >> 16);
+        // f.data[7] = (uint8_t)(c1 >> 24);
+        // // 送信
+        // canBufferTx.putMsg(&f);
 
 
         // ループ毎(2ミリ秒)だと重いので、200ms毎にエンコーダーの値をデバッグ出力

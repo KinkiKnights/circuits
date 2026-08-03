@@ -1,4 +1,4 @@
-#define BOARD_ID 2
+#define BOARD_ID 0
 
 #include <stdio.h>
 #include "pico/stdlib.h"
@@ -38,7 +38,7 @@ const uint8_t M2 = BOARD_ID * 2 + 1;
 #define PWM_WRAP  1952u
 #define BUTTON_DUTY  (255 * 2 / 10)   // 約 20% Duty
 
-#define CAN_ID_MOTOR_COMMAND 0x0100
+#define CAN_ID_MOTOR_COMMAND 0x010
 #define CAN_ID_BOARD_STATUS 0x220
 
 /** 押下時 HIGH（基板のボタン回路） */
