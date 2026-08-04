@@ -234,7 +234,13 @@ int main() {
             gpio_put(LED_RUN_PIN, 0);
         }
 
-        if (canBufferRx.getMsg(&msg)) {
+        // 受信バッファを毎ループ空になるまで全ドレインする。
+        // 単発 if だと 1 ループ(=5ms)につき 1 フレームしか消化できず、
+        // バス生成レート(>=200 frame/s)に対して滞留 → 最新の 0x010 指令が
+        // 古いフレームの後ろに並び最大 ~200ms の反映遅延が発生していた。
+        // while で全て取り出し、同一 ID が複数あっても最新値で
+        // motor1_cmd/motor2_cmd を上書きすることで、反映はループ周期内に収まる。
+        while (canBufferRx.getMsg(&msg)) {
             led1_on = !led1_on;
             gpio_put(LED1_PIN, led1_on ? 1 : 0);
 
