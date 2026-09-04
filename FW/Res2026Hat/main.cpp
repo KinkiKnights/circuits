@@ -50,6 +50,7 @@
 #define CAN_ID_SERVO_FB_0    0x210u
 #define CAN_ID_SERVO_FB_1    0x211u
 #define CAN_ID_LED2_TRIGGER  0x010u
+#define CAN_ID_WS2812        0x025u  // data[0]: 0=消灯, 1=白20s/消灯5s, 2=エクストリーム(虹)
 #define CAN_ID_HEARTBEAT     0x220u
 
 #define CAN_ID_SERVO_CMD     ((M1) < 8 ? CAN_ID_SERVO_0 : CAN_ID_SERVO_1)
@@ -61,6 +62,9 @@
 #define BUTTON_STEP          1u
 #define BUTTON_STEP_MS       50u
 #define SERVO_ANGLE_CENTER   127u
+#define WS2812_WHITE_ON_MS   20000u  // 白点灯時間
+#define WS2812_WHITE_OFF_MS  5000u   // 消灯時間
+#define WS2812_WHITE_CYCLE_MS (WS2812_WHITE_ON_MS + WS2812_WHITE_OFF_MS)
 
 /** 押下時 HIGH（基板のボタン回路） */
 static inline bool button_pressed(uint gpio) {
@@ -81,7 +85,7 @@ static bool servo_engaged[NUM_SERVOS];   // ボタン/CAN で一度でも指令�
 static PIO ws2812_pio = pio0;
 static uint ws2812_sm = 0;
 static uint ws2812_offset = 0;
-static uint8_t ws2812_pattern_index = 0;
+static uint8_t ws2812_pattern_index = 1;  // 起動時: 白20s/消灯5s 繰り返し
 
 static inline void ws2812_put_pixel(uint32_t pixel_grb) {
     pio_sm_put_blocking(ws2812_pio, ws2812_sm, pixel_grb << 8u);
@@ -109,34 +113,27 @@ static void ws2812_clear(void) {
 
 static void ws2812_pattern_update(uint32_t tick_ms) {
     // tick_ms: おおよその経過時間 [ms]
+    // pattern: 0=消灯, 1=白20s/消灯5s繰り返し, 2=エクストリーム（先端から左へ流れる虹）
     switch (ws2812_pattern_index) {
     default:
     case 0:
-        // 全消灯
         ws2812_clear();
         break;
     case 1: {
-        // 全体が白で点灯
-        ws2812_show_all(32, 32, 32);
-        break;
-    }
-    case 2: {
-        // 流れるパターン（単色ドットが移動）
-        uint pos = (tick_ms / 50) % WS2812_LED_COUNT;
-        for (uint i = 0; i < WS2812_LED_COUNT; i++) {
-            if (i == pos) {
-                ws2812_put_pixel(ws2812_rgb(0, 64, 0));
-            } else {
-                ws2812_put_pixel(ws2812_rgb(0, 0, 0));
-            }
+        // 20秒白点灯 → 5秒消灯 を繰り返す
+        uint32_t phase = tick_ms % WS2812_WHITE_CYCLE_MS;
+        if (phase < WS2812_WHITE_ON_MS) {
+            ws2812_show_all(32, 32, 32);
+        } else {
+            ws2812_clear();
         }
         break;
     }
-    case 3: {
-        // レインボーっぽいグラデーション
+    case 2: {
+        // 先端(i=0)から根元側へ虹が流れる
         uint base = (tick_ms / 20) % 256;
         for (uint i = 0; i < WS2812_LED_COUNT; i++) {
-            uint8_t phase = (uint8_t)((base + i * 4) & 0xFF);
+            uint8_t phase = (uint8_t)((base + i * 5) & 0xFF);
             uint8_t r, g, b;
             if (phase < 85) {
                 r = phase * 3;
@@ -280,20 +277,21 @@ int main() {
     servo_pwm_init();
     ws2812_init();
 
-    printf("Res2026ServoPWM Ready (M1=%d, cmd=0x%03X, fb=0x%03X)\n",
-           M1, (unsigned)CAN_ID_SERVO_CMD, (unsigned)CAN_ID_SERVO_FB);
-    printf("PWM period=%luus min_on=%luus max_on=%luus\n\n",
+    printf("Res2026Hat Ready (M1=%d, cmd=0x%03X, fb=0x%03X, led=0x%03X)\n",
+           M1, (unsigned)CAN_ID_SERVO_CMD, (unsigned)CAN_ID_SERVO_FB,
+           (unsigned)CAN_ID_WS2812);
+    printf("PWM period=%luus min_on=%luus max_on=%luus\n",
            (unsigned long)SERVO_FRAME_US,
            (unsigned long)SERVO_PULSE_MIN_US,
            (unsigned long)SERVO_PULSE_MAX_US);
+    printf("WS2812 CAN 0x%03X: 0=off, 1=white(20s)/off(5s), 2=extreme(rainbow)\n\n",
+           (unsigned)CAN_ID_WS2812);
 
     can_frame msg;
     absolute_time_t last_heartbeat = get_absolute_time();
     absolute_time_t last_servo_fb = get_absolute_time();
     absolute_time_t last_led_run = get_absolute_time();
-    absolute_time_t last_button_step = get_absolute_time();
     absolute_time_t last_ws2812_update = get_absolute_time();
-    absolute_time_t last_pattern_change = get_absolute_time();
     absolute_time_t last_status_print = get_absolute_time();
     bool led_run_on = false;
     bool led1_on = false;
@@ -301,12 +299,6 @@ int main() {
 
     while (true) {
         absolute_time_t now = get_absolute_time();
-
-        // ボタンはハード故障のため使用せず、10秒周期で自動的にパターンを変更する
-        if (absolute_time_diff_us(last_pattern_change, now) >= 10000000) { // 10s
-            last_pattern_change = now;
-            ws2812_pattern_index = (uint8_t)((ws2812_pattern_index + 1) % 4);
-        }
 
         // WS2812 パターン更新（おおよそ 20ms 周期）
         if (absolute_time_diff_us(last_ws2812_update, now) >= 20000) {
@@ -328,6 +320,13 @@ int main() {
             if (msg.can_id == CAN_ID_LED2_TRIGGER) {
                 led2_on = !led2_on;
                 gpio_put(LED2_PIN, led2_on ? 1 : 0);
+            }
+
+            if (msg.can_id == CAN_ID_WS2812 && msg.can_dlc >= 1) {
+                uint8_t mode = msg.data[0];
+                if (mode <= 2) {
+                    ws2812_pattern_index = mode;
+                }
             }
 
             if (msg.can_id == CAN_ID_SERVO_CMD && msg.can_dlc >= 8) {
