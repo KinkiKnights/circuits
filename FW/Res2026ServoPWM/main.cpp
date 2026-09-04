@@ -41,7 +41,7 @@
 
 #define CAN_ID_SERVO_0       0x200u
 #define CAN_ID_SERVO_1       0x201u
-#define CAN_ID_SERVO_FB_0    0x210u
+#define CAN_ID_SERVO_FB_0    0x210u 
 #define CAN_ID_SERVO_FB_1    0x211u
 #define CAN_ID_LED2_TRIGGER  0x010u
 #define CAN_ID_HEARTBEAT     0x220u
@@ -220,8 +220,7 @@ int main() {
             led_run_on = !led_run_on;
             gpio_put(LED_RUN_PIN, led_run_on ? 1 : 0);
         }
-
-        if (canBufferRx.getMsg(&msg)) {
+        while (canBufferRx.getMsg(&msg)) {
             led1_on = !led1_on;
             gpio_put(LED1_PIN, led1_on ? 1 : 0);
 
