@@ -203,10 +203,10 @@ int main() {
         prev_btn1 = btn1;
         prev_btn2 = btn2;
 
-        if (btn1) {
+        if (btn2) {
             motor_drive(&motor1, true, BUTTON_DUTY);
             motor_drive(&motor2, true, BUTTON_DUTY);
-        } else if (btn2) {
+        } else if (btn1) {
             motor_drive(&motor1, false, BUTTON_DUTY);
             motor_drive(&motor2, false, BUTTON_DUTY);
         } else {
