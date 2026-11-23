@@ -1,5 +1,6 @@
 # KINKI KNIGHTS 基板リポジトリ
-- download_lib：外部シンボル・フットプリントライブラリ
+- download_lib：外部シンボル・フットプリントライブラリ（`download_lib/JLCPCB` は lcsc2kicad で生成）
+- Tools：補助ツール（`Tools/lcsc2kicad`：LCSC番号から KiCad ライブラリを生成）
 - EX_Board：マイコンを搭載しない変換基板
 - RP_Board：RP系マイコンの基板
 - ST_Board：ST系マイコンの基板

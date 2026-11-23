@@ -41,3 +41,11 @@ Thumbs.db
 # その他プロジェクトごとの一時出力
 *.zip
 *.tar.gz
+
+# Claude Code の個人設定
+.claude/settings.local.json
+
+# KiCad ロック／ローカル履歴／復元バックアップ
+~*.lck
+.history/
+_restore_backup_*/
