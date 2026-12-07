@@ -59,6 +59,7 @@
 
 <nav class="toc" aria-label="ページ内リンク">
   <a href="#firmware">対応ファームウェア</a>
+  {% if hw_releases %}<a href="#releases">基板リリース</a>{% endif %}
   {% if info.schematic %}<a href="#schematic">回路図</a>{% endif %}
   {% if board.peripherals or info.mcus %}<a href="#peripherals">ペリフェラル</a>{% endif %}
   {% if info.connectors %}<a href="#connectors">コネクタ</a>{% endif %}
@@ -71,7 +72,7 @@
   {% if board.firmware %}
   <div class="table-wrap">
   <table class="table">
-    <thead><tr><th>ファームウェア</th><th class="hide-sm">状態</th><th class="hide-sm">対応リビジョン</th><th>バリアント</th><th>ダウンロード</th></tr></thead>
+    <thead><tr><th>ファームウェア</th><th class="hide-sm">状態</th><th class="hide-sm">対応リビジョン</th><th>バリアント</th><th>最新リリース</th><th class="hide-sm">開発版</th></tr></thead>
     <tbody>
     {% for link in board.firmware %}
       {% set fw = link.firmware %}
@@ -83,7 +84,10 @@
         <td rowspan="{{ loop.length }}" class="hide-sm">{{ link.revisions | join(', ') if link.revisions else 'すべて' }}</td>
         {% endif %}
         <td>{% if build.variant != 'default' %}<code>{{ build.variant_name }}</code>{% if build.description %}<div class="small muted">{{ build.description }}</div>{% endif %}{% else %}<span class="muted">-</span>{% endif %}</td>
-        <td class="nowrap">{{ fw_download(fw.id, build, root, compact=True) }}</td>
+        {% set rels = fw_releases[fw.id] %}
+        {% set rb = (rels[0].builds | selectattr('variant', 'equalto', build.variant) | first) if rels else none %}
+        <td class="nowrap">{% if rb %}{{ fw_download(fw.id, rb, root, compact=True) }} <span class="small muted">v{{ rels[0].version }}</span>{% else %}<span class="muted small">なし</span>{% endif %}</td>
+        <td class="nowrap hide-sm">{{ fw_download(fw.id, build, root, compact=True, ghost=True) }}</td>
       </tr>
       {% endfor %}
     {% endfor %}
@@ -94,6 +98,30 @@
   <p class="muted">この基板に紐づいたファームウェアはまだありません。FW ディレクトリの firmware.yml の <code>boards</code> に <code>{{ board.id }}</code> を追加すると表示されます。</p>
   {% endif %}
 </section>
+
+{% if hw_releases %}
+<section id="releases" class="section">
+  <h2>基板リリース</h2>
+  <div class="table-wrap">
+  <table class="table">
+    <thead><tr><th>リビジョン</th><th>日付</th><th>ファイル</th></tr></thead>
+    <tbody>
+    {% for r in hw_releases %}
+      <tr>
+        <td class="nowrap"><strong>{{ r.version }}</strong>{% if loop.first %} <span class="badge status-active">最新</span>{% endif %}</td>
+        <td class="small nowrap">{{ r.date }}</td>
+        <td>
+          <div class="btn-row">{% for f in r.files %}<a class="btn btn-ghost btn-sm" href="{{ f.url }}" download>{{ f.label }}</a>{% endfor %}</div>
+          {% if r.notes_html %}<details class="notes"><summary class="small">リリースノート</summary><div class="prose flat">{{ r.notes_html | safe }}</div></details>{% endif %}
+        </td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <p class="muted small">上の「ダウンロード」は master の最新データ、ここはタグ <code>hw/{{ board.id }}/&lt;リビジョン&gt;</code> で固定した発注用データです。</p>
+</section>
+{% endif %}
 
 {% if info.schematic %}
 <section id="schematic" class="section">

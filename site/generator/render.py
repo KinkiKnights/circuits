@@ -17,10 +17,21 @@ from .firmware import fw_build_dir, git_commit
 from .kicad import board_build_dir
 from .netlist import Netlist
 from .paths import OUT_DIR, REPO_ROOT, STATIC_DIR, TEMPLATE_DIR
+from .releases import load_releases
 
 ASSET_EXTS = {".pdf", ".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp"}
 
 FLASH_GUIDES = {
+    "swd": {
+        "title": "SWD（CMSIS-DAP + OpenOCD）",
+        "steps": [
+            "基板のデバッグコネクタ（SWCLK / SWDIO / GND）に CMSIS-DAP 対応のデバッガ（Raspberry Pi Debug Probe など）をつなぐ",
+            "基板に電源を入れる",
+            'ダウンロードした .elf を書き込む: openocd -f interface/cmsis-dap.cfg -f target/rp2350.cfg -c "adapter speed 5000; program <ファイル>.elf verify reset exit"',
+        ],
+        "note": "VS Code の Raspberry Pi Pico 拡張の Flash タスクと同じコマンドです。デバッグ出力はデバッグコネクタの UART（GPIO20 TX / GPIO21 RX、115200bps）に出ます。",
+        "prefer": [".elf", ".uf2", ".bin", ".hex"],
+    },
     "uf2": {
         "title": "UF2 ドラッグ＆ドロップ",
         "steps": [
@@ -28,12 +39,8 @@ FLASH_GUIDES = {
             "PC に「RP2350」「RPI-RP2」などの USB ドライブが現れる",
             "ダウンロードした .uf2 ファイルをドライブにコピーすると、自動で再起動して書き込みが完了する",
         ],
-        "note": "SWD デバッガ（Debug Probe など）を使う場合は .elf を openocd / picotool で書き込みます。",
-    },
-    "picotool": {
-        "title": "picotool",
-        "steps": ["BOOTSEL モードで接続する", "picotool load -x <ファイル>.uf2 を実行する"],
-        "note": "",
+        "note": "USB が配線された基板でのみ使えます。",
+        "prefer": [".uf2", ".elf", ".bin", ".hex"],
     },
     "platformio": {
         "title": "PlatformIO / 書き込みツール",
@@ -42,6 +49,7 @@ FLASH_GUIDES = {
             "ESP32: esptool.py write_flash 0x10000 firmware.bin などで書き込む",
         ],
         "note": "ソースからビルドする場合は FW ディレクトリで pio run -t upload を実行します。",
+        "prefer": [".bin", ".hex", ".elf"],
     },
 }
 
@@ -112,10 +120,12 @@ class FwBuild:
     commit: str = ""
     built_at: str = ""
     log_url: str = ""
+    version: str = ""
+    prefer: tuple = (".elf", ".uf2", ".bin", ".hex")
 
     @property
     def primary(self) -> dict | None:
-        for ext in (".uf2", ".bin", ".hex", ".elf"):
+        for ext in self.prefer:
             for f in self.files:
                 if f["name"].endswith(ext):
                     return f
@@ -137,7 +147,10 @@ class SiteRenderer:
         self.commit = git_commit()
         self.generated_at = dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).strftime("%Y-%m-%d %H:%M JST")
         self.fw_builds: dict[str, list[FwBuild]] = {}
+        self.fw_releases: dict[str, list[dict]] = {}
+        self.board_releases: dict[str, list[dict]] = {}
         self.board_info: dict[str, dict] = {}
+        self.releases = load_releases()
 
     # ---------- 共通 ----------
     def write(self, rel_dir: str, template: str, **ctx):
@@ -163,11 +176,12 @@ class SiteRenderer:
             bdir = fw_build_dir(fw, v)
             meta_path = bdir / "meta.json"
             if not meta_path.exists():
-                builds.append(FwBuild(v.slug, v.name, v.description, None))
+                builds.append(FwBuild(v.slug, v.name, v.description, None, prefer=self._prefer(fw)))
                 continue
             meta = json.loads(meta_path.read_text(encoding="utf-8"))
             fb = FwBuild(v.slug, v.name, v.description, bool(meta.get("ok")),
-                         meta.get("files") or [], meta.get("commit", ""), meta.get("built_at", ""))
+                         meta.get("files") or [], meta.get("commit", ""), meta.get("built_at", ""),
+                         version=meta.get("version", ""), prefer=self._prefer(fw))
             dest = files_root / v.slug
             dest.mkdir(parents=True, exist_ok=True)
             for f in fb.files:
@@ -179,6 +193,54 @@ class SiteRenderer:
                 fb.log_url = f"firmware/{fw.id}/files/{v.slug}/build.log"
             builds.append(fb)
         return builds
+
+    @staticmethod
+    def _prefer(fw: Firmware) -> tuple:
+        return tuple((FLASH_GUIDES.get(fw.flash) or {}).get("prefer") or (".elf", ".uf2", ".bin", ".hex"))
+
+    def _release_notes_html(self, notes: str, src_dir: Path, page_dir: Path) -> str:
+        return self.md.render(notes, src_dir / "RELEASE_NOTES.md", page_dir) if notes.strip() else ""
+
+    def collect_fw_releases(self, fw: Firmware) -> list[dict]:
+        res = []
+        page_dir = OUT_DIR / "firmware" / fw.id
+        for e in self.releases.get(("fw", fw.id), []):
+            rel_dir = f"firmware/{fw.id}/releases/{e.version}"
+            dest = OUT_DIR / rel_dir
+            dest.mkdir(parents=True, exist_ok=True)
+            builds = []
+            for v in e.variants:
+                files = []
+                for f in v.get("files", []):
+                    if (e.dir / f["name"]).exists():
+                        shutil.copy2(e.dir / f["name"], dest / f["name"])
+                        files.append({**f, "url": f"{rel_dir}/{urllib.parse.quote(f['name'])}"})
+                builds.append(FwBuild(v["slug"], v.get("name", v["slug"]), v.get("description", ""), bool(files),
+                                      files, e.commit, e.published_at, version=e.version, prefer=self._prefer(fw)))
+            sums = e.dir / "SHA256SUMS.txt"
+            if sums.exists():
+                shutil.copy2(sums, dest / sums.name)
+            res.append({"version": e.version, "tag": e.tag, "date": e.date, "title": e.title, "url": e.url,
+                        "prerelease": e.prerelease, "commit": e.commit, "builds": builds,
+                        "notes_html": self._release_notes_html(e.notes, fw.dir, page_dir)})
+        return res
+
+    def collect_board_releases(self, b: Board) -> list[dict]:
+        res = []
+        page_dir = OUT_DIR / "boards" / b.id
+        for e in self.releases.get(("hw", b.id), []):
+            rel_dir = f"releases/{e.version}"
+            dest = page_dir / rel_dir
+            dest.mkdir(parents=True, exist_ok=True)
+            files = []
+            for f in e.files:
+                if (e.dir / f["name"]).exists():
+                    shutil.copy2(e.dir / f["name"], dest / f["name"])
+                    files.append({**f, "url": f"{rel_dir}/{urllib.parse.quote(f['name'])}"})
+            res.append({"version": e.version, "tag": e.tag, "date": e.date, "title": e.title, "url": e.url,
+                        "commit": e.commit, "files": files,
+                        "notes_html": self._release_notes_html(e.notes, b.dir, page_dir)})
+        return res
 
     # ---------- 基板 ----------
     def collect_board(self, b: Board) -> dict:
@@ -260,8 +322,10 @@ class SiteRenderer:
 
         for fw in self.catalog.firmware:
             self.fw_builds[fw.id] = self.collect_fw(fw)
+            self.fw_releases[fw.id] = self.collect_fw_releases(fw)
         for b in self.catalog.boards:
             self.collect_board(b)
+            self.board_releases[b.id] = self.collect_board_releases(b)
 
         # 基板ページ
         for b in self.catalog.boards:
@@ -269,7 +333,8 @@ class SiteRenderer:
             page_dir = OUT_DIR / "boards" / b.id
             desc_html = self.md.render(b.description, b.dir / "README.md", page_dir) if b.description else ""
             self.write(f"boards/{b.id}", "board.html", board=b, info=info, desc_html=desc_html,
-                       fw_builds=self.fw_builds, source_url=self.source_url(b.dir),
+                       fw_builds=self.fw_builds, fw_releases=self.fw_releases,
+                       hw_releases=self.board_releases[b.id], source_url=self.source_url(b.dir),
                        page_title=b.name)
 
         # FW ページ
@@ -281,12 +346,14 @@ class SiteRenderer:
                 docs.append({"name": d.name, "html": self.md.render(text, d, page_dir),
                              "url": self.source_url(d, is_dir=False)})
             self.write(f"firmware/{fw.id}", "firmware.html", fw=fw, builds=self.fw_builds[fw.id],
+                       releases=self.fw_releases[fw.id], retention=(self.cfg.get("releases") or {}).get("firmware") or {},
                        docs_html=docs, flash=FLASH_GUIDES.get(fw.flash), system_label=SYSTEM_LABEL.get(fw.system, fw.system),
                        source_url=self.source_url(fw.dir), board_info=self.board_info, page_title=fw.name)
 
         # 一覧・対応表・ドキュメント
         self.write("", "index.html", board_info=self.board_info, page_title=None)
-        self.write("firmware", "firmware_list.html", fw_builds=self.fw_builds, page_title="ファームウェア")
+        self.write("firmware", "firmware_list.html", fw_builds=self.fw_builds, fw_releases=self.fw_releases,
+                   page_title="ファームウェア")
         self.write("matrix", "matrix.html", page_title="対応表")
         for d in self.docs_index:
             page_dir = OUT_DIR / "docs" / d["slug"]
@@ -313,8 +380,11 @@ class SiteRenderer:
                 "id": f.id, "name": f.name, "status": f.status, "summary": f.summary,
                 "dir": f.dir.as_posix(), "url": f"firmware/{f.id}/",
                 "boards": [{"id": l.board.id, "revisions": l.revisions} for l in f.boards],
-                "builds": [{"variant": x.variant, "ok": x.ok, "files": x.files, "commit": x.commit}
+                "builds": [{"variant": x.variant, "ok": x.ok, "version": x.version, "files": x.files, "commit": x.commit}
                            for x in self.fw_builds.get(f.id, [])],
+                "releases": [{"version": r["version"], "tag": r["tag"], "date": r["date"],
+                              "variants": [{"variant": x.variant, "files": x.files} for x in r["builds"]]}
+                             for r in self.fw_releases.get(f.id, [])],
             } for f in self.catalog.firmware],
         }
         (OUT_DIR / "catalog.json").write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")

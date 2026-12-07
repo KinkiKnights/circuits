@@ -2,7 +2,8 @@
 #
 #   master への push   … KiCad 生成物 + FW ビルド → サイト生成 → Pages にデプロイ
 #   pull request       … 同じビルドを実行して壊れていないか確認（デプロイしない）
-#   手動実行            … Actions タブの「Run workflow」から
+#   手動実行            … Actions タブの「Run workflow」から（release.yml もリリース作成後にこれを呼ぶ）
+#   毎週月曜            … 古くなったリリースをサイトから外すための定期実行
 #
 # 事前設定: Settings → Pages → Build and deployment → Source を「GitHub Actions」にする
 name: Release site
@@ -12,6 +13,8 @@ on:
     branches: [master]
   pull_request:
   workflow_dispatch:
+  schedule:
+    - cron: "17 18 * * 0"   # 月曜 3:17 (JST)
 
 permissions:
   contents: read
@@ -87,34 +90,12 @@ jobs:
           cache-dependency-path: site/requirements.txt
       - run: pip install -r site/requirements.txt
 
-      # ---- Raspberry Pi Pico SDK ----
-      - name: ARM ツールチェーンをインストール
-        if: matrix.system == 'pico-sdk'
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib ninja-build
-      - name: pico-sdk をキャッシュ
-        if: matrix.system == 'pico-sdk'
-        id: sdk-cache
-        uses: actions/cache@v4
+      - uses: ./.github/actions/fw-toolchain
         with:
-          path: ${{ runner.temp }}/pico-sdk
-          key: pico-sdk-${{ env.PICO_SDK_VERSION }}
-      - name: pico-sdk を取得
-        if: matrix.system == 'pico-sdk' && steps.sdk-cache.outputs.cache-hit != 'true'
-        run: |
-          git clone --depth 1 -b "$PICO_SDK_VERSION" https://github.com/raspberrypi/pico-sdk.git "$RUNNER_TEMP/pico-sdk"
-          git -C "$RUNNER_TEMP/pico-sdk" submodule update --init --depth 1 lib/tinyusb
-
-      # ---- PlatformIO ----
-      - name: PlatformIO をインストール
-        if: matrix.system == 'platformio'
-        run: pip install platformio
-
+          system: ${{ matrix.system }}
+          pico-sdk-version: ${{ env.PICO_SDK_VERSION }}
       - name: ビルド
         run: python site/build.py firmware --fw "${{ matrix.fw }}" --variant "${{ matrix.variant }}"
-        env:
-          PICO_SDK_PATH: ${{ runner.temp }}/pico-sdk
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -150,6 +131,10 @@ jobs:
           path: site/_build/firmware
           merge-multiple: true
         continue-on-error: true
+      - name: GitHub Release を取得（保持ルールは config.yml の releases）
+        run: python site/build.py releases
+        env:
+          GH_TOKEN: ${{ github.token }}
       - name: HTML を生成
         run: python site/build.py render
       - name: Pages 用にアップロード

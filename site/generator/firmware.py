@@ -17,8 +17,9 @@ import tempfile
 from pathlib import Path
 
 from .collect import Catalog, Firmware, Variant
-from .paths import BUILD_DIR, REPO_ROOT
+from .paths import BUILD_DIR, REPO_ROOT, SITE_DIR
 
+VERSION_HOOK = SITE_DIR / "cmake" / "fw_version.cmake"
 OUTPUT_EXTS = (".uf2", ".elf", ".bin", ".hex")
 
 
@@ -63,25 +64,33 @@ def _run(cmd: list[str], cwd: Path, log: list[str], env: dict | None = None) -> 
     return p.returncode == 0
 
 
-def _build_pico(fw: Firmware, v: Variant, work: Path, log: list[str]) -> list[Path]:
+def default_version() -> str:
+    """リリース以外のビルドに埋め込む版数（開発版）。"""
+    return f"dev-{git_commit()[:7]}"
+
+
+def _build_pico(fw: Firmware, v: Variant, work: Path, log: list[str], version: str) -> list[Path]:
     if not os.environ.get("PICO_SDK_PATH"):
         log.append("PICO_SDK_PATH が設定されていません")
         return []
     gen = ["-G", "Ninja"] if shutil.which("ninja") else []
     ok = _run(["cmake", "-S", str(fw.abs_dir), "-B", str(work), *gen,
-               "-DCMAKE_BUILD_TYPE=Release", *v.cmake_args], REPO_ROOT, log)
+               "-DCMAKE_BUILD_TYPE=Release",
+               f"-DCMAKE_PROJECT_INCLUDE={VERSION_HOOK}", f"-DKK_FW_VERSION={version}",
+               *v.cmake_args], REPO_ROOT, log)
     ok = ok and _run(["cmake", "--build", str(work), "--parallel"], REPO_ROOT, log)
     if not ok:
         return []
     return [p for p in sorted(work.iterdir()) if p.suffix in OUTPUT_EXTS]
 
 
-def _build_pio(fw: Firmware, v: Variant, work: Path, log: list[str]) -> list[Path]:
+def _build_pio(fw: Firmware, v: Variant, work: Path, log: list[str], version: str) -> list[Path]:
     pio = shutil.which("pio") or shutil.which("platformio")
     if not pio:
         log.append("PlatformIO (pio) が見つかりません")
         return []
-    env = dict(os.environ, PLATFORMIO_BUILD_DIR=str(work))
+    env = dict(os.environ, PLATFORMIO_BUILD_DIR=str(work),
+               PLATFORMIO_BUILD_FLAGS=f'-DFW_VERSION_STRING=\\"{version}\\"')
     cmd = [pio, "run", "-d", str(fw.abs_dir)]
     if v.pio_env:
         cmd += ["-e", v.pio_env]
@@ -95,7 +104,7 @@ def _build_pio(fw: Firmware, v: Variant, work: Path, log: list[str]) -> list[Pat
     return files
 
 
-def build(catalog: Catalog, fw_id: str, variant_slug: str) -> bool:
+def build(catalog: Catalog, fw_id: str, variant_slug: str, version: str | None = None) -> bool:
     fw = catalog.fw(fw_id)
     if not fw:
         raise SystemExit(f"FW '{fw_id}' が見つかりません")
@@ -103,6 +112,7 @@ def build(catalog: Catalog, fw_id: str, variant_slug: str) -> bool:
     if not v:
         raise SystemExit(f"FW '{fw_id}' にバリアント '{variant_slug}' はありません")
 
+    version = version or default_version()
     out = fw_build_dir(fw, v)
     if out.exists():
         shutil.rmtree(out)
@@ -113,9 +123,9 @@ def build(catalog: Catalog, fw_id: str, variant_slug: str) -> bool:
     with tempfile.TemporaryDirectory(prefix=f"fw-{fw.id}-") as tmp:
         work = Path(tmp)
         if fw.system == "pico-sdk":
-            produced = _build_pico(fw, v, work, log)
+            produced = _build_pico(fw, v, work, log, version)
         elif fw.system == "platformio":
-            produced = _build_pio(fw, v, work, log)
+            produced = _build_pio(fw, v, work, log, version)
         else:
             log.append(f"未対応のビルド方式: {fw.system}")
             produced = []
@@ -132,6 +142,8 @@ def build(catalog: Catalog, fw_id: str, variant_slug: str) -> bool:
         "fw": fw.id,
         "variant": v.slug,
         "variant_name": v.name,
+        "variant_description": v.description,
+        "version": version,
         "ok": ok,
         "files": files,
         "commit": git_commit(),
@@ -141,7 +153,7 @@ def build(catalog: Catalog, fw_id: str, variant_slug: str) -> bool:
     }
     (out / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
     (out / "build.log").write_text("\n".join(log), encoding="utf-8")
-    print(f"[firmware] {'OK' if ok else 'NG'} {fw.id} ({v.name})" + ("" if ok else "  ログ: " + str(out / "build.log")))
+    print(f"[firmware] {'OK' if ok else 'NG'} {fw.id} ({v.name}) {version}" + ("" if ok else "  ログ: " + str(out / "build.log")))
     if not ok:
         print("\n".join(log)[-4000:])
     return ok

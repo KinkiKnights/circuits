@@ -4,4 +4,4 @@ summary: CAN 0x011 の指令でリレー 4 個を制御しモーター 2 台を�
 boards:
   # main.cpp の FWD/BWD 出力 (GPIO14〜17) が MinimalV4 の PWM1〜4 (J5 / J9) と一致
   - id: RP23_MinimalV4
-docs: [PinAssign.md]
+docs: [Manual.md]

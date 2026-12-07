@@ -1,4 +1,11 @@
+// 基板番号（0〜3）。CAN 0x010 のうち担当するモーター番号が決まる（M1 = BOARD_ID*2, M2 = M1+1）
+// ビルド時に cmake -DBOARD_ID=<n> で指定する（未指定なら 0）
+#ifndef BOARD_ID
 #define BOARD_ID 0
+#endif
+#if (BOARD_ID < 0) || (BOARD_ID > 3)
+#error "BOARD_ID must be 0-3 (M2 = BOARD_ID*2+1 must be <= 7)"
+#endif
 
 #include <stdio.h>
 #include "pico/stdlib.h"
@@ -8,17 +15,18 @@
 #include "hardware/uart.h"
 #include "hardware/gpio.h"
 #include "hardware/pwm.h"
+#include "hardware/clocks.h"
 #include "subCore.hpp"
 
 const uint8_t M1 = BOARD_ID * 2;
 const uint8_t M2 = BOARD_ID * 2 + 1;
 
-// UART1: GPIO20=TX, GPIO21=RX（PinAssign.md）
+// UART1: GPIO20=TX, GPIO21=RX
 #define STDIO_UART_TX_PIN 20
 #define STDIO_UART_RX_PIN 21
 #define STDIO_UART_BAUD   115200
 
-// ピン定義（PinAssign.md）
+// ピン定義（RP23_VNH7070AY 基板）
 #define BUTTON1_PIN  23
 #define BUTTON2_PIN  24
 #define LED_RUN_PIN  27
@@ -32,16 +40,17 @@ const uint8_t M2 = BOARD_ID * 2 + 1;
 #define MOTOR2_FWD_PIN  8
 #define MOTOR2_REV_PIN  9
 
-// PWM 周期: 約 1kHz
-// f_pwm = 125MHz / (clkdiv * (wrap + 1))
-// clkdiv = 64, wrap = 1952 → f_pwm ≒ 1000.06 Hz
-#define PWM_WRAP  1952u
+// PWM 周期: 1kHz
+// f_pwm = clk_sys / (clkdiv * (wrap + 1))。clkdiv は実際の clk_sys から計算する
+// （RP2350 + Pico SDK 2.x の既定 clk_sys は 150MHz。125MHz 決め打ちだと約 1.2kHz になる）
+#define PWM_FREQ_HZ  1000u
+#define PWM_WRAP     1952u
 #define BUTTON_DUTY  (255 * 2 / 10)   // 約 20% Duty
 
 #define CAN_ID_MOTOR_COMMAND 0x010
 #define CAN_ID_BOARD_STATUS 0x220
 
-/** 押下時 HIGH（基板のボタン回路） */
+/** 押下時 HIGH（基板側で 10kΩ プルダウン、押すと 3.3V） */
 static inline bool button_pressed(uint gpio) {
     return gpio_get(gpio);
 }
@@ -102,7 +111,7 @@ static void motor_pwm_init(void) {
 
     pwm_config c = pwm_get_default_config();
     pwm_config_set_wrap(&c, PWM_WRAP);
-    pwm_config_set_clkdiv_int_frac(&c, 64, 0);
+    pwm_config_set_clkdiv(&c, (float)clock_get_hz(clk_sys) / ((float)PWM_FREQ_HZ * (PWM_WRAP + 1)));
     pwm_init(motor1.slice, &c, true);
     pwm_init(motor2.slice, &c, true);
 
@@ -140,10 +149,10 @@ static void apply_cmd(const motor_t *m, uint8_t val) {
 static void gpio_init_buttons_leds(void) {
     gpio_init(BUTTON1_PIN);
     gpio_set_dir(BUTTON1_PIN, GPIO_IN);
-    gpio_pull_up(BUTTON1_PIN);
+    gpio_pull_down(BUTTON1_PIN);   // 外付けプルダウンと同じ向き（プルアップだと非押下時の電圧が浮く）
     gpio_init(BUTTON2_PIN);
     gpio_set_dir(BUTTON2_PIN, GPIO_IN);
-    gpio_pull_up(BUTTON2_PIN);
+    gpio_pull_down(BUTTON2_PIN);
 
     gpio_init(LED_RUN_PIN);
     gpio_set_dir(LED_RUN_PIN, GPIO_OUT);

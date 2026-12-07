@@ -279,7 +279,7 @@ def _detect_system(directory: Path) -> str:
     return ""
 
 
-DEFAULT_FLASH = {"pico-sdk": "uf2", "platformio": "platformio"}
+DEFAULT_FLASH = {"pico-sdk": "swd", "platformio": "platformio"}  # RP23 系基板は USB 未配線のため SWD
 
 
 def _load_firmware(path: Path, cfg: dict[str, Any], boards: dict[str, Board],

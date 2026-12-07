@@ -5,7 +5,8 @@
 
 - 基板ごとに **回路図 PDF の閲覧**、**ペリフェラル・ピン割り当て**、**コネクタのピン配置**、
   **部品表**、**製造データ（ガーバー / BOM / CPL）のダウンロード** ができます
-- 基板と FW を紐づけ、**対応 FW をビルド済みバイナリ（.uf2 など）でダウンロード** できます
+- 基板と FW を紐づけ、**対応 FW をビルド済みバイナリ（.elf / .uf2 など）でダウンロード** できます
+- タグを push すると **GitHub Release が作られ、版数付きのリリース履歴** がサイトに載ります
 - master に push すると GitHub Actions が自動でビルドしてサイトを更新します
 
 ## 仕組み
@@ -85,10 +86,53 @@ build:
     - name: M1=8
       cmake_args: [-DM1=8]
 flash:
-  method: uf2                     # 書き込み手順の表示: uf2 / picotool / platformio
+  method: swd                     # 書き込み手順の表示: swd / uf2 / platformio
+                                  # 省略時は pico-sdk → swd、platformio → platformio
 ```
 
+RP23 系の基板は USB が未接続なので、書き込みは SWD（CMSIS-DAP + OpenOCD）で .elf を書きます。
+
 PlatformIO の場合は `variants[].pio_env` で環境名を指定できます（省略時は default_envs）。
+
+## リリースを作る（タグ）
+
+master の最新ビルドは「開発版」として常に載ります。配布する版を固定したいときはタグを push します。
+
+| 対象 | タグ | 例 |
+|---|---|---|
+| FW | `fw/<FW id>/v<版数>` | `fw/Res2026MotorANY/v1.2.0`（`v1.2.0-rc1` はプレリリース） |
+| 基板 | `hw/<基板 id>/<リビジョン>` | `hw/RP23_VNH7070AY/V2.0` |
+
+```bash
+git tag -a fw/Res2026MotorANY/v1.2.0 -m "PWM 周波数を修正"   # メッセージはリリースノートの先頭に入る
+git push origin fw/Res2026MotorANY/v1.2.0
+```
+
+`.github/workflows/release.yml` が次を行います。
+
+1. タグを検証（FW id / 基板 id が存在するか、版数の形式）
+2. FW: 全バリアントを版数入りでビルド（`picotool info` の version と `FW_VERSION_STRING` マクロに入る）。
+   1 つでも失敗したら Release は作りません
+   基板: その基板の回路図 PDF・ガーバー ZIP・BOM/CPL・基板画像を生成
+3. GitHub Release を作成（添付ファイル、`SHA256SUMS.txt`、前回の同じ FW / 基板のタグからのコミット一覧）
+4. `site.yml` を master で実行してサイトを更新
+
+FW のソースで版数を使う場合は `FW_VERSION_STRING`（文字列マクロ。タグなしのビルドでは `dev-<コミット>`）を参照してください。
+FW のソースを変更する必要はありません。
+
+### サイトに載せる範囲（config.yml の `releases`）
+
+```yaml
+releases:
+  firmware:
+    keep_latest: 10   # 新しい方から 10 件より前
+    keep_days: 365    # かつ 365 日以上前
+  boards: {}          # 基板はすべて載せる
+```
+
+**両方の条件に当てはまる** FW リリースだけをサイトから外します（10 件より前でも 1 年以内なら載せる、
+1 年以上前でも新しい方から 10 件以内なら載せる）。GitHub Release 自体は削除しません。
+古くなったリリースが外れるよう、`site.yml` は毎週月曜にも実行されます。
 
 ## ローカルで確認する
 
@@ -100,6 +144,7 @@ pip install -r site/requirements.txt
 python site/build.py check      # YAML の検証と紐づけ一覧（まずはこれ）
 python site/build.py kicad      # KiCad 生成物（kicad-cli 9 か docker が必要）
 python site/build.py firmware   # FW ビルド（PICO_SDK_PATH と arm-none-eabi-gcc が必要）
+python site/build.py releases   # GitHub Release を取得（gh コマンドとログインが必要。無ければスキップ）
 python site/build.py render     # HTML を site/_site に出力
 
 python -m http.server -d site/_site 8000   # http://localhost:8000 で確認
@@ -108,6 +153,8 @@ python -m http.server -d site/_site 8000   # http://localhost:8000 で確認
 - `kicad-cli` が PATH に無く docker がある場合は `site/scripts/kicad-cli-docker.sh` を自動で使います
 - 特定の基板・FW だけ: `python site/build.py kicad --board RP23_PWM` / `python site/build.py firmware --fw Res2026ServoPWM --variant M1-8`
 - `kicad` / `firmware` を実行していなくても `render` はできます（その場合は画像・ダウンロードが空になります）
+- リリースの動作確認: `git tag -a fw/<id>/v0.0.1 -m test`（push しない）→ `release-plan --tag ...` →
+  `firmware --fw <id> --version 0.0.1` → `release-package --tag ... --out dist`。終わったら `git tag -d` で消す
 
 ## 初回セットアップ（リポジトリ管理者）
 
@@ -120,9 +167,12 @@ python -m http.server -d site/_site 8000   # http://localhost:8000 で確認
 site/
   build.py            エントリポイント
   config.yml          全体設定（走査対象、除外パターン、カテゴリ、共通ドキュメント）
-  generator/          生成器（collect / kicad / netlist / firmware / render）
+  generator/          生成器（collect / kicad / netlist / firmware / releases / render）
   templates/          ページテンプレート（Jinja2）
   static/             CSS / JS / アイコン
+  cmake/              版数を埋め込む CMake フック（fw_version.cmake）
   scripts/            kicad-cli の Docker ラッパー
-.github/workflows/site.yml   ビルドとデプロイのワークフロー
+.github/workflows/site.yml      サイトのビルドとデプロイ
+.github/workflows/release.yml   タグから GitHub Release を作成
+.github/actions/fw-toolchain/   Pico SDK / PlatformIO の準備（両ワークフロー共通）
 ```

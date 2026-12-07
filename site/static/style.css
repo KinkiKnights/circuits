@@ -238,3 +238,16 @@ details.pins .table-wrap { border: 0; border-radius: 0 0 var(--radius) var(--rad
   .pdf-note { display: none; }
   .table th, .table td { padding: 8px; }
 }
+
+/* ---------- releases ---------- */
+.rel-list { border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
+.rel-item + .rel-item { border-top: 1px solid var(--border); }
+.rel-item > summary { display: flex; gap: .75rem; align-items: baseline; padding: .6rem .9rem; cursor: pointer; list-style-position: inside; }
+.rel-item > summary:hover { background: var(--surface-2); }
+.rel-item .rel-count { margin-left: auto; }
+.rel-body { padding: .2rem .9rem .8rem; }
+.ver { font-family: var(--mono); color: var(--accent); }
+.notes { margin-top: 10px; }
+.notes > summary { cursor: pointer; color: var(--muted); font-size: .9em; }
+.prose.flat { border: 0; box-shadow: none; padding: 8px 0 0; background: transparent; }
+.rel-row { margin: 2px 0; }

@@ -1,0 +1,151 @@
+# タグから GitHub Release を作る
+#
+#   FW   : git tag -a fw/<FW id>/v1.2.0 -m "変更点" && git push origin fw/<FW id>/v1.2.0
+#          → 全バリアントを版数入りでビルドし、.elf/.uf2/.bin/.hex を添付
+#   基板 : git tag -a hw/<基板 id>/V4.1 -m "変更点"  && git push origin hw/<基板 id>/V4.1
+#          → 回路図 PDF・ガーバー ZIP・BOM/CPL・基板画像を添付
+#
+# Release を作ったあと site.yml を master で実行し、サイトのリリース履歴を更新する。
+name: Release
+
+on:
+  push:
+    tags: ["fw/**", "hw/**"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  PYTHON_VERSION: "3.12"
+  PICO_SDK_VERSION: "2.2.0"
+  KICAD_IMAGE: kicad/kicad:9.0
+
+jobs:
+  prepare:
+    name: タグを検証
+    runs-on: ubuntu-24.04
+    outputs:
+      kind: ${{ steps.plan.outputs.kind }}
+      id: ${{ steps.plan.outputs.id }}
+      version: ${{ steps.plan.outputs.version }}
+      title: ${{ steps.plan.outputs.title }}
+      firmware: ${{ steps.plan.outputs.firmware }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: site/requirements.txt
+      - run: pip install -r site/requirements.txt
+      - id: plan
+        run: python site/build.py release-plan --tag "$GITHUB_REF_NAME" >> "$GITHUB_OUTPUT"
+
+  firmware:
+    name: FW ${{ matrix.fw }} (${{ matrix.variant }})
+    needs: prepare
+    if: needs.prepare.outputs.kind == 'fw'
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: true
+      matrix:
+        include: ${{ fromJSON(needs.prepare.outputs.firmware) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: site/requirements.txt
+      - run: pip install -r site/requirements.txt
+      - uses: ./.github/actions/fw-toolchain
+        with:
+          system: ${{ matrix.system }}
+          pico-sdk-version: ${{ env.PICO_SDK_VERSION }}
+      - name: ビルド（版数を埋め込む）
+        run: python site/build.py firmware --fw "${{ matrix.fw }}" --variant "${{ matrix.variant }}" --version "$VERSION"
+        env:
+          VERSION: ${{ needs.prepare.outputs.version }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fw-${{ matrix.key }}
+          path: site/_build/firmware
+          retention-days: 7
+
+  kicad:
+    name: KiCad 生成物
+    needs: prepare
+    if: needs.prepare.outputs.kind == 'hw'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: site/requirements.txt
+      - run: pip install -r site/requirements.txt
+      - run: docker pull "$KICAD_IMAGE"
+      - name: 回路図 PDF・基板画像・ガーバーを生成
+        run: python site/build.py kicad --board "$BOARD" --strict
+        env:
+          BOARD: ${{ needs.prepare.outputs.id }}
+          KICAD_CLI: site/scripts/kicad-cli-docker.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kicad
+          path: site/_build/boards
+          retention-days: 7
+
+  publish:
+    name: GitHub Release を作成
+    needs: [prepare, firmware, kicad]
+    if: ${{ !cancelled() && needs.prepare.result == 'success' && !contains(needs.*.result, 'failure') }}
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write   # Release の作成
+      actions: write    # site.yml の実行
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # リリースノートに前回タグからの git log を使う
+          filter: blob:none
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: site/requirements.txt
+      - run: pip install -r site/requirements.txt
+      - uses: actions/download-artifact@v4
+        if: needs.prepare.outputs.kind == 'fw'
+        with:
+          pattern: fw-*
+          path: site/_build/firmware
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        if: needs.prepare.outputs.kind == 'hw'
+        with:
+          name: kicad
+          path: site/_build/boards
+      - name: 添付ファイルをまとめる
+        run: python site/build.py release-package --tag "$GITHUB_REF_NAME" --out dist
+      - name: Release を作成
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: ${{ needs.prepare.outputs.title }}
+          VERSION: ${{ needs.prepare.outputs.version }}
+        run: |
+          flags=()
+          # 1.2.0-rc1 のようにハイフン付きの版数はプレリリース扱い
+          if [[ "$VERSION" == *-* ]]; then flags+=(--prerelease); fi
+          gh release create "$GITHUB_REF_NAME" dist/* \
+            --title "$TITLE" --notes-file release-notes.md --verify-tag "${flags[@]}"
+      - name: サイトを更新
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run site.yml --ref master

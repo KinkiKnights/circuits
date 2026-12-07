@@ -1,7 +1,7 @@
 name: WS2812 LED 制御 FW（CAN HAT）
 status: active
-summary: WS2812B を CAN 0x025 の指令とボタンで点灯パターン切り替え
+summary: WS2812B の点灯パターンを CAN 0x025 の指令で切り替え
 boards:
   # WS2812 出力 (GPIO19) が CANHAT2 の LED_SIG (J13) と一致
   - id: RP23_CANHAT2
-docs: [PinAssign.md]
+docs: [Manual.md]

@@ -3,7 +3,7 @@ status: active
 summary: CAN 0x200 / 0x201 の角度指令でサーボ 8 台を同時制御
 boards:
   - id: RP23_PWM
-docs: [PinAssign.md]
+docs: [Manual.md]
 build:
   variants:
     - name: M1=0

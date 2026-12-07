@@ -1,25 +1,22 @@
-# 対話で M1 を決めてから CMake 構成（ビルド前に1回）
+# 対話で BOARD_ID を決めてから CMake 構成（ビルド前に1回）
 param(
-    [int]$DefaultM1 = 0
+    [int]$DefaultBoardId = 0
 )
 
 $ErrorActionPreference = "Stop"
 $root = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
 $buildDir = Join-Path $root "build"
 
-$input = Read-Host "Motor index M1 (0-7) [$DefaultM1]"
+$input = Read-Host "BOARD_ID (0-3) [$DefaultBoardId]"
 if ([string]::IsNullOrWhiteSpace($input)) {
-    $m1 = $DefaultM1
+    $id = $DefaultBoardId
 } else {
-    $m1 = [int]$input
+    $id = [int]$input
 }
-if ($m1 -lt 0 -or $m1 -gt 7) {
-    Write-Error "M1 must be 0-7"
-}
-if (($m1 + 1) -gt 7) {
-    Write-Error "M1=$m1 implies M2=$($m1+1); use M1 <= 6"
+if ($id -lt 0 -or $id -gt 3) {
+    Write-Error "BOARD_ID must be 0-3"
 }
 
-Write-Host "Configuring with M1=$m1, M2=$($m1+1)"
-cmake -S $root -B $buildDir -DM1=$m1 -DMOTOR_INDEX_PROMPT=OFF
+Write-Host "Configuring with BOARD_ID=$id (motors $($id*2), $($id*2+1))"
+cmake -S $root -B $buildDir -DBOARD_ID=$id
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }

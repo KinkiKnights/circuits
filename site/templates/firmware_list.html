@@ -8,13 +8,15 @@
 </section>
 <div class="table-wrap">
 <table class="table">
-  <thead><tr><th>ファームウェア</th><th>状態</th><th>対応基板</th><th>ダウンロード</th></tr></thead>
+  <thead><tr><th>ファームウェア</th><th>状態</th><th>対応基板</th><th>最新リリース</th><th>開発版</th></tr></thead>
   <tbody>
   {% for fw in catalog.firmware %}
     <tr>
       <td><a href="{{ fw.id }}/"><strong>{{ fw.name }}</strong></a><div class="muted small"><code>{{ fw.id }}</code></div>{% if fw.summary %}<div class="small">{{ fw.summary }}</div>{% endif %}</td>
       <td>{{ status_badge(fw.status, statuses) }}</td>
       <td>{% for l in fw.boards %}<a class="tag tag-link" href="{{ root }}boards/{{ l.board.id }}/">{{ l.board.id }}</a>{% endfor %}</td>
+      {% set rels = fw_releases[fw.id] %}
+      <td class="nowrap">{% if rels %}<a href="{{ fw.id }}/"><strong>v{{ rels[0].version }}</strong></a><div class="small muted">{{ rels[0].date }}</div>{% else %}<span class="muted small">なし</span>{% endif %}</td>
       <td class="nowrap">
         {% set builds = fw_builds[fw.id] %}
         {% if builds | length == 1 %}{{ fw_download(fw.id, builds[0], root, compact=True) }}

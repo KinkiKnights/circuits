@@ -14,13 +14,12 @@
 
 <div class="board-top">
   <div>
-    <section class="section flush">
-      <h2>ダウンロード</h2>
+    {% macro build_table(list, show_build_col=True) %}
       <div class="table-wrap">
       <table class="table">
-        <thead><tr><th>バリアント</th><th>ファイル</th><th>ビルド</th></tr></thead>
+        <thead><tr><th>バリアント</th><th>ファイル</th>{% if show_build_col %}<th>ビルド</th>{% endif %}</tr></thead>
         <tbody>
-        {% for b in builds %}
+        {% for b in list %}
           <tr>
             <td>{% if b.variant != 'default' %}<code>{{ b.variant_name }}</code>{% else %}標準{% endif %}{% if b.description %}<div class="small muted">{{ b.description }}</div>{% endif %}</td>
             <td>
@@ -31,13 +30,53 @@
               </details>
               {% endif %}
             </td>
-            <td class="small nowrap">{% if b.built_at %}{{ b.built_at[:10] }}<br><code>{{ b.commit[:7] }}</code>{% else %}-{% endif %}</td>
+            {% if show_build_col %}<td class="small nowrap">{% if b.built_at %}{{ b.built_at[:10] }}<br><code>{{ b.commit[:7] }}</code>{% else %}-{% endif %}</td>{% endif %}
           </tr>
         {% endfor %}
         </tbody>
       </table>
       </div>
-      <p class="muted small">master ブランチの最新コミットからビルドした開発版です。</p>
+    {% endmacro %}
+
+    {% if releases %}
+    {% set latest = releases[0] %}
+    <section class="section flush">
+      <div class="section-head">
+        <h2>最新リリース <span class="ver">v{{ latest.version }}</span></h2>
+        <span class="muted small">{{ latest.date }}{% if latest.prerelease %} ・ <span class="badge status-deprecated">プレリリース</span>{% endif %}</span>
+      </div>
+      {{ build_table(latest.builds, False) }}
+      {% if latest.notes_html %}<details class="notes" open><summary>リリースノート</summary><div class="prose flat">{{ latest.notes_html | safe }}</div></details>{% endif %}
+    </section>
+
+    {% if releases | length > 1 %}
+    <section class="section">
+      <h2>過去のリリース</h2>
+      <div class="rel-list">
+      {% for r in releases[1:] %}
+        <details class="rel-item">
+          <summary><strong>v{{ r.version }}</strong><span class="small muted">{{ r.date }}</span>{% if r.prerelease %}<span class="badge">プレリリース</span>{% endif %}<span class="small muted rel-count">{{ r.builds | length }} バリアント</span></summary>
+          <div class="rel-body">
+            {% for b in r.builds %}
+            <div class="btn-row rel-row">{% if b.variant != 'default' %}<code class="small">{{ b.variant_name }}</code>{% endif %}{{ fw_download(fw.id, b, root) }}</div>
+            {% endfor %}
+            {% if r.notes_html %}<div class="prose flat notes">{{ r.notes_html | safe }}</div>{% endif %}
+            {% if r.url %}<p class="small"><a href="{{ r.url }}">GitHub の Release を開く</a></p>{% endif %}
+          </div>
+        </details>
+      {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+    {% if retention.keep_latest or retention.keep_days %}
+    <p class="muted small">{% if retention.keep_latest and retention.keep_days %}新しい方から {{ retention.keep_latest }} 件より前で、かつ {{ retention.keep_days }} 日以上前{% elif retention.keep_latest %}新しい方から {{ retention.keep_latest }} 件より前{% else %}{{ retention.keep_days }} 日以上前{% endif %}のリリースはサイトに載せていません（GitHub の Release には残っています）。</p>
+    {% endif %}
+    {% endif %}
+
+    <section class="section {{ '' if releases else 'flush' }}">
+      <h2>開発版（master）</h2>
+      {{ build_table(builds) }}
+      <p class="muted small">master ブランチの最新コミットからビルドしたものです{% if builds and builds[0].version %}（埋め込み版数 <code>{{ builds[0].version }}</code>）{% endif %}。{% if not releases %}リリースはまだありません。タグ <code>fw/{{ fw.id }}/v1.0.0</code> を push するとリリースが作られます。{% endif %}</p>
     </section>
 
     {% if flash %}

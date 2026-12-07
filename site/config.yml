@@ -46,6 +46,15 @@ kicad:
 firmware:
   pico_sdk_version: "2.2.0"
 
+# GitHub Release（タグ fw/<FW id>/v<版数>、hw/<基板 id>/<リビジョン>）をサイトに載せる範囲。
+# 新しい順に keep_latest 個より前、かつ keep_days 日より前の両方に当てはまるものだけを載せない。
+# 省略した条件は「当てはまらない」扱い（＝その条件では消さない）。GitHub Release 自体は消しません。
+releases:
+  firmware:
+    keep_latest: 10
+    keep_days: 365
+  boards: {}   # 基板はすべて載せる
+
 # 基板に紐づかない共通ドキュメント（リポジトリルートからの相対パス）
 docs:
   - path: FW/DOCS/can_protocol.md

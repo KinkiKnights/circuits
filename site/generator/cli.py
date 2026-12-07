@@ -54,8 +54,37 @@ def cmd_firmware(args) -> int:
             return 1
     else:
         targets = [(f.id, v.slug) for f in cat.firmware for v in f.variants]
-    ok = all([build(cat, fid, vs) for fid, vs in targets])
+    ok = all([build(cat, fid, vs, version=args.version) for fid, vs in targets])
     return 0 if ok else 1
+
+
+def cmd_release_plan(args) -> int:
+    from .releases import ReleaseError, release_plan
+    try:
+        plan = release_plan(_catalog(), args.tag)
+    except ReleaseError as e:
+        print(f"::error::{e}", file=sys.stderr)
+        return 1
+    # GITHUB_OUTPUT にそのまま追記できる key=value 形式
+    for k, v in plan.items():
+        print(f"{k}={v}")
+    return 0
+
+
+def cmd_release_package(args) -> int:
+    from pathlib import Path
+    from .releases import ReleaseError, package
+    try:
+        package(_catalog(), args.tag, Path(args.out).resolve())
+    except ReleaseError as e:
+        print(f"::error::{e}", file=sys.stderr)
+        return 1
+    return 0
+
+
+def cmd_releases(args) -> int:
+    from .releases import fetch
+    return fetch(_catalog())
 
 
 def cmd_render(args) -> int:
@@ -71,7 +100,7 @@ def cmd_render(args) -> int:
 
 def cmd_all(args) -> int:
     rc = cmd_kicad(argparse.Namespace(board=None, strict=False))
-    args.fw, args.variant = None, None
+    args.fw, args.variant, args.version = None, None, None
     rc |= cmd_firmware(args)
     rc |= cmd_render(args)
     return rc
@@ -89,7 +118,16 @@ def main(argv=None) -> int:
     p = sub.add_parser("firmware", help="FW をビルド")
     p.add_argument("--fw", help="FW id（省略時は全部）")
     p.add_argument("--variant", help="バリアント（省略時は全部）")
+    p.add_argument("--version", help="埋め込む版数（省略時は dev-<コミット>）")
     p.set_defaults(func=cmd_firmware)
+    p = sub.add_parser("release-plan", help="リリースタグを検証し、ワークフロー用の情報を出力")
+    p.add_argument("--tag", required=True, help="fw/<FW id>/v<版数> または hw/<基板 id>/<リビジョン>")
+    p.set_defaults(func=cmd_release_plan)
+    p = sub.add_parser("release-package", help="GitHub Release に添付するファイルをまとめる")
+    p.add_argument("--tag", required=True)
+    p.add_argument("--out", default="dist", help="出力先（既定 dist/。リリースノートはその親に出力）")
+    p.set_defaults(func=cmd_release_package)
+    sub.add_parser("releases", help="保持ルールに合う GitHub Release を取得（サイト生成前に実行）").set_defaults(func=cmd_releases)
     sub.add_parser("render", help="HTML を出力").set_defaults(func=cmd_render)
     sub.add_parser("all", help="kicad → firmware → render をまとめて実行").set_defaults(func=cmd_all)
     args = ap.parse_args(argv)

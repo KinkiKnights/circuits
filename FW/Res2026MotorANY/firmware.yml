@@ -4,5 +4,18 @@ status: active
 summary: CAN 0x010 のモーター指令で 2ch を PWM / INA / INB 制御。ボタンで手動の正転・逆転
 boards:
   - id: RP23_VNH7070AY
-docs: [PinAssign.md]
-# ※ BOARD_ID は main.cpp の #define で固定。#ifndef にすればバリアントとして配布できる
+docs: [Manual.md]
+build:
+  variants:
+    - name: BOARD_ID=0
+      description: モーター 0, 1 を担当
+      cmake_args: [-DBOARD_ID=0]
+    - name: BOARD_ID=1
+      description: モーター 2, 3 を担当
+      cmake_args: [-DBOARD_ID=1]
+    - name: BOARD_ID=2
+      description: モーター 4, 5 を担当
+      cmake_args: [-DBOARD_ID=2]
+    - name: BOARD_ID=3
+      description: モーター 6, 7 を担当
+      cmake_args: [-DBOARD_ID=3]

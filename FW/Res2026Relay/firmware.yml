@@ -4,4 +4,4 @@ summary: CAN 0x010 の指令でリレー A/B を切り替えてモーター 2 �
 boards:
   # main.cpp のリレー出力 (GPIO14〜17) が MinimalV4 の PWM1〜4 (J5 / J9) と一致
   - id: RP23_MinimalV4
-docs: [PinAssign.md]
+docs: [Manual.md]
