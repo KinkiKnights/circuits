@@ -1,0 +1,7 @@
+name: メインリレー 4ch / モーター 2 台 FW
+status: active
+summary: CAN 0x011 の指令でリレー 4 個を制御しモーター 2 台を正転・逆転。500ms 無受信で停止
+boards:
+  # main.cpp の FWD/BWD 出力 (GPIO14〜17) が MinimalV4 の PWM1〜4 (J5 / J9) と一致
+  - id: RP23_MinimalV4
+docs: [PinAssign.md]

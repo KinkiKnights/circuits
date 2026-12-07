@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% set section = 'docs' %}
+{% block content %}
+<section class="hero compact">
+  <h1>ドキュメント</h1>
+  <p class="lead">基板に依存しない共通の資料です。</p>
+</section>
+<ul class="doc-list">
+{% for d in docs %}
+  <li><a href="{{ d.slug }}/"><strong>{{ d.title }}</strong><span class="muted small">{{ d.path.as_posix() }}</span></a></li>
+{% endfor %}
+</ul>
+{% endblock %}

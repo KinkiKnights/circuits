@@ -1,0 +1,6 @@
+name: 自己位置推定（オドメトリ）FW
+status: active
+summary: エンコーダ 2ch と BNO055 の値を読み取り、CAN 0x20 / 0x21 で送信
+boards:
+  - id: RP23_Odometer
+docs: [PinAssign.md]

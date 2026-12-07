@@ -1,0 +1,181 @@
+# 基板・FW リリースサイトのビルドと GitHub Pages へのデプロイ
+#
+#   master への push   … KiCad 生成物 + FW ビルド → サイト生成 → Pages にデプロイ
+#   pull request       … 同じビルドを実行して壊れていないか確認（デプロイしない）
+#   手動実行            … Actions タブの「Run workflow」から
+#
+# 事前設定: Settings → Pages → Build and deployment → Source を「GitHub Actions」にする
+name: Release site
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHON_VERSION: "3.12"
+  PICO_SDK_VERSION: "2.2.0"
+  KICAD_IMAGE: kicad/kicad:9.0
+
+jobs:
+  plan:
+    name: メタデータ検証
+    runs-on: ubuntu-24.04
+    outputs:
+      firmware: ${{ steps.matrix.outputs.firmware }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: site/requirements.txt
+      - run: pip install -r site/requirements.txt
+      - name: board.yml / firmware.yml を検証
+        run: python site/build.py check
+      - id: matrix
+        name: FW ビルドマトリクスを作成
+        run: echo "firmware=$(python site/build.py matrix)" >> "$GITHUB_OUTPUT"
+
+  kicad:
+    name: KiCad 生成物
+    needs: plan
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: site/requirements.txt
+      - run: pip install -r site/requirements.txt
+      - run: docker pull "$KICAD_IMAGE"
+      - name: 回路図 PDF・3D レンダ・ネットリストを生成
+        run: python site/build.py kicad --strict
+        env:
+          KICAD_CLI: site/scripts/kicad-cli-docker.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kicad
+          path: site/_build/boards
+          retention-days: 7
+
+  firmware:
+    name: FW ${{ matrix.fw }} (${{ matrix.variant }})
+    needs: plan
+    if: needs.plan.outputs.firmware != '[]'
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.firmware) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: site/requirements.txt
+      - run: pip install -r site/requirements.txt
+
+      # ---- Raspberry Pi Pico SDK ----
+      - name: ARM ツールチェーンをインストール
+        if: matrix.system == 'pico-sdk'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib ninja-build
+      - name: pico-sdk をキャッシュ
+        if: matrix.system == 'pico-sdk'
+        id: sdk-cache
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/pico-sdk
+          key: pico-sdk-${{ env.PICO_SDK_VERSION }}
+      - name: pico-sdk を取得
+        if: matrix.system == 'pico-sdk' && steps.sdk-cache.outputs.cache-hit != 'true'
+        run: |
+          git clone --depth 1 -b "$PICO_SDK_VERSION" https://github.com/raspberrypi/pico-sdk.git "$RUNNER_TEMP/pico-sdk"
+          git -C "$RUNNER_TEMP/pico-sdk" submodule update --init --depth 1 lib/tinyusb
+
+      # ---- PlatformIO ----
+      - name: PlatformIO をインストール
+        if: matrix.system == 'platformio'
+        run: pip install platformio
+
+      - name: ビルド
+        run: python site/build.py firmware --fw "${{ matrix.fw }}" --variant "${{ matrix.variant }}"
+        env:
+          PICO_SDK_PATH: ${{ runner.temp }}/pico-sdk
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fw-${{ matrix.key }}
+          path: site/_build/firmware
+          retention-days: 7
+
+  site:
+    name: サイト生成
+    needs: [plan, kicad, firmware]
+    # FW のビルドに一部失敗しても、失敗を表示したうえでサイトは更新する
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0       # 基板・FW ごとの最終更新日に git log を使う
+          filter: blob:none
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: site/requirements.txt
+      - run: pip install -r site/requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: kicad
+          path: site/_build/boards
+        continue-on-error: true
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: fw-*
+          path: site/_build/firmware
+          merge-multiple: true
+        continue-on-error: true
+      - name: HTML を生成
+        run: python site/build.py render
+      - name: Pages 用にアップロード
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/_site
+      - name: プレビュー用にアップロード
+        if: github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-preview
+          path: site/_site
+          retention-days: 7
+
+  deploy:
+    name: GitHub Pages にデプロイ
+    needs: site
+    if: ${{ !cancelled() && needs.site.result == 'success' && github.event_name != 'pull_request' && github.ref == 'refs/heads/master' }}
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

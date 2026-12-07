@@ -1,0 +1,37 @@
+name: Raspberry Pi CAN HAT 2
+status: active
+category: comm
+mcu: { part: RP2350B, ref: U1 }
+summary: Raspberry Pi 用 CAN HAT。Pi 側と RP2350 側に MCP25625 を 1 個ずつ搭載し、非常停止・リレー・WS2812 制御も行う
+tags: [CAN, MCP25625, Raspberry Pi, WS2812, 非常停止]
+
+peripherals:
+  - name: CAN（RP2350 側）
+    ic: MCP25625
+    bus: SPI1
+    pins: { SCK: GPIO30, MOSI: GPIO31, MISO: GPIO28, CS: GPIO29, INT: GPIO33, RX0BF: GPIO34, RX1BF: GPIO35 }
+  - name: CAN（Raspberry Pi 側）
+    ic: MCP25625
+    bus: Pi SPI0
+    note: Raspberry Pi の 40pin ヘッダ (J9) に直結
+    pins: { SCK: Pi GPIO11, MOSI: Pi GPIO10, MISO: Pi GPIO9, CS: Pi GPIO8 (CE0), INT: Pi GPIO24 }
+  - name: WS2812 LED
+    note: J13 (+5VP / LED_SIG / GND)
+    pins: { LED_SIG: GPIO19 }
+  - name: 非常停止・リレー
+    pins: { EPB_FB: GPIO18, relay1: GPIO24, LED_EPBFB: GPIO1, LED_EPBSOFT: GPIO2, LED_Battery: GPIO3 }
+  - name: デバッグ (UART / SWD)
+    bus: UART1
+    pins: { UART_TX: GPIO20, UART_RX: GPIO21 }
+  - name: ユーザー IO
+    pins: { SW1: GPIO25, SW2: GPIO26, LED1: GPIO45, LED2: GPIO46, LED3: GPIO47 }
+
+connectors:
+  - { ref: J1, name: CAN }
+  - { ref: J2, name: CAN }
+  - { ref: J3, name: デバッグ (SWD / UART) }
+  - { ref: J5, name: 電源入力 }
+  - { ref: J6, name: CAN 終端 }
+  - { ref: J7, name: リレー }
+  - { ref: J9, name: Raspberry Pi 40pin }
+  - { ref: J13, name: WS2812 }

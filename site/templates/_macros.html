@@ -1,0 +1,20 @@
+{% macro status_badge(status, statuses) -%}
+<span class="badge status-{{ status }}">{{ (statuses.get(status) or {}).get('label', status) }}</span>
+{%- endmacro %}
+
+{% macro fw_download(fw_id, build, root, compact=False) -%}
+{% if build.ok is none %}
+<span class="muted small">未ビルド</span>
+{% elif not build.ok %}
+<span class="badge badge-error">ビルド失敗</span>{% if build.log_url %} <a class="small" href="{{ root }}{{ build.log_url }}">ログ</a>{% endif %}
+{% else %}
+  {% set p = build.primary %}
+  {% if p %}<a class="btn btn-primary {% if compact %}btn-sm{% endif %}" href="{{ root }}{{ p.url }}" download>
+    <svg class="icon" aria-hidden="true"><use href="{{ root }}assets/icons.svg#download"></use></svg>{{ p.name.rsplit('.', 1)[1] | upper }}</a>{% endif %}
+  {% if not compact %}
+    {% for f in build.files if f is not sameas p %}
+    <a class="btn btn-ghost btn-sm" href="{{ root }}{{ f.url }}" download>{{ f.name.rsplit('.', 1)[1] | upper }}</a>
+    {% endfor %}
+  {% endif %}
+{% endif %}
+{%- endmacro %}

@@ -1,0 +1,42 @@
+# 基板メタ情報（書き方は site/README.md）
+name: RP2350 最小構成基板 V4
+status: active
+category: mcu
+revision: V4.0
+mcu: { part: RP2350B, ref: U1 }
+summary: CAN・PWM×4・ADC・I2C×2 と 28 ピン拡張ヘッダを備えた RP2350B 汎用基板
+tags: [CAN, MCP25625, I2C, ADC, PWM]
+
+peripherals:
+  - name: CAN
+    ic: MCP25625
+    bus: SPI1
+    note: J2 / J4 (XH4) に CAN_H / CAN_L。J6 で終端抵抗を有効化
+    pins: { SCK: GPIO30, MOSI: GPIO31, MISO: GPIO28, CS: GPIO29, INT: GPIO33, RX0BF: GPIO34, RX1BF: GPIO35 }
+  - name: デバッグ (UART / SWD)
+    bus: UART1
+    note: J3 にまとめて出ています
+    pins: { UART_TX: GPIO20, UART_RX: GPIO21, SWCLK: SWCLK, SWDIO: SWDIO }
+  - name: PWM 出力
+    note: J5 (PWM1/2)・J9 (PWM3/4)
+    pins: { PWM1: GPIO14, PWM2: GPIO15, PWM3: GPIO16, PWM4: GPIO17 }
+  - name: I2C
+    note: J11 (I2C0)・J12 (I2C1)
+    pins: { I2C0_SDA: GPIO4, I2C0_SCL: GPIO5, I2C1_SDA: GPIO6, I2C1_SCL: GPIO7 }
+  - name: ADC
+    note: AD1/AD2 は J10、AD1〜AD8 は拡張ヘッダ J1
+    pins: { AD1: GPIO40, AD2: GPIO41, AD3: GPIO42, AD4: GPIO43, AD5: GPIO44, AD6: GPIO45, AD7: GPIO46, AD8: GPIO47 }
+  - name: ユーザー IO
+    pins: { SW1: GPIO23, SW2: GPIO24, LED1: GPIO26, LED2: GPIO25, LED3: GPIO27 }
+
+connectors:
+  - { ref: J1, name: 拡張ヘッダ (2×14) }
+  - { ref: J2, name: CAN }
+  - { ref: J3, name: デバッグ (SWD / UART) }
+  - { ref: J4, name: CAN }
+  - { ref: J5, name: PWM1/2 }
+  - { ref: J6, name: CAN 終端 }
+  - { ref: J9, name: PWM3/4 }
+  - { ref: J10, name: ADC }
+  - { ref: J11, name: I2C0 }
+  - { ref: J12, name: I2C1 }

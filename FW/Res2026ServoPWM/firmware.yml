@@ -1,0 +1,14 @@
+name: PWM サーボ 8ch FW
+status: active
+summary: CAN 0x200 / 0x201 の角度指令でサーボ 8 台を同時制御
+boards:
+  - id: RP23_PWM
+docs: [PinAssign.md]
+build:
+  variants:
+    - name: M1=0
+      description: サーボ 0〜7 を担当（CAN 0x200）
+      cmake_args: [-DM1=0]
+    - name: M1=8
+      description: サーボ 8〜15 を担当（CAN 0x201）
+      cmake_args: [-DM1=8]

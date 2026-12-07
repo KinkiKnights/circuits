@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% set section = 'matrix' %}
+{% block content %}
+<section class="hero compact">
+  <h1>基板 × ファームウェア 対応表</h1>
+  <p class="lead">firmware.yml の <code>boards</code> から自動生成しています。</p>
+</section>
+{% set fws = catalog.firmware %}
+<div class="table-wrap">
+<table class="table matrix">
+  <thead>
+    <tr><th>基板</th>{% for f in fws %}<th class="vert"><a href="{{ root }}firmware/{{ f.id }}/" title="{{ f.name }}"><span>{{ f.id }}</span></a></th>{% endfor %}</tr>
+  </thead>
+  <tbody>
+  {% for b in catalog.boards %}
+    <tr>
+      <th><a href="{{ root }}boards/{{ b.id }}/">{{ b.id }}</a><div class="muted small">{{ b.name }}</div></th>
+      {% for f in fws %}
+        {% set link = b.firmware | selectattr('firmware.id', 'equalto', f.id) | first %}
+        <td class="cell {{ 'on' if link else '' }}">{% if link %}<span title="{{ link.revisions | join(', ') if link.revisions else 'すべてのリビジョン' }}">●</span>{% endif %}</td>
+      {% endfor %}
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endblock %}

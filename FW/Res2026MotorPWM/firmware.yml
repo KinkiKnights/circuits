@@ -1,0 +1,7 @@
+name: 2ch モーター PWM 出力 FW
+status: active
+summary: CAN 0x010 の指令でモーター 2 台分の PWM A/B を出力（外付けドライバ用）
+boards:
+  # main.cpp の PWM 出力 (GPIO14〜17) が MinimalV4 の PWM1〜4 (J5 / J9) と一致
+  - id: RP23_MinimalV4
+docs: [PinAssign.md]

@@ -1,0 +1,56 @@
+# リリースサイト全体設定
+# 基板・FW ごとの情報は各ディレクトリの board.yml / firmware.yml に書きます。
+# 書き方は site/README.md を参照してください。
+
+site:
+  title: KINKI KNIGHTS Circuits
+  description: 基板とファームウェアのリリースサイト
+  # ソースへのリンク先（リポジトリが Private の場合はメンバーのみ閲覧可）
+  repo_url: https://github.com/kinkiknights/circuits
+  branch: master
+
+scan:
+  # board.yml / firmware.yml を探すディレクトリ
+  boards: [RP_Board, ST_Board, ESP_Board, EX_Board]
+  firmware: [FW]
+  # 除外するパス（glob。リポジトリルートからの相対パス）
+  exclude:
+    - "**/Archive/**"
+    - "**/old/**"
+    - "**/*コピー*"
+    - "**/＿＿＿*"
+    - "**/*-backups/**"
+
+# 基板のカテゴリ（board.yml の category に指定）
+categories:
+  mcu: { label: マイコン基板 }
+  driver: { label: モータードライバ }
+  io: { label: IO・センサ }
+  comm: { label: 通信 }
+  power: { label: 電源・リレー }
+  ex: { label: 変換・中継基板 }
+
+# ステータス表示
+statuses:
+  active: { label: 現役 }
+  deprecated: { label: 非推奨 }
+  archived: { label: アーカイブ }
+
+kicad:
+  docker_image: kicad/kicad:9.0
+  render:
+    width: 1600
+    height: 1200
+    quality: basic   # basic / high（high は時間がかかる）
+
+firmware:
+  pico_sdk_version: "2.2.0"
+
+# 基板に紐づかない共通ドキュメント（リポジトリルートからの相対パス）
+docs:
+  - path: FW/DOCS/can_protocol.md
+    title: CAN 通信プロトコル
+  - path: Docs/Emergency.md
+    title: 非常停止基板 設計資料
+  - path: Docs/Relay.md
+    title: リレー基板 設計資料

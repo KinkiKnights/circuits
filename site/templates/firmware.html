@@ -1,0 +1,78 @@
+{% extends "base.html" %}
+{% from "_macros.html" import status_badge, fw_download %}
+{% set section = 'firmware' %}
+{% block content %}
+<nav class="breadcrumb"><a href="{{ root }}firmware/">ファームウェア</a> / <span>{{ fw.id }}</span></nav>
+
+<header class="page-head">
+  <div>
+    <div class="card-meta">{{ status_badge(fw.status, statuses) }}<span class="muted">{{ system_label }}</span></div>
+    <h1>{{ fw.name }}</h1>
+    {% if fw.summary %}<p class="lead">{{ fw.summary }}</p>{% endif %}
+  </div>
+</header>
+
+<div class="board-top">
+  <div>
+    <section class="section flush">
+      <h2>ダウンロード</h2>
+      <div class="table-wrap">
+      <table class="table">
+        <thead><tr><th>バリアント</th><th>ファイル</th><th>ビルド</th></tr></thead>
+        <tbody>
+        {% for b in builds %}
+          <tr>
+            <td>{% if b.variant != 'default' %}<code>{{ b.variant_name }}</code>{% else %}標準{% endif %}{% if b.description %}<div class="small muted">{{ b.description }}</div>{% endif %}</td>
+            <td>
+              <div class="btn-row">{{ fw_download(fw.id, b, root) }}</div>
+              {% if b.ok %}
+              <details class="hashes"><summary class="small">サイズ・SHA256</summary>
+                <table class="mini">{% for f in b.files %}<tr><th>{{ f.name }}</th><td class="small">{{ f.size | size }}</td><td><code class="hash">{{ f.sha256 }}</code></td></tr>{% endfor %}</table>
+              </details>
+              {% endif %}
+            </td>
+            <td class="small nowrap">{% if b.built_at %}{{ b.built_at[:10] }}<br><code>{{ b.commit[:7] }}</code>{% else %}-{% endif %}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      </div>
+      <p class="muted small">master ブランチの最新コミットからビルドした開発版です。</p>
+    </section>
+
+    {% if flash %}
+    <section class="section">
+      <h2>書き込み方法（{{ flash.title }}）</h2>
+      <ol class="steps">{% for s in flash.steps %}<li>{{ s }}</li>{% endfor %}</ol>
+      {% if flash.note %}<p class="muted small">{{ flash.note }}</p>{% endif %}
+    </section>
+    {% endif %}
+  </div>
+
+  <aside class="side">
+    <dl class="spec">
+      <dt>FW ID</dt><dd><code>{{ fw.id }}</code></dd>
+      <dt>ビルド方式</dt><dd>{{ system_label }}</dd>
+      {% if fw.last_updated %}<dt>最終更新</dt><dd>{{ fw.last_updated }}</dd>{% endif %}
+      <dt>ソース</dt><dd><a href="{{ source_url }}" rel="noopener">{{ fw.dir.as_posix() }}</a></dd>
+    </dl>
+    <h2 class="side-title">対応基板</h2>
+    <ul class="board-links">
+    {% for link in fw.boards %}
+      {% set bi = board_info[link.board.id] %}
+      <li><a href="{{ root }}boards/{{ link.board.id }}/">
+        {% if bi.images.top %}<img src="{{ root }}boards/{{ link.board.id }}/{{ bi.images.top }}" alt="" loading="lazy">{% endif %}
+        <span><strong>{{ link.board.name }}</strong><br><span class="muted small"><code>{{ link.board.id }}</code>{% if link.revisions %} ・ {{ link.revisions | join(', ') }}{% endif %}</span>{% if link.note %}<br><span class="small note">{{ link.note }}</span>{% endif %}</span>
+      </a></li>
+    {% endfor %}
+    </ul>
+  </aside>
+</div>
+
+{% for d in docs_html %}
+<section class="section prose">
+  <div class="section-head"><h2>{{ d.name }}</h2><a class="small" href="{{ d.url }}" rel="noopener">ソースを見る</a></div>
+  {{ d.html | safe }}
+</section>
+{% endfor %}
+{% endblock %}

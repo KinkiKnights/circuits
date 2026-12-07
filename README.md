@@ -1,4 +1,9 @@
 # KINKI KNIGHTS 基板リポジトリ
+
+> **リリースサイト**: 基板・FW の情報（回路図 PDF、ペリフェラル、製造データ、FW バイナリ）は
+> GitHub Pages で公開しています。基板ディレクトリに `board.yml`、FW ディレクトリに `firmware.yml` を置くと
+> 自動で掲載されます。書き方は [site/README.md](./site/README.md) を参照してください。
+
 - download_lib：外部シンボル・フットプリントライブラリ
 - EX_Board：マイコンを搭載しない変換基板
 - RP_Board：RP系マイコンの基板

@@ -1,0 +1,6 @@
+name: 無線 CAN ブリッジ FW
+status: active
+summary: ESP32-S3 からの 9 バイトシリアルフレームを CAN 0x10 / 0x11 に変換して送信
+boards:
+  - id: RP23_WirelessCAN
+docs: [PinAssign.md]

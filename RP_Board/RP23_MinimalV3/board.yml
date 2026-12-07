@@ -1,0 +1,22 @@
+name: RP2350 最小構成基板 V3
+status: deprecated
+category: mcu
+revision: V3
+mcu: { part: RP2350B, ref: U1 }
+summary: CAN・PWM×4・ADC×8 と 28 ピン拡張ヘッダを備えた RP2350B 汎用基板（後継は V4）
+tags: [CAN, MCP25625, ADC, PWM]
+
+peripherals:
+  - name: CAN
+    ic: MCP25625
+    bus: SPI1
+    pins: { SCK: GPIO30, MOSI: GPIO31, MISO: GPIO28, CS: GPIO29, INT: GPIO33, RX0BF: GPIO34, RX1BF: GPIO35 }
+  - name: デバッグ (UART / SWD)
+    bus: UART1
+    pins: { UART_TX: GPIO20, UART_RX: GPIO21 }
+  - name: PWM 出力
+    pins: { PWM1: GPIO14, PWM2: GPIO15, PWM3: GPIO16, PWM4: GPIO17 }
+  - name: ADC
+    pins: { AD1: GPIO40, AD2: GPIO41, AD3: GPIO42, AD4: GPIO43, AD5: GPIO44, AD6: GPIO45, AD7: GPIO46, AD8: GPIO47 }
+  - name: ユーザー IO
+    pins: { SW1: GPIO23, SW2: GPIO24, LED1: GPIO26, LED2: GPIO25, LED3: GPIO27 }

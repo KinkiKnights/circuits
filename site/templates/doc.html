@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% set section = 'docs' %}
+{% block content %}
+<nav class="breadcrumb"><a href="{{ root }}docs/">ドキュメント</a> / <span>{{ doc.title }}</span></nav>
+<article class="section prose">
+  <div class="section-head"><span></span><a class="small" href="{{ source_url }}" rel="noopener">ソースを見る</a></div>
+  {{ html | safe }}
+</article>
+{% endblock %}

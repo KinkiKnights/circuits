@@ -1,0 +1,213 @@
+{% extends "base.html" %}
+{% from "_macros.html" import status_badge, fw_download %}
+{% set section = 'boards' %}
+{% block content %}
+<nav class="breadcrumb"><a href="{{ root }}">基板</a> / <span>{{ board.id }}</span></nav>
+
+<header class="page-head">
+  <div>
+    <div class="card-meta">
+      {{ status_badge(board.status, statuses) }}
+      <span class="muted">{{ (categories.get(board.category) or {}).get('label', board.category) }}</span>
+    </div>
+    <h1>{{ board.name }}</h1>
+    {% if board.summary %}<p class="lead">{{ board.summary }}</p>{% endif %}
+  </div>
+</header>
+
+<div class="board-top">
+  <div class="gallery">
+    {% if info.images %}
+    <div class="gallery-main">
+      {% for side, url in info.images.items() %}
+      <figure class="gallery-item" data-side="{{ side }}" {% if not loop.first %}hidden{% endif %}>
+        <img src="{{ url }}" alt="{{ board.name }}（{{ '表' if side == 'top' else '裏' }}面）">
+      </figure>
+      {% endfor %}
+    </div>
+    {% if info.images | length > 1 %}
+    <div class="seg" role="group" aria-label="表示する面">
+      {% for side in info.images %}<button type="button" class="seg-btn" data-show-side="{{ side }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ '表面' if side == 'top' else '裏面' }}</button>{% endfor %}
+    </div>
+    {% endif %}
+    {% else %}
+    <div class="no-image large">基板画像はまだ生成されていません</div>
+    {% endif %}
+  </div>
+
+  <aside class="side">
+    <dl class="spec">
+      <dt>基板 ID</dt><dd><code>{{ board.id }}</code></dd>
+      {% if board.revision %}<dt>リビジョン</dt><dd>{{ board.revision }}</dd>{% endif %}
+      {% if board.mcu_part or info.mcus %}<dt>MCU</dt><dd>{{ board.mcu_part or (info.mcus | map(attribute='part') | join(', ')) }}</dd>{% endif %}
+      {% if board.tags %}<dt>タグ</dt><dd>{% for t in board.tags %}<span class="tag">{{ t }}</span>{% endfor %}</dd>{% endif %}
+      {% if board.last_updated %}<dt>最終更新</dt><dd>{{ board.last_updated }}</dd>{% endif %}
+      <dt>ソース</dt><dd><a href="{{ source_url }}" rel="noopener">{{ board.dir.as_posix() }}</a></dd>
+    </dl>
+    <h2 class="side-title">ダウンロード</h2>
+    {% if info.downloads %}
+    <ul class="dl-list">
+      {% for d in info.downloads %}
+      <li><a href="{{ d.url }}" download>
+        <svg class="icon" aria-hidden="true"><use href="{{ root }}assets/icons.svg#{{ d.icon }}"></use></svg>
+        <span>{{ d.label }}</span><span class="muted small">{{ d.size | size }}</span></a></li>
+      {% endfor %}
+    </ul>
+    {% else %}<p class="muted">ダウンロードできるファイルはありません。</p>{% endif %}
+  </aside>
+</div>
+
+<nav class="toc" aria-label="ページ内リンク">
+  <a href="#firmware">対応ファームウェア</a>
+  {% if info.schematic %}<a href="#schematic">回路図</a>{% endif %}
+  {% if board.peripherals or info.mcus %}<a href="#peripherals">ペリフェラル</a>{% endif %}
+  {% if info.connectors %}<a href="#connectors">コネクタ</a>{% endif %}
+  {% if info.bom %}<a href="#bom">部品表</a>{% endif %}
+  {% if desc_html %}<a href="#description">説明</a>{% endif %}
+</nav>
+
+<section id="firmware" class="section">
+  <h2>対応ファームウェア</h2>
+  {% if board.firmware %}
+  <div class="table-wrap">
+  <table class="table">
+    <thead><tr><th>ファームウェア</th><th class="hide-sm">状態</th><th class="hide-sm">対応リビジョン</th><th>バリアント</th><th>ダウンロード</th></tr></thead>
+    <tbody>
+    {% for link in board.firmware %}
+      {% set fw = link.firmware %}
+      {% for build in fw_builds[fw.id] %}
+      <tr>
+        {% if loop.first %}
+        <td rowspan="{{ loop.length }}"><a href="{{ root }}firmware/{{ fw.id }}/"><strong>{{ fw.name }}</strong></a><div class="muted small"><code>{{ fw.id }}</code></div>{% if fw.summary %}<div class="small">{{ fw.summary }}</div>{% endif %}{% if link.note %}<div class="small note">{{ link.note }}</div>{% endif %}</td>
+        <td rowspan="{{ loop.length }}" class="hide-sm">{{ status_badge(fw.status, statuses) }}</td>
+        <td rowspan="{{ loop.length }}" class="hide-sm">{{ link.revisions | join(', ') if link.revisions else 'すべて' }}</td>
+        {% endif %}
+        <td>{% if build.variant != 'default' %}<code>{{ build.variant_name }}</code>{% if build.description %}<div class="small muted">{{ build.description }}</div>{% endif %}{% else %}<span class="muted">-</span>{% endif %}</td>
+        <td class="nowrap">{{ fw_download(fw.id, build, root, compact=True) }}</td>
+      </tr>
+      {% endfor %}
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  {% else %}
+  <p class="muted">この基板に紐づいたファームウェアはまだありません。FW ディレクトリの firmware.yml の <code>boards</code> に <code>{{ board.id }}</code> を追加すると表示されます。</p>
+  {% endif %}
+</section>
+
+{% if info.schematic %}
+<section id="schematic" class="section">
+  <div class="section-head">
+    <h2>回路図</h2>
+    <div class="actions">
+      <a class="btn btn-ghost btn-sm" href="{{ info.schematic }}" target="_blank" rel="noopener">新しいタブで開く</a>
+      <a class="btn btn-ghost btn-sm" href="{{ info.schematic }}" download>ダウンロード</a>
+    </div>
+  </div>
+  <div class="pdf-frame">
+    <iframe src="{{ info.schematic }}#view=FitH" title="{{ board.name }} 回路図" loading="lazy"></iframe>
+  </div>
+  <p class="muted small pdf-note">PDF が表示されない場合は「新しいタブで開く」を使ってください。</p>
+</section>
+{% endif %}
+
+{% if board.peripherals or info.mcus %}
+<section id="peripherals" class="section">
+  <h2>ペリフェラル</h2>
+  {% if board.peripherals %}
+  <div class="periph-grid">
+    {% for p in board.peripherals %}
+    <div class="periph">
+      <div class="periph-head">
+        <h3>{{ p.name }}</h3>
+        {% if p.ic %}<span class="tag tag-mcu">{{ p.ic }}</span>{% endif %}
+        {% if p.bus %}<span class="tag">{{ p.bus }}</span>{% endif %}
+      </div>
+      {% if p.note %}<p class="small">{{ p.note }}</p>{% endif %}
+      {% if p.pins %}
+      <table class="mini">
+        {% for sig, gpio in p.pins.items() %}<tr><th>{{ sig }}</th><td><code>{{ gpio }}</code></td></tr>{% endfor %}
+      </table>
+      {% endif %}
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  {% for m in info.mcus %}
+  <details class="pins" {% if not board.peripherals %}open{% endif %}>
+    <summary>
+      <span><strong>{{ m.part }}</strong>（{{ m.ref }}）のピン割り当て</span>
+      <span class="muted small">回路図から自動抽出・接続済み {{ m.used }} / {{ m.pins | length }} ピン</span>
+    </summary>
+    <div class="pins-tools">
+      <input type="search" class="search search-sm" placeholder="GPIO 名・ネット名で絞り込み" data-pin-filter>
+      <label class="toggle"><input type="checkbox" data-show-unconnected> 未接続ピンも表示</label>
+    </div>
+    <div class="table-wrap">
+    <table class="table table-pins">
+      <thead><tr><th>ピン</th><th>機能</th><th>ネット</th><th>接続先</th></tr></thead>
+      <tbody>
+      {% for p in m.pins %}
+        <tr class="{{ 'unconnected' if p.unconnected else '' }}" {% if p.unconnected %}hidden{% endif %}>
+          <td class="num">{{ p.pin }}</td>
+          <td><code>{{ p.function or '-' }}</code></td>
+          <td>{% if p.unconnected %}<span class="muted">未接続</span>{% elif p.auto_named %}<span class="muted" title="ネット名なし">{{ p.net }}</span>{% else %}<strong>{{ p.net }}</strong>{% endif %}</td>
+          <td class="small">{{ p.connected_to[:8] | join(', ') }}{% if p.connected_to | length > 8 %} ほか{{ p.connected_to | length - 8 }}件{% endif %}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    </div>
+  </details>
+  {% endfor %}
+</section>
+{% endif %}
+
+{% if info.connectors %}
+<section id="connectors" class="section">
+  <h2>コネクタ</h2>
+  <div class="conn-grid">
+  {% for c in info.connectors %}
+    <div class="conn">
+      <div class="periph-head">
+        <h3>{{ c.ref }}{% if c.name %} <span class="conn-name">{{ c.name }}</span>{% endif %}</h3>
+        <span class="tag">{{ c.value }}</span>
+      </div>
+      <p class="muted small">{{ c.footprint }}</p>
+      {% if c.note %}<p class="small note">{{ c.note }}</p>{% endif %}
+      <table class="mini">
+        <thead><tr><th>#</th><th>ネット</th></tr></thead>
+        {% for p in c.pins %}<tr><td class="num">{{ p.pin }}</td><td>{% if p.unconnected %}<span class="muted">NC</span>{% elif p.auto_named %}<span class="muted" title="{{ p.net }}">→ {{ p.connected_to[:2] | join(', ') }}</span>{% else %}{{ p.net }}{% endif %}</td></tr>{% endfor %}
+      </table>
+    </div>
+  {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if info.bom %}
+<section id="bom" class="section">
+  <details>
+    <summary><h2 class="inline">部品表（BOM）</h2> <span class="muted small">{{ info.bom | length }} 種類 / {{ info.bom | sum(attribute='qty') }} 点・回路図から自動生成</span></summary>
+    <div class="table-wrap">
+    <table class="table">
+      <thead><tr><th>リファレンス</th><th>値</th><th>フットプリント</th><th class="num">数量</th>{% if info.bom | selectattr('lcsc') | list %}<th>LCSC</th>{% endif %}</tr></thead>
+      <tbody>
+      {% for l in info.bom %}
+        <tr {% if l.dnp %}class="dnp"{% endif %}><td>{{ l.refs | join(', ') }}</td><td>{{ l.value }}{% if l.dnp %} <span class="badge">DNP</span>{% endif %}</td><td class="small">{{ l.footprint }}</td><td class="num">{{ l.qty }}</td>{% if info.bom | selectattr('lcsc') | list %}<td>{{ l.lcsc }}</td>{% endif %}</tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    </div>
+  </details>
+</section>
+{% endif %}
+
+{% if desc_html %}
+<section id="description" class="section prose">
+  <h2>説明</h2>
+  {{ desc_html | safe }}
+</section>
+{% endif %}
+{% endblock %}

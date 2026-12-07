@@ -41,3 +41,9 @@ Thumbs.db
 # その他プロジェクトごとの一時出力
 *.zip
 *.tar.gz
+
+# リリースサイトの生成物（CI で毎回作り直す）
+site/_build/
+site/_site/
+__pycache__/
+*.pyc

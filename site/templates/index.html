@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% from "_macros.html" import status_badge %}
+{% set section = 'boards' %}
+{% block content %}
+<section class="hero">
+  <h1>基板カタログ</h1>
+  <p class="lead">{{ site.description }}。基板ごとに回路図・ペリフェラル情報・製造データ・対応ファームウェアを確認・ダウンロードできます。</p>
+  <div class="stats">
+    <div><strong>{{ catalog.boards | length }}</strong><span>基板</span></div>
+    <div><strong>{{ catalog.firmware | length }}</strong><span>ファームウェア</span></div>
+  </div>
+</section>
+
+<div class="toolbar" id="board-filter">
+  <input type="search" class="search" placeholder="基板名・タグ・MCU で検索" data-filter-text aria-label="基板を検索">
+  <div class="chips" role="group" aria-label="カテゴリ">
+    <button type="button" class="chip" data-filter-cat="" aria-pressed="true">すべて</button>
+    {% for key, c in categories.items() if catalog.boards | selectattr('category', 'equalto', key) | list %}
+    <button type="button" class="chip" data-filter-cat="{{ key }}" aria-pressed="false">{{ c.label }}</button>
+    {% endfor %}
+  </div>
+  <label class="toggle"><input type="checkbox" data-filter-archived> アーカイブ・非推奨も表示</label>
+</div>
+
+<div class="card-grid" id="board-grid">
+{% for b in catalog.boards %}
+  {% set info = board_info[b.id] %}
+  <a class="card board-card" href="boards/{{ b.id }}/"
+     data-cat="{{ b.category }}" data-status="{{ b.status }}"
+     data-text="{{ [b.id, b.name, b.summary, b.mcu_part, b.revision, b.tags | join(' '), b.firmware | map(attribute='firmware.name') | join(' ')] | join(' ') | lower }}">
+    <div class="card-media">
+      {% if info.images.top %}<img src="boards/{{ b.id }}/{{ info.images.top }}" alt="{{ b.name }} の基板画像" loading="lazy">
+      {% else %}<div class="no-image">画像なし</div>{% endif %}
+    </div>
+    <div class="card-body">
+      <div class="card-meta">
+        {{ status_badge(b.status, statuses) }}
+        <span class="muted small">{{ (categories.get(b.category) or {}).get('label', b.category) }}</span>
+        {% if b.revision %}<span class="muted small">{{ b.revision }}</span>{% endif %}
+      </div>
+      <h2 class="card-title">{{ b.name }}</h2>
+      <p class="card-id"><code>{{ b.id }}</code></p>
+      {% if b.summary %}<p class="card-summary">{{ b.summary }}</p>{% endif %}
+      <div class="card-foot">
+        {% if b.mcu_part %}<span class="tag tag-mcu">{{ b.mcu_part }}</span>{% endif %}
+        {% for t in b.tags[:4] %}<span class="tag">{{ t }}</span>{% endfor %}
+        <span class="fw-count" title="対応ファームウェア数">FW {{ b.firmware | length }}</span>
+      </div>
+    </div>
+  </a>
+{% endfor %}
+</div>
+<p class="empty" id="board-empty" hidden>条件に一致する基板はありません。</p>
+{% endblock %}

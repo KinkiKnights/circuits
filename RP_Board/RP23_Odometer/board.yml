@@ -1,0 +1,36 @@
+name: 自己位置推定（オドメトリ）基板
+status: active
+category: io
+mcu: { part: RP2350B, ref: U1 }
+summary: エンコーダ 2ch と BNO055 ジャイロで自己位置を推定する基板
+tags: [CAN, MCP25625, エンコーダ, BNO055, I2C]
+
+peripherals:
+  - name: CAN
+    ic: MCP25625
+    bus: SPI1
+    pins: { SCK: GPIO30, MOSI: GPIO31, MISO: GPIO28, CS: GPIO29, INT: GPIO33 }
+  - name: エンコーダ
+    ic: SN74LVC14A
+    note: J7 (ENC1)・J9 (ENC2)
+    pins: { ENC1A: GPIO6, ENC1B: GPIO7, ENC2A: GPIO4, ENC2B: GPIO5 }
+  - name: エンコーダ状態 LED
+    pins: { ENC1_FWD: GPIO8, ENC1_REV: GPIO9, ENC2_FWD: GPIO2, ENC2_REV: GPIO3 }
+  - name: ジャイロ (BNO055)
+    bus: I2C1
+    note: J5
+    pins: { SDA: GPIO46, SCL: GPIO47, RST: GPIO45, LED_RX: GPIO0, LED_RUN: GPIO1 }
+  - name: デバッグ (UART / SWD)
+    bus: UART1
+    pins: { UART_TX: GPIO20, UART_RX: GPIO21 }
+  - name: ユーザー IO
+    pins: { SW1: GPIO23, SW2: GPIO24, LED1: GPIO26, LED2: GPIO25, LED3: GPIO27 }
+
+connectors:
+  - { ref: J1, name: CAN }
+  - { ref: J2, name: CAN }
+  - { ref: J3, name: デバッグ (SWD / UART) }
+  - { ref: J5, name: BNO055 }
+  - { ref: J6, name: CAN 終端 }
+  - { ref: J7, name: エンコーダ1 }
+  - { ref: J9, name: エンコーダ2 }

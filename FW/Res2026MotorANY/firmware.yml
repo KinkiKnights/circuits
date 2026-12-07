@@ -1,0 +1,8 @@
+# FW メタ情報（書き方は site/README.md）
+name: 2ch モータードライバ FW（VNH7070AY）
+status: active
+summary: CAN 0x010 のモーター指令で 2ch を PWM / INA / INB 制御。ボタンで手動の正転・逆転
+boards:
+  - id: RP23_VNH7070AY
+docs: [PinAssign.md]
+# ※ BOARD_ID は main.cpp の #define で固定。#ifndef にすればバリアントとして配布できる
