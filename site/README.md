@@ -134,6 +134,22 @@ releases:
 1 年以上前でも新しい方から 10 件以内なら載せる）。GitHub Release 自体は削除しません。
 古くなったリリースが外れるよう、`site.yml` は毎週月曜にも実行されます。
 
+## Debug Probe 接続テスト（試作）
+
+`tools/probe/` のページから、Chrome / Edge の WebUSB で Raspberry Pi Debug Probe（CMSIS-DAP v2）に接続し、
+RP2350 のチップ情報と、書き込まれている FW（binary_info のプログラム名・版数）を読み出せます。
+「照合する」でフラッシュの内容をサイトの .bin と SHA-256 で比べ、どの FW・版が書かれているかを調べます。
+書き込みはまだできません。
+
+| ファイル | 内容 |
+|---|---|
+| `static/probe/cmsis-dap.js` | WebUSB 上の CMSIS-DAP コマンド |
+| `static/probe/adi.js` | SWD 接続、ADIv6（DPv3）の AP アクセス、ROM テーブル、MEM-AP |
+| `static/probe/rp2350.js` | チップ ID・コアの状態・binary_info・照合 |
+| `tests/probe-mock.js` / `tests/probe_test.cjs` | 模擬プローブでの動作確認（`node site/tests/probe_test.cjs`、render 後に実行） |
+
+模擬プローブのテストはパケットの組み立てや解析の確認用で、実機の確認の代わりにはなりません。
+
 ## ローカルで確認する
 
 リポジトリのルートで実行します。

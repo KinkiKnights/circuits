@@ -251,3 +251,17 @@ details.pins .table-wrap { border: 0; border-radius: 0 0 var(--radius) var(--rad
 .notes > summary { cursor: pointer; color: var(--muted); font-size: .9em; }
 .prose.flat { border: 0; box-shadow: none; padding: 8px 0 0; background: transparent; }
 .rel-row { margin: 2px 0; }
+
+/* ---------- Debug Probe 接続テスト ---------- */
+.probe-toolbar { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-top: 12px; }
+.probe-toolbar select { margin-left: 4px; font: inherit; padding: 3px 6px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.probe-status { margin: 10px 0 0; padding: 8px 12px; border-radius: 8px; background: var(--surface-2); font-size: .9em; }
+.probe-status.ok { background: var(--accent-weak); color: var(--accent-strong); }
+.probe-status.warn { background: var(--warn-weak); color: var(--warn); }
+.probe-status.error { background: var(--error-weak); color: var(--error); }
+.probe-warn { margin: 0 0 16px; padding: 10px 14px; border-radius: 8px; background: var(--warn-weak); color: var(--warn); }
+.probe-log { max-height: 320px; overflow: auto; font-family: var(--mono); font-size: .8em; background: var(--surface-2); padding: 10px; border-radius: 8px; white-space: pre-wrap; word-break: break-all; }
+.probe-help { padding-left: 1.2em; }
+.probe-help li { margin: 6px 0; }
+#probe-progress { width: 200px; }

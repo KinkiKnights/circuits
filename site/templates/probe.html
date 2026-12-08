@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+{% set section = 'firmware' %}
+{% block content %}
+<nav class="breadcrumb"><a href="{{ root }}firmware/">ファームウェア</a> / <span>Debug Probe 接続テスト</span></nav>
+<div class="page-head">
+  <span class="badge status-deprecated">試作</span>
+  <h1>Debug Probe 接続テスト</h1>
+  <p class="lead">ブラウザから Raspberry Pi Debug Probe（CMSIS-DAP）経由で RP2350 に接続し、チップの情報と書き込まれている FW を読み出します。書き込みはまだできません（読み出しのみ）。</p>
+</div>
+
+<div id="probe-unsupported" class="probe-warn" hidden>
+  このブラウザは WebUSB に対応していません。パソコンの <strong>Chrome</strong> または <strong>Edge</strong> で開いてください（Firefox / Safari / iPhone は非対応）。
+</div>
+
+<div class="board-top probe-top">
+  <div>
+    <section class="section flush">
+      <h2>つなぎ方</h2>
+      <ol class="steps">
+        <li>Debug Probe の <strong>D</strong> ポート（SWD）を基板のデバッグコネクタ（RP23 系は J3: SWCLK / SWDIO / GND）につなぐ</li>
+        <li>基板に電源を入れる（Debug Probe からは給電されません）</li>
+        <li>OpenOCD や VS Code のデバッグを終了しておく（プローブを同時に使えません）</li>
+        <li>下の「接続」を押し、一覧から Debug Probe を選ぶ</li>
+      </ol>
+      <div class="toolbar probe-toolbar">
+        <button id="btn-connect" class="btn btn-primary" type="button" disabled>接続</button>
+        <button id="btn-disconnect" class="btn" type="button" disabled>切断</button>
+        <label class="small muted">SWD クロック
+          <select id="probe-clock">
+            <option value="100000">100 kHz</option>
+            <option value="1000000" selected>1 MHz</option>
+            <option value="4000000">4 MHz</option>
+          </select>
+        </label>
+      </div>
+      <p id="probe-status" class="probe-status">未接続</p>
+    </section>
+
+    <section class="section probe-card" hidden>
+      <h2>ターゲット</h2>
+      <div id="probe-target"></div>
+    </section>
+
+    <section class="section probe-card" hidden>
+      <div class="section-head"><h2>書き込まれている FW</h2><button id="btn-reread" class="btn btn-sm" type="button" disabled>読み直す</button></div>
+      <div id="probe-fw"></div>
+    </section>
+
+    <section id="probe-match-card" class="section probe-card" hidden>
+      <h2>サイトの FW と照合</h2>
+      <p class="small muted">フラッシュの内容を読み出し、このサイトで配布している .bin（開発版・リリース）と SHA-256 で比べます。50KB 前後の FW なら数秒です。</p>
+      <div class="btn-row"><button id="btn-match" class="btn" type="button" disabled>照合する</button><progress id="probe-progress" max="1" value="0" hidden></progress></div>
+      <div id="probe-match"></div>
+    </section>
+
+    <section class="section probe-card" hidden>
+      <h2>デバッグコンポーネント</h2>
+      <div class="table-wrap">
+        <table class="table">
+          <thead><tr><th>アドレス</th><th>種類</th><th>設計元</th><th>ID</th></tr></thead>
+          <tbody id="probe-components"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <details>
+        <summary class="small">ログ</summary>
+        <pre id="probe-log" class="probe-log"></pre>
+      </details>
+    </section>
+  </div>
+
+  <aside class="side">
+    <section class="probe-card" hidden>
+      <h2 class="side-title">プローブ</h2>
+      <div id="probe-info"></div>
+    </section>
+    <h2 class="side-title">うまくいかないとき</h2>
+    <ul class="small probe-help">
+      <li><strong>一覧にプローブが出ない</strong>: USB ケーブルを確認。Linux は udev ルールが必要です（下記）。</li>
+      <li><strong>「使用できません」</strong>: OpenOCD・VS Code・別のタブがプローブを使っています。</li>
+      <li><strong>「ターゲットが応答しません」</strong>: 基板の電源、SWCLK / SWDIO / GND の配線、クロックを 100 kHz に下げて再試行。</li>
+      <li><strong>CMSIS-DAP v2 が見つからない</strong>: Debug Probe のファームウェアを <a href="https://github.com/raspberrypi/debugprobe/releases" rel="noopener">debugprobe</a> の最新版に更新してください。</li>
+    </ul>
+    <p class="small muted">Linux の udev ルール（<code>/etc/udev/rules.d/60-debugprobe.rules</code>）:</p>
+    <pre class="probe-log small">SUBSYSTEM=="usb", ATTR{idVendor}=="2e8a", ATTR{idProduct}=="000c", TAG+="uaccess"</pre>
+  </aside>
+</div>
+<script>document.body.dataset.root = {{ root | tojson }};</script>
+<script type="module" src="{{ root }}assets/probe/probe-page.js"></script>
+{% endblock %}

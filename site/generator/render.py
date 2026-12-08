@@ -355,6 +355,7 @@ class SiteRenderer:
         self.write("firmware", "firmware_list.html", fw_builds=self.fw_builds, fw_releases=self.fw_releases,
                    page_title="ファームウェア")
         self.write("matrix", "matrix.html", page_title="対応表")
+        self.write("tools/probe", "probe.html", page_title="Debug Probe 接続テスト")
         for d in self.docs_index:
             page_dir = OUT_DIR / "docs" / d["slug"]
             page_dir.mkdir(parents=True, exist_ok=True)

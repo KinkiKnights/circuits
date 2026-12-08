@@ -84,6 +84,7 @@
       <h2>書き込み方法（{{ flash.title }}）</h2>
       <ol class="steps">{% for s in flash.steps %}<li>{{ s }}</li>{% endfor %}</ol>
       {% if flash.note %}<p class="muted small">{{ flash.note }}</p>{% endif %}
+      {% if fw.flash == 'swd' %}<p class="small"><a href="{{ root }}tools/probe/">ブラウザから Debug Probe に接続して、書き込まれている FW を確認する（試作）</a></p>{% endif %}
     </section>
     {% endif %}
   </div>
