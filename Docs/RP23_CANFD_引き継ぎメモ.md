@@ -60,8 +60,8 @@ JLCPCB在庫・単価（2026-12-12 JLCPCB部品検索API）:
 | GPIO30 (SPI1 SCK) | SCK | SCK |
 | GPIO31 (SPI1 TX) | SDI | SDI |
 | GPIO33 | nINT | INT |
-| GPIO34 | INT0（RX FIFO割込み） | INT0/GPIO0 |
-| GPIO35 | INT1（TX割込み） | INT1/GPIO1 |
+| GPIO34 | nINT0（送信系 TXIF） | INT0/GPIO0/XSTBY |
+| GPIO35 | nINT1（受信系 RXIF） | INT1/GPIO1 |
 | GPIO32 | トランシーバ STB（10kプルダウン、旧CAN_RSTのGPIOを流用） | — |
 | — | CAN_RST は削除（MCP2518FDにリセットピン無し、SPIコマンドでリセット） | — |
 | — | CLKO/SOF は未接続 | — |
@@ -81,8 +81,8 @@ MCP2518FD（SOIC-14 / VDFN-14 共通）:
 | 5 | OSC2 | 40MHz水晶、22pF C0G→GND |
 | 6 | OSC1 | 40MHz水晶、22pF C0G→GND（水晶CL=15pF） |
 | 7 | VSS | GND |
-| 8 | nINT1/GPIO1 | RP2350 GPIO35 |
-| 9 | nINT0/GPIO0/XSTBY | RP2350 GPIO34 |
+| 8 | nINT1/GPIO1（受信 RXIF） | RP2350 GPIO35 |
+| 9 | nINT0/GPIO0/XSTBY（送信 TXIF） | RP2350 GPIO34 |
 | 10 | SCK | RP2350 GPIO30（SPI1 SCK） |
 | 11 | SDI | RP2350 GPIO31（SPI1 TX） |
 | 12 | SDO | RP2350 GPIO28（SPI1 RX） |
@@ -97,6 +97,8 @@ TPS5430（SOIC-8-EP）: 1 BOOT─10nF─PH / 2,3 NC / 4 VSENSE＝分圧点（上
 AMS1117-3.3（SOT-223）: 1 GND / 2・タブ VOUT=+3.3V（22µF） / 3 VIN=+5V（10µF）
 
 CANバス: CANH/CANL→J2・J4（1 VCC / 2 CAN_L / 3 CAN_H / 4 GND）。終端120Ω（またはスプリット 60Ω×2＋4.7nF）をはんだジャンパで有効化。
+
+nINT系の注意: いずれもLowアクティブで、要因フラグが立っている間Lowを保持（レベル保持）。リセット直後のINT0/INT1はGPIO入力の可能性があり、IOCONで割込みピンに設定する（リセット値はデータシートで確認）。受信はnINT1がHighに戻るまでFIFOを読み切る。
 
 RP2350側FW設定: SPI1 モード0、15MHz（clk_peri 150MHz/10）、CSはGPIO制御、GPIO33〜35は入力＋内部プルアップ・立下り割込み、GPIO32は出力Low。
 
