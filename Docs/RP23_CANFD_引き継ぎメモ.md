@@ -62,13 +62,43 @@ JLCPCB在庫・単価（2026-12-12 JLCPCB部品検索API）:
 | GPIO33 | nINT | INT |
 | GPIO34 | INT0（RX FIFO割込み） | INT0/GPIO0 |
 | GPIO35 | INT1（TX割込み） | INT1/GPIO1 |
-| GPIO36 | トランシーバ STB（10kプルダウン） | — |
+| GPIO32 | トランシーバ STB（10kプルダウン、旧CAN_RSTのGPIOを流用） | — |
 | — | CAN_RST は削除（MCP2518FDにリセットピン無し、SPIコマンドでリセット） | — |
 | — | CLKO/SOF は未接続 | — |
 
 - MCP2518FD TXCAN/RXCAN ↔ TCAN1462V TXD/RXD（VIO=3.3Vなので直結）
-- TCAN1462V: VCC=+5V、VIO=+3.3V、各ピンにパスコン0.1µF。STB→GPIO36（10kプルダウン、Low=通常モード）
+- TCAN1462V: VCC=+5V、VIO=+3.3V、各ピンにパスコン0.1µF。STB→GPIO32（10kプルダウン、Low=通常モード）
 - 終端: 既存の 120Ω/スプリット構成を流用。J6（ピンヘッダ）→ はんだジャンパに変更
+
+### 3.3.1 配線詳細（ピン番号はデータシートで最終確認すること）
+MCP2518FD（SOIC-14 / VDFN-14 共通）:
+| ピン | 名前 | 接続 |
+|---|---|---|
+| 1 | TXCAN | TCAN1462V TXD(1) |
+| 2 | RXCAN | TCAN1462V RXD(4) |
+| 3 | CLKO/SOF | 未接続（テストパッド可） |
+| 4 | nINT | RP2350 GPIO33 |
+| 5 | OSC2 | 40MHz水晶、22pF C0G→GND |
+| 6 | OSC1 | 40MHz水晶、22pF C0G→GND（水晶CL=15pF） |
+| 7 | VSS | GND |
+| 8 | nINT1/GPIO1 | RP2350 GPIO35 |
+| 9 | nINT0/GPIO0/XSTBY | RP2350 GPIO34 |
+| 10 | SCK | RP2350 GPIO30（SPI1 SCK） |
+| 11 | SDI | RP2350 GPIO31（SPI1 TX） |
+| 12 | SDO | RP2350 GPIO28（SPI1 RX） |
+| 13 | nCS | RP2350 GPIO29（ソフトウェアCS推奨） |
+| 14 | VDD | +3.3V、0.1µFを直近に |
+| EP | （VDFNのみ） | GND |
+
+TCAN1462V（SON-8）: 1 TXD←TXCAN / 2 GND / 3 VCC=+5V（0.1µF） / 4 RXD→RXCAN / 5 VIO=+3.3V（0.1µF） / 6 CANL / 7 CANH / 8 STB←GPIO32（10kでGND） / EP=GND
+
+TPS5430（SOIC-8-EP）: 1 BOOT─10nF─PH / 2,3 NC / 4 VSENSE＝分圧点（上10k・下3.24k、Vout≈4.99V） / 5 ENA 開放（内部プルアップで動作） / 6 GND / 7 VIN=VCC（10µF/25V×2を直近） / 8 PH→15µH→+5V、PH─B5819W（カソードPH、アノードGND） / PowerPAD=GND（ビア多数）。+5Vに22µF/25V×3
+
+AMS1117-3.3（SOT-223）: 1 GND / 2・タブ VOUT=+3.3V（22µF） / 3 VIN=+5V（10µF）
+
+CANバス: CANH/CANL→J2・J4（1 VCC / 2 CAN_L / 3 CAN_H / 4 GND）。終端120Ω（またはスプリット 60Ω×2＋4.7nF）をはんだジャンパで有効化。
+
+RP2350側FW設定: SPI1 モード0、15MHz（clk_peri 150MHz/10）、CSはGPIO制御、GPIO33〜35は入力＋内部プルアップ・立下り割込み、GPIO32は出力Low。
 
 ### 3.4 電源構成（決定）
 ```
