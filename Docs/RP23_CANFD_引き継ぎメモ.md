@@ -102,6 +102,8 @@ nINT系の注意: いずれもLowアクティブで、要因フラグが立っ�
 
 RP2350側FW設定: SPI1 モード0、15MHz（clk_peri 150MHz/10）、CSはGPIO制御、GPIO33〜35は入力＋内部プルアップ・立下り割込み、GPIO32は出力Low。
 
+概略回路図: [RP23_CANFD_概略回路図.svg](./RP23_CANFD_概略回路図.svg)（電源部・CAN FD部。KiCad入力時の参照用）
+
 ### 3.4 電源構成（決定）
 ```
 VCC 9.5〜13V
