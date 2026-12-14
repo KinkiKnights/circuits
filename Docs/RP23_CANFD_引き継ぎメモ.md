@@ -92,7 +92,7 @@ MCP2518FD（SOIC-14 / VDFN-14 共通）:
 
 TCAN1462V（SON-8）: 1 TXD←TXCAN / 2 GND / 3 VCC=+5V（0.1µF） / 4 RXD→RXCAN / 5 VIO=+3.3V（0.1µF） / 6 CANL / 7 CANH / 8 STB←GPIO32（10kでGND） / EP=GND
 
-TPS5430（SOIC-8-EP）: 1 BOOT─10nF─PH / 2,3 NC / 4 VSENSE＝分圧点（上10k・下3.24k、Vout≈4.99V） / 5 ENA 開放（内部プルアップで動作） / 6 GND / 7 VIN=VCC（10µF/25V×2を直近） / 8 PH→15µH→+5V、PH─B5819W（カソードPH、アノードGND） / PowerPAD=GND（ビア多数）。+5Vに22µF/25V×3
+TPS5430（SOIC-8-EP）: 1 BOOT─10nF─PH / 2,3 NC / 4 VSENSE＝分圧点（上10k C25744・下3.3k C25890、どちらもBasic、Vout≈4.92V。4.99Vが必要なら下側を3.24k C11457（Extended）） / 5 ENA 開放（内部プルアップで動作） / 6 GND / 7 VIN=VCC（10µF/25V×2を直近） / 8 PH→15µH→+5V、PH─B5819W（カソードPH、アノードGND） / PowerPAD=GND（ビア多数）。+5Vに22µF/25V×3
 
 AMS1117-3.3（SOT-223）: 1 GND / 2・タブ VOUT=+3.3V（22µF） / 3 VIN=+5V（10µF）
 
