@@ -55,6 +55,9 @@ FET式モータードライバ
 ### PWM_Ver3
 PWMサーボ駆動基板
 
+### ST_ADC
+STM32F042F6P6のCAN ADCセンサー基板(ADC 4ch、CAN、UART-TX。CANポートの12Vから電源を生成)
+
 # 基板詳細ドキュメント
 ## 目次
 - [非常停止基板](./Docs/Emergency.md)
