@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KINKI KNIGHTS CAN通信規格</title>
+<meta name="description" content="KINKI KNIGHTS 内で使用する CAN 通信の統一規格・ID割り当て・各基板プロトコルの技術資料">
+<style>
+:root{
+  --bg:#f7f8fa; --surface:#ffffff; --surface-2:#f1f3f6; --text:#1c2230; --muted:#5d6678;
+  --border:#dde1e8; --accent:#2563eb; --accent-soft:#e8efff;
+  --red:#c62828; --red-soft:#fdecec; --green:#1b7f45; --green-soft:#e6f5ec;
+  --amber:#9a6200; --amber-soft:#fff4dd; --violet:#6d3fc9; --violet-soft:#f1eafd;
+  --teal:#0f766e; --teal-soft:#e2f5f3;
+  --code-bg:#f3f5f9; --shadow:0 1px 2px rgba(20,30,50,.06),0 4px 16px rgba(20,30,50,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#11141a; --surface:#181c24; --surface-2:#20252f; --text:#e6e9ef; --muted:#9aa3b5;
+    --border:#2c3240; --accent:#6ea0ff; --accent-soft:#1c2a47;
+    --red:#ff7b7b; --red-soft:#3a1d22; --green:#5fd394; --green-soft:#16302a;
+    --amber:#f2bb55; --amber-soft:#3a2d14; --violet:#b495ff; --violet-soft:#2a2142;
+    --teal:#4fd1c5; --teal-soft:#123230;
+    --code-bg:#1d222c; --shadow:none;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#11141a; --surface:#181c24; --surface-2:#20252f; --text:#e6e9ef; --muted:#9aa3b5;
+  --border:#2c3240; --accent:#6ea0ff; --accent-soft:#1c2a47;
+  --red:#ff7b7b; --red-soft:#3a1d22; --green:#5fd394; --green-soft:#16302a;
+  --amber:#f2bb55; --amber-soft:#3a2d14; --violet:#b495ff; --violet-soft:#2a2142;
+  --teal:#4fd1c5; --teal-soft:#123230;
+  --code-bg:#1d222c; --shadow:none;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP","Yu Gothic UI",Meiryo,sans-serif;
+  font-size:15.5px;line-height:1.8;-webkit-font-smoothing:antialiased}
+code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.9em}
+code{background:var(--code-bg);padding:.1em .4em;border-radius:4px;border:1px solid var(--border)}
+a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+
+.layout{display:grid;grid-template-columns:260px minmax(0,1fr);max-width:1240px;margin:0 auto}
+nav.toc{position:sticky;top:0;height:100vh;overflow:auto;padding:28px 18px 40px 24px;border-right:1px solid var(--border)}
+nav.toc .brand{font-weight:700;font-size:15px;margin-bottom:4px}
+nav.toc .sub{color:var(--muted);font-size:12px;margin-bottom:20px}
+nav.toc ol{list-style:none;margin:0;padding:0}
+nav.toc li a{display:block;padding:4px 10px;border-radius:6px;color:var(--muted);font-size:13.5px;line-height:1.5}
+nav.toc li a:hover{background:var(--surface-2);text-decoration:none;color:var(--text)}
+nav.toc li a.active{background:var(--accent-soft);color:var(--accent);font-weight:600}
+nav.toc li.l2 a{padding-left:24px;font-size:12.5px}
+.theme-btn{margin-top:20px;font:inherit;font-size:12px;background:var(--surface);color:var(--muted);border:1px solid var(--border);border-radius:6px;padding:4px 10px;cursor:pointer}
+
+main{padding:40px 48px 120px;min-width:0}
+header.hero{margin-bottom:36px}
+header.hero .kicker{color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.08em}
+header.hero h1{font-size:32px;line-height:1.3;margin:6px 0 10px}
+header.hero p{color:var(--muted);margin:0;max-width:720px}
+h2{font-size:23px;margin:64px 0 16px;padding-bottom:8px;border-bottom:2px solid var(--border);display:flex;align-items:center;gap:10px}
+h2 .num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:8px;background:var(--accent);color:#fff;font-size:15px;flex:none}
+h3{font-size:18px;margin:40px 0 10px}
+h4{font-size:15px;margin:24px 0 6px;color:var(--muted)}
+p{margin:.6em 0}
+ul{margin:.4em 0;padding-left:1.4em}
+
+.card{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:18px 22px;box-shadow:var(--shadow);margin:16px 0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin:16px 0}
+.grid .card{margin:0}
+.card h4{margin:0 0 6px;color:var(--text);font-size:15px}
+.card p{margin:0;color:var(--muted);font-size:14px}
+
+.note{border-left:4px solid var(--accent);background:var(--accent-soft);padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0;font-size:14.5px}
+.note.warn{border-color:var(--amber);background:var(--amber-soft)}
+.note.danger{border-color:var(--red);background:var(--red-soft)}
+.note.ok{border-color:var(--green);background:var(--green-soft)}
+.note strong:first-child{display:block;margin-bottom:2px}
+
+.tag{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:99px;vertical-align:middle;white-space:nowrap}
+.tag.must{background:var(--red-soft);color:var(--red)}
+.tag.todo{background:var(--amber-soft);color:var(--amber)}
+.tag.def{background:var(--green-soft);color:var(--green)}
+.tag.tx{background:var(--violet-soft);color:var(--violet)}
+.tag.rx{background:var(--teal-soft);color:var(--teal)}
+
+.table-wrap{overflow-x:auto;margin:14px 0;border:1px solid var(--border);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:9px 14px;text-align:left;border-bottom:1px solid var(--border);vertical-align:top}
+th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:none}
+td.id{font-family:ui-monospace,Menlo,monospace;font-weight:600;white-space:nowrap}
+
+/* frame spec */
+.frame{background:var(--surface);border:1px solid var(--border);border-radius:12px;margin:16px 0;overflow:hidden;box-shadow:var(--shadow)}
+.frame-head{display:flex;flex-wrap:wrap;gap:8px 20px;padding:12px 18px;background:var(--surface-2);border-bottom:1px solid var(--border);font-size:13.5px}
+.frame-head b{font-family:ui-monospace,Menlo,monospace}
+.frame-head span{color:var(--muted)}
+.bytes{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;padding:16px 18px}
+.byte{border:1px solid var(--border);border-radius:8px;padding:6px 6px 8px;text-align:center;min-height:68px;background:var(--bg);font-size:12.5px;line-height:1.4}
+.byte .i{display:block;font-family:ui-monospace,Menlo,monospace;color:var(--muted);font-size:11px;margin-bottom:4px}
+.byte.c1{background:var(--accent-soft);border-color:transparent}
+.byte.c2{background:var(--violet-soft);border-color:transparent}
+.byte.c3{background:var(--teal-soft);border-color:transparent}
+.byte.c4{background:var(--amber-soft);border-color:transparent}
+.byte.opt{border-style:dashed;opacity:.85}
+.span2{grid-column:span 2}.span3{grid-column:span 3}.span4{grid-column:span 4}
+.frame-foot{padding:0 18px 14px;color:var(--muted);font-size:13px}
+
+/* bitfield */
+.bits{display:grid;grid-template-columns:repeat(8,1fr);max-width:480px;margin:10px 0 4px;font-size:12px;text-align:center}
+.bits div{border:1px solid var(--border);padding:6px 0}
+.bits .h{border:none;color:var(--muted);font-family:ui-monospace,Menlo,monospace;padding:2px 0}
+.bits .t{background:var(--violet-soft);grid-column:span 5}
+.bits .p{background:var(--accent-soft);grid-column:span 3}
+
+/* scale bar */
+.scale{margin:14px 0 6px;max-width:560px}
+.scale .bar{display:grid;grid-template-columns:1fr 127fr 1fr 127fr;height:30px;border-radius:6px;overflow:hidden;font-size:12px;font-weight:600}
+.scale .bar div{display:grid;place-items:center;color:#fff}
+.scale .z{background:var(--muted)} .scale .n{background:var(--teal)} .scale .m{background:var(--text);color:var(--bg)!important} .scale .x{background:var(--violet)}
+.scale .lbl{display:flex;justify-content:space-between;font-family:ui-monospace,Menlo,monospace;font-size:11.5px;color:var(--muted);margin-top:4px}
+
+/* id map */
+.idmap{display:flex;flex-direction:column;gap:6px;margin:16px 0}
+.idrow{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:center}
+.idrow .k{font-family:ui-monospace,Menlo,monospace;font-size:13px;text-align:right;color:var(--muted)}
+.idrow .v{border-radius:6px;padding:6px 12px;font-size:13.5px;font-weight:600}
+.v.red{background:var(--red-soft);color:var(--red)} .v.blue{background:var(--accent-soft);color:var(--accent)}
+.v.violet{background:var(--violet-soft);color:var(--violet)} .v.gray{background:var(--surface-2);color:var(--muted)}
+
+/* estop flow */
+.flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:stretch;margin:18px 0}
+.flow .st{border-radius:12px;padding:14px 16px;border:1px solid var(--border);background:var(--surface)}
+.flow .st h4{margin:0 0 4px;color:var(--text)}
+.flow .st p{margin:0;font-size:13px;color:var(--muted)}
+.flow .st.g{border-color:var(--green);background:var(--green-soft)}
+.flow .st.r{border-color:var(--red);background:var(--red-soft)}
+.flow .arrow{display:grid;place-items:center;color:var(--muted);font-size:12px;text-align:center;min-width:70px}
+.cond{counter-reset:c;list-style:none;padding:0}
+.cond li{counter-increment:c;position:relative;padding:8px 12px 8px 44px;border:1px solid var(--border);border-radius:8px;background:var(--surface);margin:6px 0}
+.cond li::before{content:counter(c);position:absolute;left:12px;top:8px;width:22px;height:22px;border-radius:50%;background:var(--green);color:#fff;font-size:12px;display:grid;place-items:center;font-weight:700}
+
+/* timeline */
+.timeline{margin:16px 0;position:relative}
+.timeline .row{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:center;margin:6px 0;font-size:13px}
+.timeline .track{position:relative;height:24px;background:var(--surface-2);border-radius:4px}
+.timeline .seg{position:absolute;top:0;bottom:0;border-radius:4px;display:grid;place-items:center;font-size:11.5px;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden}
+
+.checklist{list-style:none;padding:0}
+.checklist li{padding:10px 14px;border:1px solid var(--border);border-radius:8px;background:var(--surface);margin:8px 0;display:flex;gap:10px;align-items:flex-start}
+.checklist li::before{content:"✓";color:var(--green);font-weight:800}
+
+footer{margin-top:80px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--border);padding-top:16px}
+
+@media (max-width:900px){
+  .layout{display:block}
+  nav.toc{position:static;height:auto;border-right:none;border-bottom:1px solid var(--border);padding:20px 16px}
+  nav.toc ol{columns:2;column-gap:12px}
+  nav.toc li.l2{display:none}
+  main{padding:28px 16px 80px}
+  header.hero h1{font-size:25px}
+  .bytes{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .span3,.span4{grid-column:span 4}
+  .flow{grid-template-columns:1fr}
+  .flow .arrow{transform:none;min-height:28px}
+  .idrow{grid-template-columns:96px 1fr}
+  .timeline .row{grid-template-columns:84px 1fr}
+}
+@media print{
+  nav.toc{display:none} .layout{display:block} main{padding:0}
+  .card,.frame{box-shadow:none;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+
+<nav class="toc" aria-label="目次">
+  <div class="brand">CAN通信規格</div>
+  <div class="sub">KINKI KNIGHTS 技術資料</div>
+  <ol>
+    <li><a href="#overview">はじめに・運用ルール</a></li>
+    <li><a href="#concept">設計思想</a></li>
+    <li><a href="#ids">CAN ID 割り当て</a></li>
+    <li><a href="#minimum">全基板の必須実装</a></li>
+    <li class="l2"><a href="#estop">非常停止</a></li>
+    <li class="l2"><a href="#alive">生存確認</a></li>
+    <li><a href="#motor">モーター</a></li>
+    <li class="l2"><a href="#motor-simple">単純Duty制御</a></li>
+    <li class="l2"><a href="#motor-complex">複合制御</a></li>
+    <li><a href="#servo">RCサーボ</a></li>
+    <li class="l2"><a href="#servo-simple">単純位置制御</a></li>
+    <li class="l2"><a href="#servo-pv">位置・速度制御</a></li>
+    <li class="l2"><a href="#servo-fb">現在角度FB</a></li>
+    <li><a href="#sensors">センサ・その他</a></li>
+    <li><a href="#ext">拡張プロトコル</a></li>
+    <li><a href="#open">未定義・要確認事項</a></li>
+  </ol>
+  <button class="theme-btn" id="themeBtn" type="button">表示: 自動</button>
+</nav>
+
+<main>
+<header class="hero">
+  <div class="kicker">TECHNICAL REFERENCE</div>
+  <h1>KINKI KNIGHTS CAN通信 統一規格</h1>
+  <p>チーム内のすべての CAN 対応基板が守るべき共通ルール、CAN ID の割り当て、基板種別ごとのフレームフォーマットをまとめた資料です。原本は <code>Docs/CAN通信構想/index.md</code> です。</p>
+</header>
+
+<!-- 1 -->
+<section id="overview">
+<h2><span class="num">1</span>はじめに・運用ルール</h2>
+<p>この規格は Git リポジトリ上で管理されます。変更の種類によって、手続きが変わります。</p>
+<div class="grid">
+  <div class="card">
+    <h4><span class="tag def">直接マージ可</span></h4>
+    <ul style="margin:6px 0 0;font-size:14px;color:var(--muted)">
+      <li>新しい基板・FWで使う ID やプロトコルを<b>新規定義</b>する</li>
+      <li>基板管理のための情報を更新する</li>
+      <li>既存プロトコルに技術的な説明を追記する</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h4><span class="tag must">プルリクエストで議論</span></h4>
+    <ul style="margin:6px 0 0;font-size:14px;color:var(--muted)">
+      <li>既存のプロトコル・ID を<b>削除</b>する</li>
+      <li>既存のプロトコル・ID に<b>破壊的変更</b>を加える</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<!-- 2 -->
+<section id="concept">
+<h2><span class="num">2</span>設計思想</h2>
+<h3>基板を識別する3つの値</h3>
+<p>各基板は次の3つの識別子を持ちます。CAN で相手を指定するときは、基本的に<b>基板種別ID＋基板No</b>を使います。</p>
+<div class="grid">
+  <div class="card"><h4>UUID <span class="mono" style="color:var(--muted);font-weight:400">4 byte</span></h4><p>基板1枚ずつを区別するための固有ID。初回FW書き込み後の起動時にランダム生成され確定します。</p></div>
+  <div class="card"><h4>基板種別ID <span class="mono" style="color:var(--muted);font-weight:400">1 byte</span></h4><p>基板の種類（機能）を表すID。機能の違う基板ごとに定義し、本 Git 上で管理します。</p></div>
+  <div class="card"><h4>基板No <span class="mono" style="color:var(--muted);font-weight:400">1 byte</span></h4><p>同じ種別の基板が複数あるときに区別する番号。CAN ID のオフセット <code>n</code> として使われます。</p></div>
+</div>
+
+<h3>「単純・ステートレス」な制御を最優先で</h3>
+<div class="note danger">
+  <strong>必須ルール</strong>
+  アクチュエータ基板は、高度な制御方式に加えて、<b>最低限の動作を単純・ステートレスに実行できるプロトコル</b>を必ず用意してください。
+  例：モータードライバなら「特定の CAN ID に Duty を送るだけで即座に動く」プロトコル。
+  開発遅延に備え、このプロトコルを<b>最優先で実装</b>します。（非常停止への対応のみ、ステートレス制約の例外です）
+</div>
+</section>
+
+<!-- 3 -->
+<section id="ids">
+<h2><span class="num">3</span>CAN ID 割り当て</h2>
+<p>CAN では <b>ID が小さいほど調停（アービトレーション）で優先</b>されます。非常停止が最小の ID を持つのはこのためです。</p>
+
+<div class="idmap" aria-label="CAN ID マップ">
+  <div class="idrow"><div class="k">0x001</div><div class="v red">非常停止</div></div>
+  <div class="idrow"><div class="k">0x030 – 0x031</div><div class="v blue">モーター：単純Duty制御（4基板×2ポート / ID）</div></div>
+  <div class="idrow"><div class="k">0x038 – 0x03F</div><div class="v blue">モーター：複合制御（基板No 0〜7）</div></div>
+  <div class="idrow"><div class="k">0x050 – 0x054</div><div class="v violet">RCサーボ：単純位置制御（基板No 0〜4）</div></div>
+  <div class="idrow"><div class="k">0x055 – 0x059</div><div class="v violet">RCサーボ：位置・速度制御（基板No 0〜4）</div></div>
+  <div class="idrow"><div class="k">0x05A – 0x05E</div><div class="v violet">RCサーボ：現在角度フィードバック（基板No 0〜4）</div></div>
+  <div class="idrow"><div class="k">0x220</div><div class="v gray">生存確認（全基板）</div></div>
+</div>
+
+<div class="table-wrap"><table>
+<thead><tr><th>CAN ID</th><th>用途</th><th>方向</th><th>DLC</th><th>周期</th></tr></thead>
+<tbody>
+<tr><td class="id">0x001</td><td>非常停止</td><td>非常停止基板・メイン基板等 → 全アクチュエータ</td><td>1</td><td>≤1 s（推奨 0.3 s）</td></tr>
+<tr><td class="id">0x030</td><td>モーター 単純Duty（基板No 0〜3）</td><td>上位 → モータードライバ</td><td>8</td><td>任意</td></tr>
+<tr><td class="id">0x031</td><td>モーター 単純Duty（基板No 4〜7）</td><td>上位 → モータードライバ</td><td>8</td><td>任意</td></tr>
+<tr><td class="id">0x038+n</td><td>モーター 複合制御</td><td>上位 → モータードライバ</td><td>8</td><td>任意</td></tr>
+<tr><td class="id">0x050+n</td><td>サーボ 単純位置制御</td><td>上位 → サーボ基板</td><td>8</td><td>任意</td></tr>
+<tr><td class="id">0x055+n</td><td>サーボ 位置・速度制御</td><td>上位 → サーボ基板</td><td>4 / 8</td><td>任意</td></tr>
+<tr><td class="id">0x05A+n</td><td>サーボ 現在角度FB</td><td>サーボ基板 → 上位</td><td>8</td><td>0.1 s</td></tr>
+<tr><td class="id">0x220</td><td>生存確認</td><td>全基板 → バス</td><td>8</td><td>5 s</td></tr>
+</tbody></table></div>
+
+<div class="note warn">
+  <strong>予約ID</strong>
+  市販 CAN モーターで多用される ID は使用しないでください（具体的な予約範囲は<b>未定義</b>）。
+  なお原本の「定義一覧」表には <code>0x01</code> と <code>0x220</code> のみ記載されています。上記マップは各プロトコル節の記述から集約したものです。
+</div>
+</section>
+
+<!-- 4 -->
+<section id="minimum">
+<h2><span class="num">4</span>全基板の必須実装</h2>
+<ul class="checklist">
+  <li><div><b>生存確認</b> — CAN 通信するすべての基板</div></li>
+  <li><div><b>非常停止</b> — アクチュエータ用基板のみ</div></li>
+</ul>
+
+<h3 id="estop">4.1 非常停止 <span class="tag must">ID 0x001</span></h3>
+<p>「安全であること」を継続的に示すための信号です。<b>受信していない＝止まる</b>のではなく、一度でも受信したら監視を開始する方式です。</p>
+
+<div class="flow">
+  <div class="st g"><h4>① 機能無効（起動直後）</h4><p>デフォルトは機能無効・安全状態。制御指令どおりに動作可能。</p></div>
+  <div class="arrow">非常停止フレームを<br>1度でも受信 →</div>
+  <div class="st"><h4>② 機能有効</h4><p>以降は下記3条件を常に評価し、安全／非常停止を判定。</p></div>
+  <div class="arrow">条件を1つでも<br>満たさない →</div>
+  <div class="st r"><h4>③ 非常停止状態</h4><p>制御指令にかかわらず、アクチュエータを停止またはトルクOFF。</p></div>
+</div>
+
+<h4>機能有効時に「安全（動作可能）」となる条件 — すべて満たすこと</h4>
+<ol class="cond">
+  <li>最後に受信した非常停止フレームが <b>「安全 (1)」</b> である</li>
+  <li>直近 <b>5 秒以内</b>に受信したフレームに <b>「非常停止 (0)」</b> が含まれない</li>
+  <li>直近 <b>2 秒以内</b>に非常停止フレームを受信している（タイムアウトしていない）</li>
+</ol>
+
+<h4>タイミングの関係</h4>
+<div class="timeline">
+  <div class="row"><div>送信周期</div><div class="track"><div class="seg" style="left:0;width:6%;background:var(--green)">0.3s</div><div class="seg" style="left:0;width:20%;background:transparent;border:2px dashed var(--green);color:var(--green)">最大 1s</div></div></div>
+  <div class="row"><div>タイムアウト</div><div class="track"><div class="seg" style="left:0;width:40%;background:var(--amber)">2 s 無受信で停止</div></div></div>
+  <div class="row"><div>停止の保持</div><div class="track"><div class="seg" style="left:0;width:100%;background:var(--red)">「非常停止」受信から 5 s は安全に戻らない</div></div></div>
+</div>
+<p style="font-size:13.5px;color:var(--muted)">非常停止基板・メイン基板など、<b>複数の基板が同時に送信</b>してかまいません。各送信元は最低1秒に1回以上（推奨0.3秒に1回）送り続けます。</p>
+
+<div class="frame">
+  <div class="frame-head"><span>CAN ID</span><b>0x001</b><span>DLC</span><b>1</b><span>方向</span><b>送信元 → 全アクチュエータ</b></div>
+  <div class="bytes">
+    <div class="byte c4 span2"><span class="i">data[0]</span>状態<br><b class="mono">0</b>=非常停止 / <b class="mono">1</b>=安全</div>
+  </div>
+</div>
+
+<h3 id="alive">4.2 生存確認 <span class="tag must">ID 0x220</span></h3>
+<p>全基板が自分の存在を知らせるため、<b>5秒に1度</b>送信します。ファームウェアハッシュを照合することで、各基板の FW が最新かどうかを確認できます。</p>
+
+<div class="frame">
+  <div class="frame-head"><span>CAN ID</span><b>0x220</b><span>DLC</span><b>8</b><span>周期</span><b>5 s</b><span>方向</span><b>全基板 → バス</b></div>
+  <div class="bytes">
+    <div class="byte c1"><span class="i">0</span>基板種別ID</div>
+    <div class="byte c1"><span class="i">1</span>基板No</div>
+    <div class="byte c2 span2"><span class="i">2 – 3</span>FW ハッシュ値<br>(2 byte)</div>
+    <div class="byte c3 span3"><span class="i">4 – 6</span>基板固有UUID<br>(3 byte)</div>
+    <div class="byte c4"><span class="i">7</span>基板毎<br>任意（既定0）</div>
+  </div>
+  <div class="frame-foot">byte 7 の内容は各基板のファームウェア実装に任されます。UUID は初回起動時にランダム生成され、種別IDと組み合わせて個体特定に使います。詳細な目的と挙動は別途定義予定。</div>
+</div>
+</section>
+
+<!-- 5 -->
+<section id="motor">
+<h2><span class="num">5</span>モーター</h2>
+<p>一般的なモータードライバ基板のプロトコルです。</p>
+<div class="grid">
+  <div class="card"><h4>1 基板No = 2 ポート</h4><p>3ポート以上ある基板は、2ポートごとに基板Noを割り当てます。</p></div>
+  <div class="card"><h4>例外：単純Duty</h4><p>単純Duty制御のみ、1つの CAN ID で 8 ポート（4基板No分）を制御します。</p></div>
+  <div class="card"><h4>サポート内容</h4><p>単純Duty制御 / 複合制御 / エンコーダーFB / 複合FB<br><span class="tag todo">FB系は未定義</span></p></div>
+</div>
+
+<h3 id="motor-simple">5.1 単純Duty制御指令 <span class="tag def">ステートレス</span></h3>
+<p>1メッセージで最大4基板（8ポート）の Duty を一括指定します。速度制御はなし。<b>複合制御指令と同時に受信した場合は複合制御指令が優先</b>されます。</p>
+
+<div class="frame">
+  <div class="frame-head"><span>CAN ID</span><b>0x030</b><span>(基板No 0〜3)</span><b>0x031</b><span>(基板No 4〜7)</span><span>DLC</span><b>8</b></div>
+  <div class="bytes">
+    <div class="byte c1"><span class="i">0</span>Port0<br>Duty</div><div class="byte c1"><span class="i">1</span>Port1<br>Duty</div>
+    <div class="byte c2"><span class="i">2</span>Port2<br>Duty</div><div class="byte c2"><span class="i">3</span>Port3<br>Duty</div>
+    <div class="byte c3"><span class="i">4</span>Port4<br>Duty</div><div class="byte c3"><span class="i">5</span>Port5<br>Duty</div>
+    <div class="byte c4"><span class="i">6</span>Port6<br>Duty</div><div class="byte c4"><span class="i">7</span>Port7<br>Duty</div>
+  </div>
+  <div class="frame-foot">色は基板No単位（2ポートずつ）。0x030 なら基板No 0,1,2,3 に対応。</div>
+</div>
+
+<h4>Duty値のエンコード（1 byte）</h4>
+<div class="scale">
+  <div class="bar"><div class="z">0</div><div class="n">正の Duty（1〜127）</div><div class="m">128</div><div class="x">負の Duty（129〜255）</div></div>
+  <div class="lbl"><span>0 = 無効（指令なし扱い）</span><span>128 = Duty 0</span><span>255</span></div>
+</div>
+<p style="font-size:13.5px;color:var(--muted)">値 0 のポートは「制御指令を受け取っていない」ものとして扱います（他ポートだけ動かしたいときに使用）。</p>
+
+<h3 id="motor-complex">5.2 複合制御指令</h3>
+<p>1メッセージで1基板（2ポート）を制御します。ポートごとに制御手法を選べます。フィードバック制御のパラメータは拡張DB（CAN拡張テーブル）で管理します。</p>
+
+<div class="frame">
+  <div class="frame-head"><span>CAN ID</span><b>0x038 + n</b><span>(n = 基板No 0〜7)</span><span>DLC</span><b>8</b></div>
+  <div class="bytes">
+    <div class="byte c2"><span class="i">0</span>A 指令種別</div>
+    <div class="byte c1 span2"><span class="i">1 – 2</span>A 指令値1<br>(16bit, MSB first)</div>
+    <div class="byte c3"><span class="i">3</span>A 指令値2<br>(8bit)</div>
+    <div class="byte c2"><span class="i">4</span>B 指令種別</div>
+    <div class="byte c1 span2"><span class="i">5 – 6</span>B 指令値1<br>(16bit, MSB first)</div>
+    <div class="byte c3"><span class="i">7</span>B 指令値2<br>(8bit)</div>
+  </div>
+</div>
+
+<div class="table-wrap"><table>
+<thead><tr><th>指令種別</th><th>制御手法</th><th>指令値1 (16bit)</th><th>指令値2 (8bit)</th><th>備考</th></tr></thead>
+<tbody>
+<tr><td class="id">0</td><td>無効</td><td>–</td><td>–</td><td>このポートへの指令なし</td></tr>
+<tr><td class="id">1</td><td>出力OFF（回路解放）</td><td>–</td><td>–</td><td>フリー</td></tr>
+<tr><td class="id">2</td><td>出力OFF（ショートブレーキ）</td><td>–</td><td>–</td><td>ブレーキ</td></tr>
+<tr><td class="id">3</td><td>Duty制御</td><td><code>int16_t</code> −1000〜1000</td><td>–</td><td>0.1% 単位</td></tr>
+<tr><td class="id">4</td><td>外部モーター電圧制御</td><td>外部モーター向け指令値</td><td>–</td><td>各モーターの単位系</td></tr>
+<tr><td class="id">5</td><td>速度制御</td><td><code>int16_t</code> 速度</td><td>–</td><td>エンコーダーゲインによる（/msec）</td></tr>
+<tr><td class="id">6</td><td>位置制御</td><td><code>int16_t</code> 位置</td><td>–</td><td>エンコーダーゲインによる</td></tr>
+</tbody></table></div>
+</section>
+
+<!-- 6 -->
+<section id="servo">
+<h2><span class="num">6</span>RCサーボ</h2>
+<div class="grid">
+  <div class="card"><h4>規模</h4><p>1基板あたり最大 <b>8 サーボ</b>、基板は最大 <b>5 枚</b>（基板No 0〜4）。</p></div>
+  <div class="card"><h4>対応サーボ</h4><p>PWM サーボ / ICS サーボ / シリアルサーボ。必要に応じトルクFB・トルク指令を追加。</p></div>
+  <div class="card"><h4>パラメータ</h4><p>PWM周波数・範囲など基板固有の設定は拡張DBで指定。</p></div>
+</div>
+
+<h3 id="servo-simple">6.1 単純位置制御指令 <span class="tag def">ステートレス</span></h3>
+<p>1メッセージで1基板の全8ポートの位置を指定します。速度制御はなし。<b>位置・速度制御指令と同時受信した場合は、位置・速度制御指令が優先</b>されます。</p>
+<div class="frame">
+  <div class="frame-head"><span>CAN ID</span><b>0x050 + n</b><span>(n = 基板No 0〜4)</span><span>DLC</span><b>8</b></div>
+  <div class="bytes">
+    <div class="byte c1"><span class="i">0</span>Port0<br>角度</div><div class="byte c1"><span class="i">1</span>Port1<br>角度</div>
+    <div class="byte c1"><span class="i">2</span>Port2<br>角度</div><div class="byte c1"><span class="i">3</span>Port3<br>角度</div>
+    <div class="byte c1"><span class="i">4</span>Port4<br>角度</div><div class="byte c1"><span class="i">5</span>Port5<br>角度</div>
+    <div class="byte c1"><span class="i">6</span>Port6<br>角度</div><div class="byte c1"><span class="i">7</span>Port7<br>角度</div>
+  </div>
+</div>
+<div class="scale">
+  <div class="bar" style="grid-template-columns:1fr 127fr 1fr 127fr"><div class="z">0</div><div class="n">1 〜</div><div class="m">128</div><div class="x">〜 255</div></div>
+  <div class="lbl"><span>0 = 無効</span><span>128 = 中間位置</span><span>255</span></div>
+</div>
+
+<h3 id="servo-pv">6.2 位置・速度制御指令</h3>
+<p>1メッセージで2ポート分を制御します。DLC 4 なら1ポート分のみ。</p>
+<div class="frame">
+  <div class="frame-head"><span>CAN ID</span><b>0x055 + n</b><span>(n = 基板No 0〜4)</span><span>DLC</span><b>4 / 8</b></div>
+  <div class="bytes">
+    <div class="byte c2"><span class="i">0</span>ポートA<br>+種別</div>
+    <div class="byte c1 span2"><span class="i">1 – 2</span>A 指令値1<br>(16bit, MSB first)</div>
+    <div class="byte c3"><span class="i">3</span>A 指令値2</div>
+    <div class="byte c2 opt"><span class="i">4</span>ポートB<br>+種別</div>
+    <div class="byte c1 span2 opt"><span class="i">5 – 6</span>B 指令値1<br>(16bit, MSB first)</div>
+    <div class="byte c3 opt"><span class="i">7</span>B 指令値2</div>
+  </div>
+  <div class="frame-foot">点線部は DLC=8 のときのみ。</div>
+</div>
+<h4>byte 0 / 4 のビット構成：<code>ポート番号 | (指令種別 &lt;&lt; 3)</code></h4>
+<div class="bits">
+  <div class="h">7</div><div class="h">6</div><div class="h">5</div><div class="h">4</div><div class="h">3</div><div class="h">2</div><div class="h">1</div><div class="h">0</div>
+  <div class="t">指令種別</div><div class="p">ポート (0〜7)</div>
+</div>
+
+<div class="table-wrap"><table>
+<thead><tr><th>指令種別</th><th>制御手法</th><th>指令値1 (16bit)</th><th>指令値2 (8bit)</th><th>備考</th></tr></thead>
+<tbody>
+<tr><td class="id">0</td><td>出力OFF</td><td>–</td><td>–</td><td>PWM出力を停止</td></tr>
+<tr><td class="id">1</td><td>位置制御（速度指定なし）</td><td>制御位置</td><td>–</td><td></td></tr>
+<tr><td class="id">2</td><td>位置制御（速度制御付き）</td><td>制御位置</td><td>制御速度</td><td></td></tr>
+<tr><td class="id">3</td><td>JOG制御</td><td>制御位置</td><td>–</td><td>受信後 0.2 秒で制御量分移動</td></tr>
+</tbody></table></div>
+
+<h3 id="servo-fb">6.3 現在角度フィードバック <span class="tag tx">基板 → 上位</span></h3>
+<p><b>0.1 秒ごと</b>に全ポートの現在角度を送信します。位置FB機能付きサーボは実位置、それ以外はフィードフォワードの指令位置を返します。</p>
+<div class="frame">
+  <div class="frame-head"><span>CAN ID</span><b>0x05A + n</b><span>(n = 基板No 0〜4)</span><span>DLC</span><b>8</b><span>周期</span><b>0.1 s</b></div>
+  <div class="bytes">
+    <div class="byte c3"><span class="i">0</span>Port0<br>現在角</div><div class="byte c3"><span class="i">1</span>Port1<br>現在角</div>
+    <div class="byte c3"><span class="i">2</span>Port2<br>現在角</div><div class="byte c3"><span class="i">3</span>Port3<br>現在角</div>
+    <div class="byte c3"><span class="i">4</span>Port4<br>現在角</div><div class="byte c3"><span class="i">5</span>Port5<br>現在角</div>
+    <div class="byte c3"><span class="i">6</span>Port6<br>現在角</div><div class="byte c3"><span class="i">7</span>Port7<br>現在角</div>
+  </div>
+</div>
+</section>
+
+<!-- 7 -->
+<section id="sensors">
+<h2><span class="num">7</span>センサ・その他 <span class="tag todo">フレーム未定義</span></h2>
+<p>以下は方針のみ決まっており、CAN ID とフレーム形式は今後定義されます。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>種別</th><th>概要</th><th>規模・方針</th></tr></thead>
+<tbody>
+<tr><td><b>デジタルセンサ</b></td><td>2値入力のフィードバック。リミットスイッチ・オートスイッチ等で共通プロトコル。</td><td>1基板Noあたり最大64入力。帯域削減のため DLC=1（8入力）推奨。受信側は DLC≠8 を考慮。</td></tr>
+<tr><td><b>アナログセンサ</b></td><td>8bit のアナログ値フィードバック。共通プロトコル。</td><td>1基板Noあたり最大8入力。DLC 1〜8 で必要分のみ送信推奨。受信側は DLC≠8 を考慮。</td></tr>
+<tr><td><b>ジャイロ・オドメトリ</b></td><td>3軸ジャイロ情報をまとめて送信。9軸センサはセンサフュージョン後の値を送る。</td><td>ジャイロリセット指令 / ジャイロFB / オドメーターFB / 自己位置推定結果</td></tr>
+<tr><td><b>コントローラ</b></td><td>Joy コントローラの操作を伝達。</td><td>CAN→ROS、ROS→CAN の双方向を想定。</td></tr>
+<tr><td><b>状態表示</b><br><span style="font-size:12px;color:var(--muted)">LEDテープ・ブザー等</span></td><td>各システムの<b>状態</b>を定義し、表示方法は各アプリに一任。</td><td>RaspberryPi / コントローラ / 制御シーケンス / 電源電圧</td></tr>
+</tbody></table></div>
+</section>
+
+<!-- 8 -->
+<section id="ext">
+<h2><span class="num">8</span>拡張プロトコル</h2>
+<div class="grid">
+  <div class="card">
+    <h4>拡張DBプロトコル</h4>
+    <p>低頻度で更新される<b>一方向のデータテーブル</b>を管理します。PIDゲインのように「全値が同時に正しく変更される」ことを保証したいデータが対象。サーボのPWM設定やモーターのFB制御パラメータもここで扱います。</p>
+  </div>
+  <div class="card">
+    <h4>拡張FWプロトコル</h4>
+    <p>CAN バス経由で <b>RP2350 のファームウェアを書き換え</b>ます。現行FWバージョンの確認 → 新FWの転送 → 起動確認 までを定義。</p>
+  </div>
+</div>
+<div class="note">
+  <strong>ライブラリの使用を強く推奨</strong>
+  どちらも各基板への実装が必要ですが、挙動の差分を吸収するため個別実装ではなく共通ライブラリを使用してください。
+</div>
+</section>
+
+<!-- 9 -->
+<section id="open">
+<h2><span class="num">9</span>未定義・要確認事項</h2>
+<p>原本を整理する中で見つかった、未定義の項目と記述の食い違いです。規格確定時の参考にしてください。</p>
+<div class="table-wrap"><table>
+<thead><tr><th>#</th><th>項目</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>UUID の長さ</td><td>設計思想では <b>4 byte</b>、生存確認フレームでは <b>3 byte</b>（byte 4〜6）。どちらが正か要確定。</td></tr>
+<tr><td>2</td><td>予約ID</td><td>市販CANモーターと衝突しない範囲が未定義。</td></tr>
+<tr><td>3</td><td>ID 定義一覧表</td><td>原本の表は 0x01 / 0x220 のみ。モーター・サーボのIDも表に追記するとよい。</td></tr>
+<tr><td>4</td><td>単純Duty の値スケール</td><td>1〜127 / 129〜255 のどちら側が最大Dutyか（例：127 と 129 が最大か、1 と 255 が最大か）が明記されていない。</td></tr>
+<tr><td>5</td><td>複合制御の byte 0 / 4</td><td>サーボ版は「ポート + 種別&lt;&lt;3」だが、モーター版は「指令種別」のみ。ポート番号の扱いを統一するか要確認。</td></tr>
+<tr><td>6</td><td>サーボ位置指令値の単位</td><td>位置・速度制御の「制御位置」「制御速度」の単位・範囲が未定義。</td></tr>
+<tr><td>7</td><td>モーターFB</td><td>エンコーダーFB・複合FB のIDとフォーマットが未定義。</td></tr>
+<tr><td>8</td><td>センサ・コントローラ・状態表示</td><td>IDとフレーム形式が未定義。</td></tr>
+</tbody></table></div>
+</section>
+
+<footer>
+  原本: <code>Docs/CAN通信構想/index.md</code> ／ この資料は原本を整理・図示したものです。内容に差異がある場合は原本を正とします。
+</footer>
+</main>
+</div>
+
+<script>
+(function(){
+  // theme toggle
+  var btn=document.getElementById('themeBtn'), root=document.documentElement;
+  var modes=['auto','light','dark'], labels={auto:'表示: 自動',light:'表示: ライト',dark:'表示: ダーク'};
+  var cur='auto';
+  try{cur=localStorage.getItem('can-doc-theme')||'auto'}catch(e){}
+  function apply(m){cur=m; if(m==='auto')root.removeAttribute('data-theme'); else root.setAttribute('data-theme',m); btn.textContent=labels[m];}
+  apply(cur);
+  btn.addEventListener('click',function(){var n=modes[(modes.indexOf(cur)+1)%3];apply(n);try{localStorage.setItem('can-doc-theme',n)}catch(e){}});
+  // TOC highlight
+  var links=[].slice.call(document.querySelectorAll('nav.toc a'));
+  var targets=links.map(function(a){return document.querySelector(a.getAttribute('href'))}).filter(Boolean);
+  function onScroll(){
+    var y=window.scrollY+80, idx=0;
+    targets.forEach(function(t,i){ if(t.getBoundingClientRect().top+window.scrollY<=y) idx=i; });
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx)});
+  }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+})();
+</script>
+</body>
+</html>

@@ -11,7 +11,22 @@ JLCPCB Parts Library / LCSC の部品番号（`C2040` など）から、KiCad �
 - [uv](https://docs.astral.sh/uv/)（`brew install uv`）
   - 依存パッケージ（easyeda2kicad）と Python は初回実行時に自動で用意されます。
 
-## 使い方
+## GUI で使う
+
+```bash
+uv run Tools/lcsc2kicad/lcsc2kicad_gui.py
+```
+
+macOS なら Finder で `lcsc2kicad_gui.command` をダブルクリックしても起動できます。
+
+1. 左の欄に LCSC番号を入力します。JLCPCB / LCSC の URL や BOM の中身をそのまま貼っても、`C+数字` を自動で拾います（「ファイル読込…」で BOM CSV も読めます）。
+2. 必要なら「登録先プロジェクト」に KiCad プロジェクトのフォルダを指定します（lib-table に自動登録）。
+3. 「取り込み」を押すと、結果の表に部品ごとの成功・既存・失敗が表示されます。
+4. 結果の行を選ぶと、シンボルとフットプリントのプレビューが表示されます（KiCad の `kicad-cli` を使用）。ダブルクリックで JLCPCB の部品ページを開きます。
+
+出力フォルダなどの設定は `~/.config/lcsc2kicad/gui.json` に保存され、次回起動時に復元されます。
+
+## コマンドラインで使う
 
 リポジトリのルートで実行します。
 
