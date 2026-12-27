@@ -1,0 +1,118 @@
+{% extends "base.html" %}
+{% from "_macros.html" import status_badge, fw_download %}
+{% set section = 'firmware' %}
+{% block content %}
+<nav class="breadcrumb"><a href="{{ root }}firmware/">ファームウェア</a> / <span>{{ fw.id }}</span></nav>
+
+<header class="page-head">
+  <div>
+    <div class="card-meta">{{ status_badge(fw.status, statuses) }}<span class="muted">{{ system_label }}</span></div>
+    <h1>{{ fw.name }}</h1>
+    {% if fw.summary %}<p class="lead">{{ fw.summary }}</p>{% endif %}
+  </div>
+</header>
+
+<div class="board-top">
+  <div>
+    {% macro build_table(list, show_build_col=True) %}
+      <div class="table-wrap">
+      <table class="table">
+        <thead><tr><th>バリアント</th><th>ファイル</th>{% if show_build_col %}<th>ビルド</th>{% endif %}</tr></thead>
+        <tbody>
+        {% for b in list %}
+          <tr>
+            <td>{% if b.variant != 'default' %}<code>{{ b.variant_name }}</code>{% else %}標準{% endif %}{% if b.description %}<div class="small muted">{{ b.description }}</div>{% endif %}</td>
+            <td>
+              <div class="btn-row">{{ fw_download(fw.id, b, root) }}</div>
+              {% if b.ok %}
+              <details class="hashes"><summary class="small">サイズ・SHA256</summary>
+                <table class="mini">{% for f in b.files %}<tr><th>{{ f.name }}</th><td class="small">{{ f.size | size }}</td><td><code class="hash">{{ f.sha256 }}</code></td></tr>{% endfor %}</table>
+              </details>
+              {% endif %}
+            </td>
+            {% if show_build_col %}<td class="small nowrap">{% if b.built_at %}{{ b.built_at[:10] }}<br><code>{{ b.commit[:7] }}</code>{% else %}-{% endif %}</td>{% endif %}
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      </div>
+    {% endmacro %}
+
+    {% if releases %}
+    {% set latest = releases[0] %}
+    <section class="section flush">
+      <div class="section-head">
+        <h2>最新リリース <span class="ver">v{{ latest.version }}</span></h2>
+        <span class="muted small">{{ latest.date }}{% if latest.prerelease %} ・ <span class="badge status-deprecated">プレリリース</span>{% endif %}</span>
+      </div>
+      {{ build_table(latest.builds, False) }}
+      {% if latest.notes_html %}<details class="notes" open><summary>リリースノート</summary><div class="prose flat">{{ latest.notes_html | safe }}</div></details>{% endif %}
+    </section>
+
+    {% if releases | length > 1 %}
+    <section class="section">
+      <h2>過去のリリース</h2>
+      <div class="rel-list">
+      {% for r in releases[1:] %}
+        <details class="rel-item">
+          <summary><strong>v{{ r.version }}</strong><span class="small muted">{{ r.date }}</span>{% if r.prerelease %}<span class="badge">プレリリース</span>{% endif %}<span class="small muted rel-count">{{ r.builds | length }} バリアント</span></summary>
+          <div class="rel-body">
+            {% for b in r.builds %}
+            <div class="btn-row rel-row">{% if b.variant != 'default' %}<code class="small">{{ b.variant_name }}</code>{% endif %}{{ fw_download(fw.id, b, root) }}</div>
+            {% endfor %}
+            {% if r.notes_html %}<div class="prose flat notes">{{ r.notes_html | safe }}</div>{% endif %}
+            {% if r.url %}<p class="small"><a href="{{ r.url }}">GitHub の Release を開く</a></p>{% endif %}
+          </div>
+        </details>
+      {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+    {% if retention.keep_latest or retention.keep_days %}
+    <p class="muted small">{% if retention.keep_latest and retention.keep_days %}新しい方から {{ retention.keep_latest }} 件より前で、かつ {{ retention.keep_days }} 日以上前{% elif retention.keep_latest %}新しい方から {{ retention.keep_latest }} 件より前{% else %}{{ retention.keep_days }} 日以上前{% endif %}のリリースはサイトに載せていません（GitHub の Release には残っています）。</p>
+    {% endif %}
+    {% endif %}
+
+    <section class="section {{ '' if releases else 'flush' }}">
+      <h2>開発版（master）</h2>
+      {{ build_table(builds) }}
+      <p class="muted small">master ブランチの最新コミットからビルドしたものです{% if builds and builds[0].version %}（埋め込み版数 <code>{{ builds[0].version }}</code>）{% endif %}。{% if not releases %}リリースはまだありません。タグ <code>fw/{{ fw.id }}/v1.0.0</code> を push するとリリースが作られます。{% endif %}</p>
+    </section>
+
+    {% if flash %}
+    <section class="section">
+      <h2>書き込み方法（{{ flash.title }}）</h2>
+      <ol class="steps">{% for s in flash.steps %}<li>{{ s }}</li>{% endfor %}</ol>
+      {% if flash.note %}<p class="muted small">{{ flash.note }}</p>{% endif %}
+      {% if fw.flash == 'swd' %}<p class="small"><a href="{{ root }}tools/probe/">ブラウザから Debug Probe に接続して、書き込まれている FW を確認する（試作）</a></p>{% endif %}
+    </section>
+    {% endif %}
+  </div>
+
+  <aside class="side">
+    <dl class="spec">
+      <dt>FW ID</dt><dd><code>{{ fw.id }}</code></dd>
+      <dt>ビルド方式</dt><dd>{{ system_label }}</dd>
+      {% if fw.last_updated %}<dt>最終更新</dt><dd>{{ fw.last_updated }}</dd>{% endif %}
+      <dt>ソース</dt><dd><a href="{{ source_url }}" rel="noopener">{{ fw.dir.as_posix() }}</a></dd>
+    </dl>
+    <h2 class="side-title">対応基板</h2>
+    <ul class="board-links">
+    {% for link in fw.boards %}
+      {% set bi = board_info[link.board.id] %}
+      <li><a href="{{ root }}boards/{{ link.board.id }}/">
+        {% if bi.images.top %}<img src="{{ root }}boards/{{ link.board.id }}/{{ bi.images.top }}" alt="" loading="lazy">{% endif %}
+        <span><strong>{{ link.board.name }}</strong><br><span class="muted small"><code>{{ link.board.id }}</code>{% if link.revisions %} ・ {{ link.revisions | join(', ') }}{% endif %}</span>{% if link.note %}<br><span class="small note">{{ link.note }}</span>{% endif %}</span>
+      </a></li>
+    {% endfor %}
+    </ul>
+  </aside>
+</div>
+
+{% for d in docs_html %}
+<section class="section prose">
+  <div class="section-head"><h2>{{ d.name }}</h2><a class="small" href="{{ d.url }}" rel="noopener">ソースを見る</a></div>
+  {{ d.html | safe }}
+</section>
+{% endfor %}
+{% endblock %}

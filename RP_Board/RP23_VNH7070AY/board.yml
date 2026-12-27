@@ -1,0 +1,40 @@
+name: VNH7070AY 2ch モータードライバ
+status: active
+category: driver
+mcu: { part: RP2350B, ref: U3 }
+summary: VNH7070AY ×2 による 2ch DC モータードライバ。エンコーダ入力 2ch・CAN 対応
+tags: [CAN, MCP25625, VNH7070AY, エンコーダ]
+
+peripherals:
+  - name: CAN
+    ic: MCP25625
+    bus: SPI1
+    pins: { SCK: GPIO30, MOSI: GPIO31, MISO: GPIO28, CS: GPIO29, INT: GPIO33 }
+  - name: モーター1
+    ic: VNH7070AY
+    note: 出力 J5
+    pins: { PWM: GPIO4, INA: GPIO5, INB: GPIO6 }
+  - name: モーター2
+    ic: VNH7070AY
+    note: 出力 J6
+    pins: { PWM: GPIO7, INA: GPIO8, INB: GPIO9 }
+  - name: エンコーダ
+    ic: SN74LVC14A
+    note: J7 (ENC1)・J9 (ENC2)。シュミットトリガ経由
+    pins: { ENC1A: GPIO13, ENC1B: GPIO12, ENC2A: GPIO11, ENC2B: GPIO10 }
+  - name: デバッグ (UART / SWD)
+    bus: UART1
+    pins: { UART_TX: GPIO20, UART_RX: GPIO21 }
+  - name: ユーザー IO
+    pins: { SW1: GPIO23, SW2: GPIO24, LED1: GPIO26, LED2: GPIO25, LED3: GPIO27 }
+
+connectors:
+  - { ref: J1, name: CAN }
+  - { ref: J2, name: CAN }
+  - { ref: J3, name: デバッグ (SWD / UART) }
+  - { ref: J4, name: CAN 終端 }
+  - { ref: J5, name: モーター1 出力 }
+  - { ref: J6, name: モーター2 出力 }
+  - { ref: J7, name: エンコーダ1 }
+  - { ref: J8, name: 動力電源 }
+  - { ref: J9, name: エンコーダ2 }

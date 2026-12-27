@@ -1,0 +1,25 @@
+name: エンコーダ・ジャイロ基板 (RP23_Pico)
+status: active
+category: io
+mcu: { part: RP2350B, ref: U1 }
+summary: エンコーダ 2ch と BNO055 ジャイロのコネクタを備えた基板
+tags: [CAN, MCP25625, エンコーダ, BNO055]
+
+peripherals:
+  - name: CAN
+    ic: MCP25625
+    bus: SPI1
+    pins: { SCK: GPIO30, MOSI: GPIO31, MISO: GPIO28, CS: GPIO29, INT: GPIO33 }
+  - name: エンコーダ
+    ic: SN74LVC14A
+    pins: { ENC1A: GPIO10, ENC1B: GPIO11, ENC2A: GPIO12, ENC2B: GPIO13 }
+  - name: エンコーダ状態 LED
+    pins: { ENC1_FWD: GPIO4, ENC1_REV: GPIO5, ENC2_FWD: GPIO6, ENC2_REV: GPIO7 }
+  - name: ジャイロ (BNO055)
+    bus: I2C1
+    pins: { SDA: GPIO46, SCL: GPIO47, RST: GPIO45, LED_RUN: GPIO8, LED_RX: GPIO9 }
+  - name: デバッグ (UART / SWD)
+    bus: UART1
+    pins: { UART_TX: GPIO20, UART_RX: GPIO21 }
+  - name: ユーザー IO
+    pins: { SW1: GPIO23, SW2: GPIO24, LED1: GPIO26, LED2: GPIO25, LED3: GPIO27 }

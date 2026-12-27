@@ -42,6 +42,7 @@ Thumbs.db
 *.zip
 *.tar.gz
 
+<<<<<<< HEAD
 # Claude Code の個人設定
 .claude/settings.local.json
 
@@ -49,3 +50,10 @@ Thumbs.db
 ~*.lck
 .history/
 _restore_backup_*/
+=======
+# リリースサイトの生成物（CI で毎回作り直す）
+site/_build/
+site/_site/
+__pycache__/
+*.pyc
+>>>>>>> d3712b36bdc17bcf46e9f42a2273d9e2492ac83b

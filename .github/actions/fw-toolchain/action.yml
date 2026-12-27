@@ -1,0 +1,44 @@
+name: FW ツールチェーン
+description: firmware.yml の system に合わせて Pico SDK / PlatformIO を用意する（PICO_SDK_PATH を設定）
+inputs:
+  system:
+    description: pico-sdk / platformio
+    required: true
+  pico-sdk-version:
+    description: Pico SDK のタグ
+    default: "2.2.0"
+runs:
+  using: composite
+  steps:
+    # ---- Raspberry Pi Pico SDK ----
+    - name: ARM ツールチェーンをインストール
+      if: inputs.system == 'pico-sdk'
+      shell: bash
+      run: |
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib ninja-build
+    - name: pico-sdk をキャッシュ
+      if: inputs.system == 'pico-sdk'
+      id: sdk-cache
+      uses: actions/cache@v4
+      with:
+        path: ${{ runner.temp }}/pico-sdk
+        key: pico-sdk-${{ inputs.pico-sdk-version }}
+    - name: pico-sdk を取得
+      if: inputs.system == 'pico-sdk' && steps.sdk-cache.outputs.cache-hit != 'true'
+      shell: bash
+      env:
+        SDK_VERSION: ${{ inputs.pico-sdk-version }}
+      run: |
+        git clone --depth 1 -b "$SDK_VERSION" https://github.com/raspberrypi/pico-sdk.git "$RUNNER_TEMP/pico-sdk"
+        git -C "$RUNNER_TEMP/pico-sdk" submodule update --init --depth 1 lib/tinyusb
+    - name: PICO_SDK_PATH を設定
+      if: inputs.system == 'pico-sdk'
+      shell: bash
+      run: echo "PICO_SDK_PATH=$RUNNER_TEMP/pico-sdk" >> "$GITHUB_ENV"
+
+    # ---- PlatformIO ----
+    - name: PlatformIO をインストール
+      if: inputs.system == 'platformio'
+      shell: bash
+      run: pip install platformio

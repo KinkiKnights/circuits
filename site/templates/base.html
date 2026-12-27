@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page_title %}{{ page_title }} | {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="stylesheet" href="{{ root }}assets/style.css">
+<link rel="icon" href="{{ root }}assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ root }}">
+      <img src="{{ root }}assets/favicon.svg" alt="" width="28" height="28">
+      <span>{{ site.title }}</span>
+    </a>
+    <nav class="nav">
+      {% set section = section | default('') %}
+      <a href="{{ root }}" {% if section == 'boards' %}aria-current="page"{% endif %}>基板</a>
+      <a href="{{ root }}firmware/" {% if section == 'firmware' %}aria-current="page"{% endif %}>ファームウェア</a>
+      <a href="{{ root }}matrix/" {% if section == 'matrix' %}aria-current="page"{% endif %}>対応表</a>
+      {% if docs %}<a href="{{ root }}docs/" {% if section == 'docs' %}aria-current="page"{% endif %}>ドキュメント</a>{% endif %}
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+{% block content %}{% endblock %}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>生成日時 {{ generated_at }}</span>
+    {% if commit %}<span>コミット <code>{{ commit[:7] }}</code></span>{% endif %}
+    <span>このサイトはリポジトリの board.yml / firmware.yml から自動生成されています</span>
+  </div>
+</footer>
+<script src="{{ root }}assets/app.js"></script>
+</body>
+</html>

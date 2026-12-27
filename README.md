@@ -1,6 +1,15 @@
 # KINKI KNIGHTS 基板リポジトリ
+<<<<<<< HEAD
 - download_lib：外部シンボル・フットプリントライブラリ（`download_lib/JLCPCB` は lcsc2kicad で生成）
 - Tools：補助ツール（`Tools/lcsc2kicad`：LCSC番号から KiCad ライブラリを生成）
+=======
+
+> **リリースサイト**: 基板・FW の情報（回路図 PDF、ペリフェラル、製造データ、FW バイナリ）は
+> GitHub Pages で公開しています。基板ディレクトリに `board.yml`、FW ディレクトリに `firmware.yml` を置くと
+> 自動で掲載されます。書き方は [site/README.md](./site/README.md) を参照してください。
+
+- download_lib：外部シンボル・フットプリントライブラリ
+>>>>>>> d3712b36bdc17bcf46e9f42a2273d9e2492ac83b
 - EX_Board：マイコンを搭載しない変換基板
 - RP_Board：RP系マイコンの基板
 - ST_Board：ST系マイコンの基板

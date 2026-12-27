@@ -1,0 +1,35 @@
+name: FET 式 2ch モータードライバ V2
+status: active
+category: driver
+mcu: { part: RP2350B, ref: U9 }
+summary: IR2302 ゲートドライバと NMOS による 2ch フルブリッジ。ADuM1400 でデジタル絶縁、エンコーダ 2ch 入力
+tags: [CAN, MCP25625, IR2302, ADuM1400, エンコーダ]
+
+peripherals:
+  - name: CAN
+    ic: MCP25625
+    bus: SPI1
+    pins: { SCK: GPIO30, MOSI: GPIO31, MISO: GPIO28, CS: GPIO29, INT: GPIO33 }
+  - name: モーター PWM（絶縁）
+    ic: ADuM1400 / IR2302
+    note: 出力 J3 (モーター1)・J8 (モーター2)
+    pins: { PWM1A: GPIO41, PWM1B: GPIO39, PWM2A: GPIO37, PWM2B: GPIO38 }
+  - name: エンコーダ
+    ic: SN74LVC14A
+    note: J1 (ENC1)・J2 (ENC2)
+    pins: { ENC1_A: GPIO43, ENC1_B: GPIO44, ENC2_A: GPIO45, ENC2_B: GPIO46 }
+  - name: デバッグ (UART / SWD)
+    bus: UART1
+    pins: { UART_TX: GPIO20, UART_RX: GPIO21 }
+  - name: ユーザー IO
+    pins: { SW1: GPIO23, SW2: GPIO24, LED1: GPIO26, LED2: GPIO25, LED3: GPIO27 }
+
+connectors:
+  - { ref: J1, name: エンコーダ1 }
+  - { ref: J2, name: エンコーダ2 }
+  - { ref: J3, name: モーター1 }
+  - { ref: J4, name: 動力電源 (12V) }
+  - { ref: J5, name: CAN }
+  - { ref: J7, name: CAN 終端 }
+  - { ref: J8, name: モーター2 }
+  - { ref: J9, name: デバッグ (SWD / UART) }

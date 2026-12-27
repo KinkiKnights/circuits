@@ -1,0 +1,21 @@
+# FW メタ情報（書き方は site/README.md）
+name: 2ch モータードライバ FW（VNH7070AY）
+status: active
+summary: CAN 0x010 のモーター指令で 2ch を PWM / INA / INB 制御。ボタンで手動の正転・逆転
+boards:
+  - id: RP23_VNH7070AY
+docs: [Manual.md]
+build:
+  variants:
+    - name: BOARD_ID=0
+      description: モーター 0, 1 を担当
+      cmake_args: [-DBOARD_ID=0]
+    - name: BOARD_ID=1
+      description: モーター 2, 3 を担当
+      cmake_args: [-DBOARD_ID=1]
+    - name: BOARD_ID=2
+      description: モーター 4, 5 を担当
+      cmake_args: [-DBOARD_ID=2]
+    - name: BOARD_ID=3
+      description: モーター 6, 7 を担当
+      cmake_args: [-DBOARD_ID=3]

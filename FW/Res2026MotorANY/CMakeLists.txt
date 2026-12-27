@@ -25,6 +25,9 @@ endif()
 # ====================================================================================
 set(PICO_BOARD pico2 CACHE STRING "Board type")
 
+# 基板番号（0〜3）: cmake -DBOARD_ID=<n>
+include(${CMAKE_CURRENT_LIST_DIR}/cmake/BoardId.cmake)
+
 # Pull in Raspberry Pi Pico SDK (must be before project)
 include(pico_sdk_import.cmake)
 
@@ -49,6 +52,7 @@ target_compile_definitions(FWProgram PRIVATE
     PICO_DEFAULT_UART=1
     PICO_DEFAULT_UART_TX_PIN=20
     PICO_DEFAULT_UART_RX_PIN=21
+    BOARD_ID=${BOARD_ID}
 )
 pico_enable_stdio_uart(FWProgram 1)
 pico_enable_stdio_usb(FWProgram 1)
