@@ -33,7 +33,7 @@ def kicad_cli_command() -> list[str]:
         return ["kicad-cli"]
     if shutil.which("docker"):
         return [str(SITE_DIR / "scripts" / "kicad-cli-docker.sh")]
-    raise SystemExit("kicad-cli が見つかりません。KiCad 9 をインストールするか docker を用意してください。")
+    raise SystemExit("kicad-cli が見つかりません。KiCad 10 をインストールするか docker を用意してください。")
 
 
 def _run(cli: list[str], args: list[str], log: list[str]) -> bool:

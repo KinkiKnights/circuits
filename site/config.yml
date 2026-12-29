@@ -14,8 +14,8 @@ scan:
   boards: [RP_Board, ST_Board, ESP_Board, EX_Board]
   firmware: [FW]
   # 除外するパス（glob。リポジトリルートからの相対パス）
+  # Archive/ は除外しない: board.yml を置いた基板だけが載り、現行 FW の対応基板が Archive/ にあるため
   exclude:
-    - "**/Archive/**"
     - "**/old/**"
     - "**/*コピー*"
     - "**/＿＿＿*"
@@ -37,7 +37,7 @@ statuses:
   archived: { label: アーカイブ }
 
 kicad:
-  docker_image: kicad/kicad:9.0
+  docker_image: kicad/kicad:10.0
   render:
     width: 1600
     height: 1200
