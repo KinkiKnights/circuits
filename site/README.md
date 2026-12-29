@@ -20,7 +20,7 @@ FW ソース (pico-sdk / PlatformIO) ─┘
 | ジョブ | 内容 |
 |---|---|
 | メタデータ検証 | board.yml / firmware.yml の書式・紐づけを検証 |
-| KiCad 生成物 | `kicad-cli`（公式 Docker イメージ `kicad/kicad:9.0`）で回路図 PDF・3D レンダ・ネットリストを生成 |
+| KiCad 生成物 | `kicad-cli`（公式 Docker イメージ `kicad/kicad:10.0`）で回路図 PDF・3D レンダ・ネットリストを生成 |
 | FW ビルド | firmware.yml ごと・バリアントごとに並列ビルド（.uf2 / .elf / .bin / .hex と SHA256） |
 | サイト生成 | 上記をまとめて HTML を生成。ネットリストから MCU のピン表・コネクタ・BOM を自動作成 |
 | デプロイ | master のときだけ GitHub Pages に公開。PR ではビルド確認とプレビュー用アーティファクトのみ |
