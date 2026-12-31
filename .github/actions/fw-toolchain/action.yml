@@ -15,7 +15,9 @@ runs:
       if: inputs.system == 'pico-sdk'
       shell: bash
       run: |
-        sudo apt-get update -qq
+        # ランナーに登録済みの外部リポジトリ（packages.microsoft.com など）の一時的な障害では止めない。
+        # 必要なパッケージが取れなければ次の install で失敗する
+        sudo apt-get update -qq || echo "::warning::apt-get update の一部が失敗しました"
         sudo apt-get install -y -qq gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib ninja-build
     - name: pico-sdk をキャッシュ
       if: inputs.system == 'pico-sdk'
