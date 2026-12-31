@@ -233,7 +233,7 @@ footer{margin-top:80px;color:var(--muted);font-size:12.5px;border-top:1px solid 
 <section id="concept">
 <h2><span class="num">2</span>設計思想</h2>
 <h3>基板を識別する3つの値</h3>
-<p>各基板は次の3つの識別子を持ちます。CAN で相手を指定するときは、基本的に<b>基板種別ID＋基板No</b>を使います。</p>
+<p>各基板は次の3つの識別子を持ちます。CAN で相手を指定するときは、基本的に<b>基板No</b>を使います。</p>
 <div class="grid">
   <div class="card"><h4>UUID <span class="mono" style="color:var(--muted);font-weight:400">4 byte</span></h4><p>基板1枚ずつを区別するための固有ID。初回FW書き込み後の起動時にランダム生成され確定します。</p></div>
   <div class="card"><h4>基板種別ID <span class="mono" style="color:var(--muted);font-weight:400">1 byte</span></h4><p>基板の種類（機能）を表すID。機能の違う基板ごとに定義し、本 Git 上で管理します。</p></div>
@@ -252,7 +252,7 @@ footer{margin-top:80px;color:var(--muted);font-size:12.5px;border-top:1px solid 
 <!-- 3 -->
 <section id="ids">
 <h2><span class="num">3</span>CAN ID 割り当て</h2>
-<p>CAN では <b>ID が小さいほど調停（アービトレーション）で優先</b>されます。非常停止が最小の ID を持つのはこのためです。</p>
+<p>CAN では <b>ID が小さいほど調停（アービトレーション）で優先</b>されます。この規格で定義済みの ID では、非常停止が最も小さい値です。</p>
 
 <div class="idmap" aria-label="CAN ID マップ">
   <div class="idrow"><div class="k">0x001</div><div class="v red">非常停止</div></div>
@@ -268,11 +268,11 @@ footer{margin-top:80px;color:var(--muted);font-size:12.5px;border-top:1px solid 
 <thead><tr><th>CAN ID</th><th>用途</th><th>方向</th><th>DLC</th><th>周期</th></tr></thead>
 <tbody>
 <tr><td class="id">0x001</td><td>非常停止</td><td>非常停止基板・メイン基板等 → 全アクチュエータ</td><td>1</td><td>≤1 s（推奨 0.3 s）</td></tr>
-<tr><td class="id">0x030</td><td>モーター 単純Duty（基板No 0〜3）</td><td>上位 → モータードライバ</td><td>8</td><td>任意</td></tr>
-<tr><td class="id">0x031</td><td>モーター 単純Duty（基板No 4〜7）</td><td>上位 → モータードライバ</td><td>8</td><td>任意</td></tr>
-<tr><td class="id">0x038+n</td><td>モーター 複合制御</td><td>上位 → モータードライバ</td><td>8</td><td>任意</td></tr>
-<tr><td class="id">0x050+n</td><td>サーボ 単純位置制御</td><td>上位 → サーボ基板</td><td>8</td><td>任意</td></tr>
-<tr><td class="id">0x055+n</td><td>サーボ 位置・速度制御</td><td>上位 → サーボ基板</td><td>4 / 8</td><td>任意</td></tr>
+<tr><td class="id">0x030</td><td>モーター 単純Duty（基板No 0〜3）</td><td>上位 → モータードライバ</td><td>8</td><td>規定なし</td></tr>
+<tr><td class="id">0x031</td><td>モーター 単純Duty（基板No 4〜7）</td><td>上位 → モータードライバ</td><td>8</td><td>規定なし</td></tr>
+<tr><td class="id">0x038+n</td><td>モーター 複合制御</td><td>上位 → モータードライバ</td><td>8</td><td>規定なし</td></tr>
+<tr><td class="id">0x050+n</td><td>サーボ 単純位置制御</td><td>上位 → サーボ基板</td><td>8</td><td>規定なし</td></tr>
+<tr><td class="id">0x055+n</td><td>サーボ 位置・速度制御</td><td>上位 → サーボ基板</td><td>4 / 8</td><td>規定なし</td></tr>
 <tr><td class="id">0x05A+n</td><td>サーボ 現在角度FB</td><td>サーボ基板 → 上位</td><td>8</td><td>0.1 s</td></tr>
 <tr><td class="id">0x220</td><td>生存確認</td><td>全基板 → バス</td><td>8</td><td>5 s</td></tr>
 </tbody></table></div>
@@ -390,7 +390,7 @@ footer{margin-top:80px;color:var(--muted);font-size:12.5px;border-top:1px solid 
 <div class="table-wrap"><table>
 <thead><tr><th>指令種別</th><th>制御手法</th><th>指令値1 (16bit)</th><th>指令値2 (8bit)</th><th>備考</th></tr></thead>
 <tbody>
-<tr><td class="id">0</td><td>無効</td><td>–</td><td>–</td><td>このポートへの指令なし</td></tr>
+<tr><td class="id">0</td><td>無効</td><td>–</td><td>–</td><td>対象ポートのPWM出力をOFF</td></tr>
 <tr><td class="id">1</td><td>出力OFF（回路解放）</td><td>–</td><td>–</td><td>フリー</td></tr>
 <tr><td class="id">2</td><td>出力OFF（ショートブレーキ）</td><td>–</td><td>–</td><td>ブレーキ</td></tr>
 <tr><td class="id">3</td><td>Duty制御</td><td><code>int16_t</code> −1000〜1000</td><td>–</td><td>0.1% 単位</td></tr>

@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "MD_DRV8701")(type "KiCad")(uri "${KIPRJMOD}/MD_DRV8701.pretty")(options "")(descr ""))
+)
