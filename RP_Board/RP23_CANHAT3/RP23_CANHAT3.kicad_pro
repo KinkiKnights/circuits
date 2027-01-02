@@ -77,7 +77,12 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "unconnected_items|165718000|71999000|F.Cu|4|11fa0376-8233-4563-8f62-da1a2e3bc3d2|9631b059-ce0f-436d-9ff5-e90ec28abe99",
+          ""
+        ]
+      ],
       "meta": {
         "filename": "board_design_settings.json",
         "version": 2
@@ -752,7 +757,7 @@
         "uuid": "94683f5c-9cd9-448e-be96-9792537b5cb8"
       }
     ],
-    "used_designators": "J4-10,R9,R14-29,X1-2,C25-37,D4-5,D7-9,#PWR1,#PWR5-7,#PWR29,#PWR32-38,#PWR44-79,Y3,U2-3,U6-9,SW4-6",
+    "used_designators": "J4-10,R9,R14-31,X1-2,Q1,D4-5,D7-9,C25-37,#PWR1,#PWR5-7,#PWR29,#PWR32-38,#PWR44-80,Y3,U2-3,U6-9,SW4-6",
     "variants": []
   },
   "sheets": [
